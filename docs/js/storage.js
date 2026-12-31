@@ -358,7 +358,20 @@ export function deleteSOPDraft(draftKey) {
 
 /* ---------- BYOK Gemini API Config (Client-Side Only — Never Logged/Exported) ---------- */
 
-const ALLOWED_BYOK_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.5-pro']);
+const DEFAULT_BYOK_MODEL = 'gemini-3.5-flash-lite';
+const ALLOWED_BYOK_MODELS = new Set([
+  'gemini-3.5-flash-lite',
+  'gemini-helium',
+  'gemini-3.8-flash',
+]);
+const DEPRECATED_BYOK_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.5-pro']);
+
+function normalizeBYOKModel(model) {
+  if (typeof model === 'string' && ALLOWED_BYOK_MODELS.has(model)) {
+    return model;
+  }
+  return DEFAULT_BYOK_MODEL;
+}
 
 export function getBYOKConfig() {
   try {
@@ -366,9 +379,19 @@ export function getBYOKConfig() {
     if (raw) {
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === 'object') {
+        const apiKey = typeof parsed.apiKey === 'string' ? parsed.apiKey : '';
+        const model = normalizeBYOKModel(parsed.model);
+        // Auto-migrate deprecated Gemini 2.5 models in localStorage to active default
+        if (DEPRECATED_BYOK_MODELS.has(parsed.model) || parsed.model !== model) {
+          try {
+            localStorage.setItem(BYOK_KEY, JSON.stringify({ apiKey, model }));
+          } catch {
+            // Ignore write-back error gracefully
+          }
+        }
         return {
-          apiKey: typeof parsed.apiKey === 'string' ? parsed.apiKey : '',
-          model: ALLOWED_BYOK_MODELS.has(parsed.model) ? parsed.model : 'gemini-2.5-flash',
+          apiKey,
+          model,
           persist: true,
         };
       }
@@ -377,15 +400,18 @@ export function getBYOKConfig() {
     // Ignore storage read errors
   }
   if (sessionByokConfig) {
-    return { ...sessionByokConfig };
+    return {
+      ...sessionByokConfig,
+      model: normalizeBYOKModel(sessionByokConfig.model),
+    };
   }
-  return { apiKey: '', model: 'gemini-2.5-flash', persist: false };
+  return { apiKey: '', model: DEFAULT_BYOK_MODEL, persist: false };
 }
 
-export function saveBYOKConfig({ apiKey = '', model = 'gemini-2.5-flash', persist = false } = {}) {
+export function saveBYOKConfig({ apiKey = '', model = DEFAULT_BYOK_MODEL, persist = false } = {}) {
   const clean = {
     apiKey: typeof apiKey === 'string' ? apiKey.trim() : '',
-    model: ALLOWED_BYOK_MODELS.has(model) ? model : 'gemini-2.5-flash',
+    model: normalizeBYOKModel(model),
     persist: Boolean(persist),
   };
   sessionByokConfig = clean;

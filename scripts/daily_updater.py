@@ -86,7 +86,7 @@ REPORT_PATH = ROOT_DIR / "docs" / "data" / "last_run_report.json"
 CONFIG_PATH = ROOT_DIR / "data" / "monitoring_config.json"
 
 SERPER_ENDPOINT = "https://google.serper.dev/search"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 # Daily budget constants (target: 8-10 Serper requests/day -> 9 exact)
 DAILY_LINKEDIN_QUOTA = 2

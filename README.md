@@ -40,7 +40,7 @@ A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from
 - **80-Scholarship Auto-Configuration**: Direct shortcuts from every Scholarship Details page (`#/scholarship/<id>`) and CV Matcher card auto-select the exact required document type (`SOP`, `LOM`, `LOI`, `PS`, `Research Proposal`, `Cold Email`), word limit (e.g., KAUST `750w`, German LOM `650w`), and preferred engineering keywords.
 - **Dual Generation Mode**:
   - **100% Free Master Engineering Prompt Builder**: Generates anti-hallucination, section-budgeted English prompts ready for Gemini/ChatGPT.
-  - **Optional Client-Side BYOK Gemini API**: Calls Google's official REST API directly from the browser (`gemini-2.5-flash` / `gemini-2.5-pro`) with zero hardcoded keys and instant key wipe.
+  - **Optional Client-Side BYOK Gemini API**: Calls Google's official REST API directly from the browser (`gemini-3.5-flash-lite` / `gemini-helium` / `gemini-3.8-flash`) with zero hardcoded keys and instant key wipe.
 - **Live 100-Point Rubric & Red-Flag Checker (`docs/js/sop_rubric.js`)**: Real-time evaluation across 5 pillars, regex-based cliché/Red-Flag detection from `writing_standards.json`, **Find-and-Replace Test**, unresolved `[INSERT ...]` placeholder blocker, and one-click **`🔎 حدد في المحرر`** exact text highlighting.
 - **Zero-Dependency Pure-JS `.docx` & Print-Ready PDF Exporter (`docs/js/sop_exporter.js`)**: Generates genuine standards-compliant Office Open XML Word (`.docx`) files offline inside the browser (`Times New Roman`/`Arial`/`Calibri`, `1in` margins, `1.15` line spacing, optional European formal letter header), plus clean A4 Print-PDF and `.txt` export.
 
@@ -144,12 +144,12 @@ Go to **Settings** → **Secrets and variables** → **Actions** → **New repos
 
 | Secret Name | Required | Purpose |
 | --- | --- | --- |
-| `GEMINI_API_KEY` | **Yes** | Google AI Studio API key for Gemini structured extraction (`gemini-2.5-flash`). |
+| `GEMINI_API_KEY` | **Yes** | Google AI Studio API key for Gemini structured extraction (`gemini-3.5-flash-lite`). |
 | `SERPER_API_KEY` | **Yes** | Serper.dev API key for Google Search & public LinkedIn discovery. |
 | `TELEGRAM_BOT_TOKEN` | Optional | Telegram Bot API token for Arabic update digests (skipped silently if unset). |
 | `TELEGRAM_CHAT_ID` | Optional | Your personal Telegram chat ID (skipped silently if unset). |
 
-*(Optional: set repository variable `GEMINI_MODEL` to override `gemini-2.5-flash`.)*
+*(Optional: set repository variable `GEMINI_MODEL` to override `gemini-3.5-flash-lite`.)*
 
 ### 3. Triggering Manual Runs (`daily` vs `full`)
 The workflow runs automatically every day at **07:00 UTC (09:00 AM Cairo time)**.

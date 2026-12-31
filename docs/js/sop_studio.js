@@ -878,8 +878,9 @@ function renderLeftStudioColumn(cfg) {
             <div class="af-field" style="flex:0.8;min-width:155px;">
               <label for="sop-byok-model">نموذج Gemini</label>
               <select id="sop-byok-model" class="af-select ltr-text">
-                <option value="gemini-2.5-flash" ${byok.model === 'gemini-2.5-flash' ? 'selected' : ''}>gemini-2.5-flash (سريع ومجاني)</option>
-                <option value="gemini-2.5-pro" ${byok.model === 'gemini-2.5-pro' ? 'selected' : ''}>gemini-2.5-pro (أعمق)</option>
+                <option value="gemini-3.5-flash-lite" ${byok.model === 'gemini-3.5-flash-lite' ? 'selected' : ''}>gemini-3.5-flash-lite (سريع ومجاني — الافتراضي)</option>
+                <option value="gemini-helium" ${byok.model === 'gemini-helium' ? 'selected' : ''}>gemini-helium (جودة أعلى للكتابة — مجاني)</option>
+                <option value="gemini-3.8-flash" ${byok.model === 'gemini-3.8-flash' ? 'selected' : ''}>gemini-3.8-flash (متوازن — مجاني)</option>
               </select>
             </div>
           </div>
@@ -1306,7 +1307,7 @@ function bindStudioEvents(cfg) {
   // Tab B: BYOK Gemini Controls
   const saveByokInputs = () => {
     const keyVal = document.getElementById('sop-byok-key')?.value || '';
-    const modelVal = document.getElementById('sop-byok-model')?.value || 'gemini-2.5-flash';
+    const modelVal = document.getElementById('sop-byok-model')?.value || 'gemini-3.5-flash-lite';
     const persistVal = Boolean(document.getElementById('sop-byok-persist')?.checked);
     saveBYOKConfig({ apiKey: keyVal, model: modelVal, persist: persistVal });
   };
