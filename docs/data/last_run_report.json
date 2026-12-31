@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-31",
+  "mode": "daily",
+  "queries_executed": 9,
+  "expired_closed_count": 0,
+  "updated_count": 0,
+  "new_added_count": 0,
+  "newly_opened_ids": [],
+  "new_ids": [],
+  "errors_count": 3
+}
