@@ -1,0 +1,1350 @@
+{
+  "metadata": {
+    "last_updated": "2026-12-31",
+    "version": "1.0.0"
+  },
+  "continents": [
+    {
+      "id": "asia",
+      "name_ar": "آسيا",
+      "order": 1
+    },
+    {
+      "id": "europe",
+      "name_ar": "أوروبا",
+      "order": 2
+    },
+    {
+      "id": "north_america",
+      "name_ar": "أمريكا الشمالية",
+      "order": 3
+    },
+    {
+      "id": "oceania",
+      "name_ar": "أستراليا وأوقيانوسيا",
+      "order": 4
+    }
+  ],
+  "countries": [
+    {
+      "id": "saudi_arabia",
+      "continent_id": "asia",
+      "name_ar": "السعودية",
+      "name_en": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "priority_tier": 1,
+      "is_priority": true
+    },
+    {
+      "id": "qatar",
+      "continent_id": "asia",
+      "name_ar": "قطر",
+      "name_en": "Qatar",
+      "flag": "🇶🇦",
+      "priority_tier": 1,
+      "is_priority": true
+    },
+    {
+      "id": "china",
+      "continent_id": "asia",
+      "name_ar": "الصين",
+      "name_en": "China",
+      "flag": "🇨🇳",
+      "priority_tier": 4,
+      "is_priority": true
+    },
+    {
+      "id": "singapore",
+      "continent_id": "asia",
+      "name_ar": "سنغافورة",
+      "name_en": "Singapore",
+      "flag": "🇸🇬",
+      "priority_tier": 5,
+      "is_priority": true
+    },
+    {
+      "id": "south_korea",
+      "continent_id": "asia",
+      "name_ar": "كوريا الجنوبية",
+      "name_en": "South Korea",
+      "flag": "🇰🇷",
+      "priority_tier": 5,
+      "is_priority": true
+    },
+    {
+      "id": "japan",
+      "continent_id": "asia",
+      "name_ar": "اليابان",
+      "name_en": "Japan",
+      "flag": "🇯🇵",
+      "priority_tier": 5,
+      "is_priority": true
+    },
+    {
+      "id": "uae",
+      "continent_id": "asia",
+      "name_ar": "الإمارات",
+      "name_en": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "priority_tier": 5,
+      "is_priority": false
+    },
+    {
+      "id": "turkey",
+      "continent_id": "europe",
+      "name_ar": "تركيا",
+      "name_en": "Turkey",
+      "flag": "🇹🇷",
+      "priority_tier": 2,
+      "is_priority": true
+    },
+    {
+      "id": "germany",
+      "continent_id": "europe",
+      "name_ar": "ألمانيا",
+      "name_en": "Germany",
+      "flag": "🇩🇪",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "netherlands",
+      "continent_id": "europe",
+      "name_ar": "هولندا",
+      "name_en": "Netherlands",
+      "flag": "🇳🇱",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "switzerland",
+      "continent_id": "europe",
+      "name_ar": "سويسرا",
+      "name_en": "Switzerland",
+      "flag": "🇨🇭",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "hungary",
+      "continent_id": "europe",
+      "name_ar": "المجر",
+      "name_en": "Hungary",
+      "flag": "🇭🇺",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "uk",
+      "continent_id": "europe",
+      "name_ar": "المملكة المتحدة",
+      "name_en": "United Kingdom",
+      "flag": "🇬🇧",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "italy",
+      "continent_id": "europe",
+      "name_ar": "إيطاليا",
+      "name_en": "Italy",
+      "flag": "🇮🇹",
+      "priority_tier": 3,
+      "is_priority": true
+    },
+    {
+      "id": "usa",
+      "continent_id": "north_america",
+      "name_ar": "الولايات المتحدة",
+      "name_en": "United States",
+      "flag": "🇺🇸",
+      "priority_tier": 4,
+      "is_priority": true
+    },
+    {
+      "id": "canada",
+      "continent_id": "north_america",
+      "name_ar": "كندا",
+      "name_en": "Canada",
+      "flag": "🇨🇦",
+      "priority_tier": 5,
+      "is_priority": true
+    },
+    {
+      "id": "australia",
+      "continent_id": "oceania",
+      "name_ar": "أستراليا",
+      "name_en": "Australia",
+      "flag": "🇦🇺",
+      "priority_tier": 5,
+      "is_priority": true
+    }
+  ],
+  "scholarships": [
+    {
+      "id": "sa-study-in-saudi",
+      "country_id": "saudi_arabia",
+      "type": "embassy",
+      "name_ar": "منصة ادرس في السعودية — المنح الخارجية الحكومية",
+      "name_en": "Study in Saudi Arabia (Government Scholarships)",
+      "program_name": "منح الدراسات العليا في الجامعات الحكومية السعودية (ماجستير)",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية طوال فترة الماجستير",
+        "مكافأة شهرية منتظمة لتغطية المعيشة",
+        "سكن جامعي مجاني أو بدل سكن",
+        "تذاكر طيران سنوية ذهاب وعودة",
+        "رعاية صحية مجانية داخل المستشفيات الجامعية"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "مايو - يونيو 2027",
+      "apply_url": "https://studyinsaudi.moe.gov.sa/",
+      "source_url": "https://studyinsaudi.moe.gov.sa/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو حاسبات من جامعة معترف بها",
+        "min_gpa": "جيد جداً فأعلى (3.0 / 4.0 أو ما يعادله)",
+        "language_tests": "IELTS 6.0 أو TOEFL iBT 70 (تختلف حسب الجامعة المختارة داخل المنصة)",
+        "skills_and_qualifications": [
+          "ألا يتجاوز عمر المتقدم 30 عاماً لبرامج الماجستير",
+          "تطابق التخصص أو وجود مشروع تخرج مرتبط بالمجال الهندسي",
+          "إلمام بأساسيات البحث العلمي والبرمجة الهندسية"
+        ],
+        "required_documents": [
+          "شهادة البكالوريوس وسجل الدرجات (Transcript) مترجم وموثق",
+          "جواز سفر ساري المفعول",
+          "السيرة الذاتية الأكاديمية (CV)",
+          "خطابا توصية من أساتذة جامعيين",
+          "شهادة اختبار اللغة الإنجليزية (IELTS / TOEFL)",
+          "تقرير طبي وشهادة حسن سير وسلوك"
+        ]
+      },
+      "arabic_summary": "البوابة الرسمية الموحدة لوزارة التعليم السعودية للتقديم على المنح الحكومية الممولة بالكامل في أكثر من 25 جامعة حكومية مثل جامعة الملك سعود وجامعة الملك عبدالعزيز وجامعة الإمام عبدالرحمن بن فيصل، وتشمل برامج الهندسة الميكانيكية والكهربائية والميكاترونيكس.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sa-kaust-ms-phd",
+      "country_id": "saudi_arabia",
+      "type": "university",
+      "name_ar": "جامعة الملك عبدالله للعلوم والتقنية (كاوست)",
+      "name_en": "KAUST — King Abdullah University of Science and Technology",
+      "program_name": "M.S. in Mechanical Engineering / Electrical & Computer Engineering (Robotics & Autonomous Systems)",
+      "tracks": [
+        "mechatronics",
+        "robotics",
+        "automation",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من المصروفات الدراسية لجميع الطلاب المقبولين (KAUST Fellowship)",
+        "راتب سنوي مجزي جداً يبدأ من 20,000 إلى 25,000 دولار سنوياً لطلاب الماجستير",
+        "سكن جامعي فاخر مجاني داخل الحرم الجامعي على البحر الأحمر",
+        "تأمين طبي وأسنان شامل وتكاليف الانتقال وتذاكر السفر"
+      ],
+      "status": "open",
+      "deadline": "2027-01-20",
+      "expected_opening": "سبتمبر - يناير سنوياً",
+      "apply_url": "https://admissions.kaust.edu.sa/",
+      "source_url": "https://www.kaust.edu.sa/en/study/applying-to-kaust",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو علوم حاسب",
+        "min_gpa": "تنافسي جداً — يُنصح بـ 3.5 / 4.0 فأعلى (الحد الأدنى الرسمي 3.0)",
+        "language_tests": "IELTS Academic 6.5 (بحد أدنى 5.5 في كل قسم) أو TOEFL iBT 79 — اختبار GRE اختياري لكنه يقوّي الملف",
+        "skills_and_qualifications": [
+          "خبرة عملية في ROS / ROS2 والأنظمة المدمجة (Embedded C/C++)",
+          "إتقان MATLAB / Simulink ونظرية التحكم الآلي (Control Systems)",
+          "مشروع تخرج قوي أو خبرة بحثية في الروبوتات أو الذكاء الاصطناعي",
+          "مشاريع موثقة على GitHub أو أوراق بحثية منشورة (ميزة تنافسية)"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية (CV)",
+          "خطاب الدافع والأهداف البحثية (Statement of Purpose)",
+          "كشف الدرجات الرسمي وشهادة التخرج بالإنجليزية",
+          "3 خطابات توصية أكاديمية قوية",
+          "نتيجة اختبار IELTS أو TOEFL سارية",
+          "نتيجة اختبار GRE (اختياري ومفضل)"
+        ]
+      },
+      "arabic_summary": "تُعد منحة KAUST Fellowship من أقوى وأسخى المنح الهندسية في العالم، حيث يحصل كل طالب مقبول تلقائياً على تمويل كامل مع بيئة بحثية عالمية في مختبرات الروبوتات والأنظمة ذاتية القيادة (RISC Lab) والتحكم الذكي.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sa-kfupm-grad",
+      "country_id": "saudi_arabia",
+      "type": "university",
+      "name_ar": "جامعة الملك فهد للبترول والمعادن",
+      "name_en": "KFUPM — King Fahd University of Petroleum & Minerals",
+      "program_name": "M.S. in Systems & Control Engineering / Robotics & Autonomous Systems",
+      "tracks": [
+        "mechatronics",
+        "automation",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية",
+        "مكافأة شهرية تغطي تكاليف المعيشة بالكامل",
+        "سكن جامعي مكيف ومفروش مجاناً للطلاب العزاب",
+        "تذكرة طيران ذهاب عند القدوم وعودة بعد التخرج",
+        "كتب دراسية مجانية ووجبات مدعومة ورعاية صحية شاملة"
+      ],
+      "status": "open",
+      "deadline": "2027-02-15",
+      "expected_opening": "ديسمبر - فبراير (لدورة الخريف)",
+      "apply_url": "https://cgis.kfupm.edu.sa/",
+      "source_url": "https://www.kfupm.edu.sa/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو هندسة نظم وتحكم أو كهرباء أو ميكانيكا",
+        "min_gpa": "3.0 / 4.0 فأعلى في التخصص الهندسي",
+        "language_tests": "IELTS 6.0 فأعلى أو TOEFL iBT 70 فأعلى (يُشترط للقبول المباشر)",
+        "skills_and_qualifications": [
+          "أساس قوي في أنظمة التحكم (Control Theory) و PLC / SCADA والأتمتة الصناعية",
+          "إجادة MATLAB/Simulink والبرمجة بلغة Python أو C++",
+          "الاستعداد للعمل كمساعد باحث (Research Assistant) داخل معامل الجامعة"
+        ],
+        "required_documents": [
+          "صورة جواز السفر ساري المفعول",
+          "شهادة البكالوريوس وكشف الدرجات الرسمي",
+          "3 خطابات توصية عبر نظام الجامعة الإلكتروني",
+          "خطاب الغرض من الدراسة (Statement of Purpose)",
+          "السيرة الذاتية (CV)",
+          "شهادة اللغة الإنجليزية (IELTS / TOEFL)"
+        ]
+      },
+      "arabic_summary": "جامعة الملك فهد (KFUPM) هي الجامعة الهندسية الأولى عربياً وذات تصنيف عالمي متقدم جداً في الأتمتة والتحكم الآلي والميكاترونيكس، وتوفر مسار ماجستير بحثي ممول بالكامل بفرص ممتازة للعمل البحثي والتواصل مع كبرى الشركات الصناعية.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "qa-hbku-cse",
+      "country_id": "qatar",
+      "type": "university",
+      "name_ar": "جامعة حمد بن خليفة (مؤسسة قطر)",
+      "name_en": "HBKU — Hamad Bin Khalifa University",
+      "program_name": "M.S. in Computer Science & Engineering (Robotics, AI & Biomedical Devices)",
+      "tracks": [
+        "general_engineering",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية للمتفوقين (HBKU Scholarship)",
+        "راتب شهري ممتاز يبلغ قرابة 5,000 ريال قطري لطلاب الماجستير",
+        "سكن جامعي راقي في المدينة التعليمية بالدوحة",
+        "تذكرة طيران سنوية ذهاب وعودة وتأمين صحي"
+      ],
+      "status": "open",
+      "deadline": "2027-02-01",
+      "expected_opening": "أكتوبر - فبراير سنوياً",
+      "apply_url": "https://admissions.hbku.edu.qa/",
+      "source_url": "https://www.hbku.edu.qa/en/admissions",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو حاسب أو كهرباء أو هندسة طبية حيوية",
+        "min_gpa": "جيد جداً فأعلى (3.2 / 4.0 أو ما يعادله)",
+        "language_tests": "IELTS Academic 6.5 أو TOEFL iBT 79 (مع إمكانية الإعفاء إذا كانت الدراسة بالإنجليزية)",
+        "skills_and_qualifications": [
+          "مهارات برمجة متقدمة في Python و C++ وتعلم الآلة (Machine Learning)",
+          "اهتمام بحثي بالروبوتات الذكية أو الأجهزة الطبية الحيوية والبايو ميكاترونيكس",
+          "تواصل مبدئي مفضل مع أحد أعضاء هيئة التدريس في كلية العلوم والهندسة (CSE)"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية (CV)",
+          "بيان الغرض الشخصي (Personal Statement)",
+          "كشف الدرجات وشهادة البكالوريوس الرسمية",
+          "خطابا توصية أكاديميان",
+          "شهادة IELTS أو TOEFL أو إثبات الدراسة بالإنجليزية",
+          "صورة جواز السفر"
+        ]
+      },
+      "arabic_summary": "جامعة بحثية متقدمة في المدينة التعليمية بقطر بجوار أفرع جامعات أمريكية كبرى مثل CMU-Q و Texas A&M، وتتميز بمشاريع بحثية ممولة في الذكاء الاصطناعي والروبوتات والأنظمة الحيوية المدمجة.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "qa-qu-grad",
+      "country_id": "qatar",
+      "type": "university",
+      "name_ar": "جامعة قطر — منحة مساعد باحث للدراسات العليا",
+      "name_en": "Qatar University (Graduate Assistantship)",
+      "program_name": "M.Sc. in Mechanical Engineering / Electrical Engineering (Mechatronics & Control)",
+      "tracks": [
+        "mechatronics",
+        "automation",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية وتكاليف الكتب",
+        "راتب شهري تنافسي مقابل العمل كمساعد باحث (Graduate Assistant)",
+        "سكن جامعي مجاني شامل المواصلات الداخلية",
+        "تذاكر سفر سنوية وتأمين صحي"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "فبراير - مارس 2027",
+      "apply_url": "https://www.qu.edu.qa/students/admission/graduate",
+      "source_url": "https://www.qu.edu.qa/students/admission/scholarships",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء",
+        "min_gpa": "2.8 / 4.0 للقبول، ويُفضل 3.3 فأعلى للحصول على منحة مساعد باحث",
+        "language_tests": "IELTS 6.0 أو TOEFL iBT 68 فأعلى",
+        "skills_and_qualifications": [
+          "إتقان التصميم الميكانيكي (SolidWorks / ANSYS) والتحكم الآلي",
+          "القدرة على التدريس المعملي المساعد أو العمل على مشاريع ممولة من QNRF",
+          "ملخص واضح لمشروع التخرج وأي خبرة عملية"
+        ],
+        "required_documents": [
+          "نموذج التقديم الإلكتروني لجامعة قطر",
+          "شهادة البكالوريوس وكشف الدرجات الموثق",
+          "السيرة الذاتية (CV)",
+          "خطابا توصية من دكاترة القسم",
+          "شهادة اللغة الإنجليزية",
+          "جواز سفر ساري"
+        ]
+      },
+      "arabic_summary": "الجامعة الوطنية الرائدة في قطر، وتوفر لخريجي الهندسة المتميزين وظائف مساعد باحث وتدريس (GA) تغطي كامل الرسوم والمعيشة وتمنح خبرة بحثية تطبيقية قوية.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "tr-turkiye-burslari",
+      "country_id": "turkey",
+      "type": "embassy",
+      "name_ar": "المنحة التركية الحكومية (Türkiye Bursları)",
+      "name_en": "Türkiye Scholarships (Türkiye Bursları)",
+      "program_name": "منحة الماجستير الحكومية في جميع الجامعات التركية المرموقة",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من المصروفات الدراسية مع اختيار حتى 12 جامعة تركية",
+        "راتب شهري لطلاب الماجستير",
+        "سكن جامعي مجاني شامل وجبتين يومياً",
+        "سنة تحضيرية مجانية لتعلم اللغة التركية",
+        "تذاكر طيران ذهاب عند البداية وعودة عند التخرج + تأمين صحي حكومي شامل"
+      ],
+      "status": "open",
+      "deadline": "2027-02-20",
+      "expected_opening": "10 يناير - 20 فبراير سنوياً",
+      "apply_url": "https://tbbs.turkiyeburslari.gov.tr/",
+      "source_url": "https://www.turkiyeburslari.gov.tr/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو أي تخصص هندسي ذي صلة",
+        "min_gpa": "75% فأعلى كحد أدنى للتقديم على الماجستير",
+        "language_tests": "غير إلزامي للتقديم المبدئي — لكن IELTS/TOEFL و GRE مطلوبة للبرامج الإنجليزية في METU و ITU و Boğaziçi",
+        "skills_and_qualifications": [
+          "ألا يتجاوز العمر 30 عاماً للماجستير",
+          "صياغة مقترح بحثي (Research Proposal) واضح ومرتبط باحتياجات الهندسة والصناعة",
+          "أنشطة طلابية، تطوع، أو مشاريع مسابقات روبوتات (مثل Teknofest أو ROV)"
+        ],
+        "required_documents": [
+          "صورة جواز السفر أو البطاقة الوطنية",
+          "شهادة البكالوريوس وكشف الدرجات الكامل",
+          "خطاب النوايا ومقترح البحث (Letter of Intent)",
+          "خطابا توصية أكاديميان أو مهنيان",
+          "شهادات الدورات والجوائز والأنشطة التطوعية",
+          "نتائج اختبارات دولية (IELTS / TOEFL / GRE) إن وجدت"
+        ]
+      },
+      "arabic_summary": "أشهر منحة حكومية ممولة بالكامل في تركيا، تتيح التقديم في استمارة واحدة لأفضل الجامعات الهندسية مثل METU و ITU و Yıldız Technical و Sabancı، وتُعد خياراً مثالياً في الأولوية الثانية لخريجي الميكاترونيكس.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "tr-koc-grad",
+      "country_id": "turkey",
+      "type": "university",
+      "name_ar": "جامعة كوتش التركية",
+      "name_en": "Koç University",
+      "program_name": "M.S. in Mechanical Engineering / Biomedical Sciences & Engineering (Robotics & Haptics)",
+      "tracks": [
+        "robotics",
+        "biomechatronics",
+        "mechatronics",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من الرسوم الدراسية لجميع المقبولين في الماجستير بأطروحة",
+        "راتب شهري مجزي يغطي المعيشة في إسطنبول",
+        "سكن جامعي مجاني أو بدل سكن شهري",
+        "تأمين صحي خاص وبدل وجبات وتنقلات ومؤتمرات دولية"
+      ],
+      "status": "open",
+      "deadline": "2027-03-15",
+      "expected_opening": "نوفمبر - مايو (جولات متعددة)",
+      "apply_url": "https://gsse.ku.edu.tr/en/admissions/",
+      "source_url": "https://gsse.ku.edu.tr/en/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو هندسة حيوية",
+        "min_gpa": "3.0 / 4.0 فأعلى (المنافسة أعلى للمختبرات البحثية)",
+        "language_tests": "TOEFL iBT 80 فأعلى (إلزامي — تقبل الجامعة أيضاً YDS في بعض الحالات) + GRE Quantitative 155+",
+        "skills_and_qualifications": [
+          "اهتمام بحثي بـ Haptics، الروبوتات الجراحية والطبية، أو الروبوتات اللينة (Soft Robotics)",
+          "إتقان C++ / Python و MATLAB والنمذجة الديناميكية",
+          "توافق واضح مع أحد مختبرات كلية العلوم والهندسة (GSSE)"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية (CV)",
+          "خطاب الدافع (Statement of Purpose) يذكر الأساتذة المستهدفين",
+          "كشف الدرجات الرسمي بالإنجليزية",
+          "2 إلى 3 خطابات توصية",
+          "نتيجة TOEFL iBT",
+          "نتيجة اختبار GRE"
+        ]
+      },
+      "arabic_summary": "جامعة كوتش في إسطنبول من أعلى الجامعات تصنيفاً في تركيا وتمتلك مختبرات عالمية في الروبوتات اللمسية (Haptics) والبايو ميكاترونيكس، وتدرس بالكامل باللغة الإنجليزية مع تمويل كامل سخي للمقبولين.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "tr-itu-mechatronics",
+      "country_id": "turkey",
+      "type": "university",
+      "name_ar": "جامعة إسطنبول التقنية (ITU)",
+      "name_en": "Istanbul Technical University (ITU)",
+      "program_name": "M.Sc. in Mechatronics Engineering (100% English)",
+      "tracks": [
+        "mechatronics",
+        "automation",
+        "robotics"
+      ],
+      "funding_type": "partial",
+      "funding_details": [
+        "رسوم دراسية حكومية منخفضة جداً مقارنة بأوروبا",
+        "إمكانية الحصول على تمويل بحثي جزئي عبر مشاريع TÜBİTAK مع المشرفين",
+        "دعم سكني ومواصلات طلابية مخفضة داخل إسطنبول"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "مايو - يونيو 2027",
+      "apply_url": "https://lee.itu.edu.tr/en/prospective-students",
+      "source_url": "https://www.itu.edu.tr/en",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو تحكم وأتمتة أو إلكترونيات",
+        "min_gpa": "2.75 / 4.0 كحد أدنى",
+        "language_tests": "TOEFL iBT 72 أو اجتياز امتحان الكفاءة الإنجليزي للجامعة (ITU Proficiency) + GRE 152+",
+        "skills_and_qualifications": [
+          "خبرة في تصميم الأنظمة الكهروميكانيكية والأنظمة المدمجة",
+          "معرفة بأنظمة التحكم الصناعي والروبوتات الصناعية",
+          "اجتياز المقابلة العلمية مع قسم الميكاترونيكس"
+        ],
+        "required_documents": [
+          "شهادة التخرج وكشف الدرجات مترجم ومصدق",
+          "نتيجة اختبار GRE",
+          "شهادة اللغة الإنجليزية",
+          "السيرة الذاتية وخطاب الدافع",
+          "خطابا توصية",
+          "صورة جواز السفر"
+        ]
+      },
+      "arabic_summary": "أعرق جامعة تقنية وهندسية في تركيا وتقدم برنامج ماجستير متخصص بالكامل في هندسة الميكاترونيكس بالإنجليزية، ويمكن دمج القبول فيها مع المنحة التركية أو العمل ضمن مشاريع TÜBİTAK البحثية.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "de-daad-epos",
+      "country_id": "germany",
+      "type": "embassy",
+      "name_ar": "منحة الهيئة الألمانية للتبادل الأكاديمي (DAAD)",
+      "name_en": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "program_name": "منح DAAD للماجستير الهندسي في الجامعات الألمانية",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "راتب شهري بقيمة 992 يورو لتغطية السكن والمعيشة",
+        "الدراسة مجانية في الجامعات الألمانية الحكومية",
+        "تأمين صحي وتأمين ضد الحوادث والمسؤولية الشخصية بالكامل",
+        "بدل تذاكر طيران ذهاب وعودة",
+        "كورس لغة ألمانية مجاني لمدة شهرين إلى 6 أشهر قبل الدراسة"
+      ],
+      "status": "open",
+      "deadline": "2027-03-01",
+      "expected_opening": "أغسطس - مارس (حسب البرنامج المختار)",
+      "apply_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+      "source_url": "https://www.daad.de/en/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة (ميكاترونيكس، ميكانيكا، كهرباء، تحكم) بتقدير مرتفع",
+        "min_gpa": "جيد جداً فأعلى (أعلى 25% من الدفعة — ما يعادل 2.0 أو أفضل بالنظام الألماني)",
+        "language_tests": "IELTS 6.5 أو TOEFL iBT 88 للبرامج الإنجليزية (ولا يُشترط الألمانية للبرامج الإنجليزية)",
+        "skills_and_qualifications": [
+          "خبرة عملية لا تقل عن سنتين لبرامج EPOS (بينما منح DAAD الأخرى لبعض الدول لا تشترط سنتين)",
+          "رؤية مهنية واضحة لربط الدراسة بتطوير الصناعة والأتمتة في بلدك",
+          "إلمام بالأنظمة الصناعية والهندسة الرقمية"
+        ],
+        "required_documents": [
+          "استمارة التقديم الرسمية لمنحة DAAD",
+          "السيرة الذاتية بنموذج Europass موقعة باليد",
+          "خطاب دافع قوي (Motivation Letter) بحد أقصى صفحتين",
+          "شهادة خبرة عمل مختومة وموقعة",
+          "شهادة البكالوريوس وكشف الدرجات مترجم وموثق",
+          "شهادة اللغة الإنجليزية وخطابات التوصية"
+        ]
+      },
+      "arabic_summary": "أقوى منحة حكومية ألمانية لخريجي الهندسة، وتوفر بوابة مثالية لبرامج الماجستير الألمانية المتقدمة في الأتمتة والميكاترونيكس مع تمويل معيشي كامل وكورس لغة ألمانية وفرص عمل ممتازة في السوق الألماني بعد التخرج.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "de-rwth-aachen",
+      "country_id": "germany",
+      "type": "university",
+      "name_ar": "جامعة RWTH آخن الألمانية",
+      "name_en": "RWTH Aachen University",
+      "program_name": "M.Sc. in Robotic Systems Engineering / Automation Engineering",
+      "tracks": [
+        "automation",
+        "mechatronics",
+        "robotics",
+        "general_engineering"
+      ],
+      "funding_type": "partial",
+      "funding_details": [
+        "دراسة شبه مجانية في البرامج الحكومية أو رسوم مخفضة لبرامج RWTH Academy مع منح تفوق جزئية (Deutschlandstipendium بقيمة 300 يورو/شهر)",
+        "إمكانية العمل داخل المعامل كمساعد طالب بحثي (HiWi) براتب يساعد في تغطية المعيشة",
+        "تذكرة مواصلات طلابية شاملة لولاية شمال الراين"
+      ],
+      "status": "closed",
+      "deadline": "2026-11-15",
+      "expected_opening": "سبتمبر - نوفمبر 2027 (للطلاب الدوليين)",
+      "apply_url": "https://www.rwth-aachen.de/go/id/a/?lidx=1",
+      "source_url": "https://www.academy.rwth-aachen.de/en/education-formats/msc-degree-programmes",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء مع رصيد كافٍ من الرياضيات والتحكم والميكانيكا",
+        "min_gpa": "جيد جداً فأعلى (ما يعادل 2.5 أو أفضل في النظام الألماني)",
+        "language_tests": "IELTS 6.5 أو TOEFL iBT 90 + اختبار GRE (إلزامي لغير خريجي الاتحاد الأوروبي في كثير من البرامج)",
+        "skills_and_qualifications": [
+          "أساس رياضي وميكانيكي قوي (Dynamics, Kinematics, Control Engineering)",
+          "خبرة في ROS و C++ والروبوتات الصناعية (KUKA / ABB)",
+          "تطابق دقيق في توصيف المقررات (Module Handbook)"
+        ],
+        "required_documents": [
+          "شهادة البكالوريوس وكشف الدرجات",
+          "توصيف المقررات الدراسية (Course/Module Description) بالإنجليزية",
+          "نتيجة اختبار GRE الرسمية",
+          "شهادة IELTS أو TOEFL",
+          "السيرة الذاتية وخطاب الدافع",
+          "إثبات التدريب الصناعي أو الخبرة العملية"
+        ]
+      },
+      "arabic_summary": "واحدة من أعظم الجامعات الهندسية في أوروبا في الميكانيكا والأتمتة والروبوتات الصناعية، ولها ارتباط وثيق بكبرى الشركات الألمانية مثل Bosch و Siemens و KUKA.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "nl-tudelft-vaneffen",
+      "country_id": "netherlands",
+      "type": "university",
+      "name_ar": "جامعة دلفت للتكنولوجيا — منحة Van Effen",
+      "name_en": "TU Delft — Justus & Louise van Effen Excellence Scholarship",
+      "program_name": "M.Sc. in Robotics / Mechanical Engineering (BioMechanical Design & Mechatronics)",
+      "tracks": [
+        "robotics",
+        "biomechatronics",
+        "mechatronics",
+        "automation"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية الدولية المرتفعة في هولندا",
+        "منحة معيشية كاملة تغطي السكن والطعام والتأمين طوال السنتين",
+        "عضوية في مجتمع المنح (Scholarship Club) وورش عمل قيادية"
+      ],
+      "status": "closed",
+      "deadline": "2026-12-01",
+      "expected_opening": "أكتوبر 2027 (الإغلاق في 1 ديسمبر سنوياً)",
+      "apply_url": "https://www.tudelft.nl/en/education/practical-matters/scholarships/justus-louise-van-effen-excellence-scholarships",
+      "source_url": "https://www.tudelft.nl/en/education/programmes/masters/robotics/msc-robotics",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو طيران",
+        "min_gpa": "ممتاز — 80% فأعلى (ضمن أعلى 10% من الدفعة)",
+        "language_tests": "IELTS Academic 7.0 (بحد أدنى 6.5 في كل قسم) أو TOEFL iBT 100",
+        "skills_and_qualifications": [
+          "سجل أكاديمي متميز ومشاريع روبوتات أو بايو ميكاترونيكس (مثل الهياكل الخارجية والأطراف الصناعية)",
+          "مهارات برمجية عالية في C++ و Python و ROS2",
+          "إتقان النمذجة الفيزيائية والتحكم المتقدم"
+        ],
+        "required_documents": [
+          "استمارة التقديم للماجستير + نموذج طلب المنحة",
+          "خطابا توصية أكاديميان",
+          "السيرة الذاتية الأكاديمية (CV)",
+          "خطاب دافع مخصص للمنحة والبرنامج",
+          "شهادة IELTS 7.0 أو TOEFL 100",
+          "كشف الدرجات وتوصيف المقررات + جواز السفر"
+        ]
+      },
+      "arabic_summary": "TU Delft من أفضل 10 جامعات هندسية عالمياً وتمتلك برامج استثنائية في Robotics و BioMechanical Design؛ تغلق منحتها الكاملة مبكراً في 1 ديسمبر من كل عام لذا يجب التجهيز لها منذ الصيف.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ch-eth-zurich-esop",
+      "country_id": "switzerland",
+      "type": "university",
+      "name_ar": "المعهد الفيدرالي السويسري للتكنولوجيا زيورخ (ETH Zurich)",
+      "name_en": "ETH Zurich — Excellence Scholarship & Opportunity Programme (ESOP)",
+      "program_name": "M.Sc. in Robotics, Systems and Control",
+      "tracks": [
+        "robotics",
+        "mechatronics",
+        "biomechatronics",
+        "automation"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية",
+        "منحة معيشية سخية بقيمة 12,000 فرنك سويسري لكل فصل دراسي (48,000 فرنك للسنتين)",
+        "إشراف أكاديمي مباشر وتوجيه بحثي خاص لطلاب ESOP"
+      ],
+      "status": "closed",
+      "deadline": "2026-11-30",
+      "expected_opening": "1 نوفمبر - 30 نوفمبر 2027",
+      "apply_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+      "source_url": "https://master-robotics.ethz.ch/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو علوم حاسب",
+        "min_gpa": "ممتاز مع مرتبة الشرف (ضمن أفضل 10% على الدفعة — GPA 3.7+/4.0)",
+        "language_tests": "IELTS 7.0 أو TOEFL iBT 100 + GRE مطلوب للعديد من المتقدمين الدوليين",
+        "skills_and_qualifications": [
+          "مقترح مبدئي لأطروحة الماجستير (Pre-proposal for Master's Thesis) أصلي ومبتكر",
+          "إتقان عميق للروبوتات، الرؤية الحاسوبية، والتحكم غير الخطي أو الهندسة العصبية الحيوية",
+          "خبرة بحثية أو أبحاث منشورة ترفع فرص القبول بشدة"
+        ],
+        "required_documents": [
+          "مقترح أطروحة الماجستير (Pre-proposal)",
+          "السيرة الذاتية الأكاديمية المفصلة",
+          "كشف الدرجات وشهادة ترتيب الدفعة (Ranking Certificate)",
+          "خطابا توصية من أساتذة جامعيين",
+          "شهادة IELTS / TOEFL + نتيجة GRE",
+          "توصيف المقررات الدراسية"
+        ]
+      },
+      "arabic_summary": "برنامج M.Sc. in Robotics, Systems and Control في ETH Zurich هو الحلم الأكبر لمهندسي الروبوتات والميكاترونيكس في أوروبا، ومنحة ESOP تغطي كل مصاريف المعيشة والدراسة في سويسرا للطلاب الأوائل.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "hu-stipendium-hungaricum",
+      "country_id": "hungary",
+      "type": "embassy",
+      "name_ar": "منحة الحكومة المجرية (Stipendium Hungaricum)",
+      "name_en": "Stipendium Hungaricum Scholarship Programme",
+      "program_name": "منح الماجستير في الجامعات المجرية (BME و University of Debrecen وغيرها)",
+      "tracks": [
+        "mechatronics",
+        "automation",
+        "general_engineering",
+        "robotics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من الرسوم الدراسية طوال مدة الدراسة",
+        "راتب شهري للمساهمة في المعيشة",
+        "سكن جامعي مجاني أو بدل سكن بقيمة 40,000 فورنت شهرياً",
+        "تأمين صحي مجاني شامل"
+      ],
+      "status": "open",
+      "deadline": "2027-01-15",
+      "expected_opening": "نوفمبر - 15 يناير سنوياً",
+      "apply_url": "https://apply.stipendiumhungaricum.hu/",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء",
+        "min_gpa": "جيد فأعلى (ويُفضل جيد جداً للمنافسة عبر ترشيح وزارة التعليم العالي ببلدك)",
+        "language_tests": "IELTS 6.0 أو TOEFL iBT 72 أو إثبات الدراسة الجامعية باللغة الإنجليزية",
+        "skills_and_qualifications": [
+          "الترشيح عبر الجهة الشريكة في بلد المتقدم (مثل الإدارة المركزية للبعثات في مصر)",
+          "القدرة على اجتياز اختبار القبول والمقابلة الأونلاين للجامعات مثل BME بودابست",
+          "اختيار برنامجين متوافقين تماماً مع بكالوريوس الميكاترونيكس"
+        ],
+        "required_documents": [
+          "خطاب الدافع (Motivation Letter)",
+          "إثبات إجادة اللغة الإنجليزية",
+          "شهادة البكالوريوس وكشف الدرجات مترجمة للإنجليزية",
+          "شهادة طبية حديثة معتمدة",
+          "صورة جواز السفر",
+          "مستندات التقديم الإضافية للجهة المرشحة محلياً"
+        ]
+      },
+      "arabic_summary": "منحة أوروبية ممولة بالكامل وفرص القبول فيها مرتفعة جداً للطلاب العرب خاصة المصريين، وتشمل برامج ماجستير قوية جداً في Mechatronics Engineering بجامعة بودابست للتكنولوجيا (BME).",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "uk-imperial-robotics",
+      "country_id": "uk",
+      "type": "university",
+      "name_ar": "إمبريال كوليدج لندن — منحة كلية الهندسة",
+      "name_en": "Imperial College London — Faculty of Engineering Dean's Scholarship",
+      "program_name": "M.Sc. in Human and Biological Robotics / Applied Machine Learning",
+      "tracks": [
+        "robotics",
+        "biomechatronics",
+        "general_engineering"
+      ],
+      "funding_type": "partial",
+      "funding_details": [
+        "تغطية جزئية للرسوم الدراسية تصل إلى 10,000 - 15,000 جنيه إسترليني",
+        "إمكانية الجمع مع منح خارجية أو دعم بحثي للدكتوراه لاحقاً",
+        "وصول كامل لمعامل الروبوتات الحيوية والذكاء الاصطناعي في لندن"
+      ],
+      "status": "open",
+      "deadline": "2027-03-10",
+      "expected_opening": "أكتوبر - مارس (قبول مستمر على جولات)",
+      "apply_url": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/",
+      "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/human-biological-robotics/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو هندسة طبية بتقدير امتياز أو جيد جداً مرتفع",
+        "min_gpa": "First Class Honours أو ما يعادل 3.5 / 4.0 فأعلى",
+        "language_tests": "IELTS Academic 6.5 (بحد أدنى 6.0 في كل قسم) أو TOEFL iBT 92",
+        "skills_and_qualifications": [
+          "اهتمام بالروبوتات الحيوية (Bio-Robotics)، التفاعل بين الإنسان والروبوت، والأطراف الذكية",
+          "إتقان Python و MATLAB والرياضيات الهندسية",
+          "مشروع تخرج تطبيقي متميز"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية",
+          "بيان شخصي مفصل (Personal Statement)",
+          "كشف الدرجات الرسمي",
+          "خطابا توصية أكاديميان",
+          "شهادة IELTS أو TOEFL"
+        ]
+      },
+      "arabic_summary": "برنامج ماجستير فريد لمدة عام واحد في إمبريال كوليدج لندن يركز على الروبوتات البشرية والبايو ميكاترونيكس؛ التمويل المتاح حالياً من الجامعة جزئي ويمكن دمجه مع منح خارجية.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "it-polimi-dsu",
+      "country_id": "italy",
+      "type": "university",
+      "name_ar": "جامعة بوليتكنيكو دي ميلانو — منحة DSU الإقليمية",
+      "name_en": "Politecnico di Milano (DSU Lombardy Scholarship)",
+      "program_name": "M.Sc. in Automation and Control Engineering / Mechanical Engineering (Mechatronics)",
+      "tracks": [
+        "automation",
+        "mechatronics",
+        "robotics",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من الرسوم الدراسية",
+        "سكن جامعي مجاني أو مساهمة سكنية في ميلانو",
+        "منحة نقدية سنوية تصل إلى 7,000 يورو (مع وجبة يومية مجانية في مطاعم الجامعة)"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "مارس - مايو 2027 (للإلتحاق) و يوليو 2027 (لمنحة DSU)",
+      "apply_url": "https://www.polimi.it/en/prospective-students",
+      "source_url": "https://www.polimi.it/en/students/financial-aid-and-scholarships/dsu-benefits",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو تحكم أو ميكانيكا أو كهرباء",
+        "min_gpa": "جيد جداً فأعلى (حوالي 75% - 80%+)",
+        "language_tests": "IELTS 6.0 أو TOEFL iBT 78 (مقبول جداً وميسّر)",
+        "skills_and_qualifications": [
+          "أساس قوي في الأوتوميشن والتحكم الخطي وغير الخطي والنمذجة",
+          "تجهيز أوراق الدخل الأسري (ISEE Parificato) موثقة ومترجمة للإيطالية للتأهل لمنحة DSU",
+          "تطابق المقررات الهندسية مع متطلبات القسم"
+        ],
+        "required_documents": [
+          "كشف الدرجات وشهادة البكالوريوس وتوصيف المقررات",
+          "السيرة الذاتية وخطاب الدافع (Statement of Purpose)",
+          "خطاب توصية واحد على الأقل",
+          "شهادة IELTS / TOEFL",
+          "أوراق إثبات الدخل والعقارات العائلية الموثقة (لتقديم DSU بعد القبول)"
+        ]
+      },
+      "arabic_summary": "بوليتكنيكو دي ميلانو هي أفضل جامعة هندسية في إيطاليا وتقدم برامج إنجليزية قوية جداً في الأوتوميشن والميكاترونيكس، وتُعد منحة DSU من أكثر المنح الأوروبية ضماناً ومرونة من حيث التمويل الكامل.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "us-fulbright-egypt",
+      "country_id": "usa",
+      "type": "embassy",
+      "name_ar": "منحة فولبرايت للماجستير (Fulbright Foreign Student Program)",
+      "name_en": "Fulbright Master's Degree Program",
+      "program_name": "منحة الماجستير الممولة بالكامل في الجامعات الأمريكية",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "تغطية كاملة للرسوم الدراسية في إحدى الجامعات الأمريكية المرموقة",
+        "راتب شهري شامل للسكن والمعيشة في الولايات المتحدة",
+        "تذاكر طيران ذهاب وعودة + بدل كتب واستقرار",
+        "تأمين صحي شامل وإجراءات تأشيرة J-1 مجانية"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "فبراير - مايو 2027",
+      "apply_url": "https://fulbright-egypt.org/program/student/",
+      "source_url": "https://foreign.fulbrightonline.org/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو أي تخصص هندسي (تُقبل التخصصات التكنولوجية والهندسية بالكامل)",
+        "min_gpa": "جيد جداً فأعلى (3.0 / 4.0 أو ما يعادله)",
+        "language_tests": "TOEFL iBT 80 أو IELTS 6.5 (يمكن التقديم بـ TOEFL ITP مبدئياً في بعض المكاتب ثم أخذ iBT لاحقاً)",
+        "skills_and_qualifications": [
+          "القيادة المجتمعية ورؤية واضحة للأثر التنموي والتكنولوجي عند العودة",
+          "صياغة خطة دراسية (Study Objective) محكمة تربط بين الميكاترونيكس وتطبيقاتها المستقبلية",
+          "اجتياز المقابلة الشخصية باللغة الإنجليزية"
+        ],
+        "required_documents": [
+          "استمارة فولبرايت الإلكترونية",
+          "مقال الأهداف الدراسية (Study Objective) ومقال السيرة الذاتية (Personal Statement)",
+          "3 خطابات توصية",
+          "شهادة التخرج وكشف الدرجات الرسمي بالإنجليزية",
+          "السيرة الذاتية (CV)",
+          "شهادة اختبار اللغة الإنجليزية وصورة جواز السفر"
+        ]
+      },
+      "arabic_summary": "أعرق منحة أمريكية حكومية للماجستير الممول بالكامل، وتتكفل بالتقديم والقبول في أفضل الجامعات الأمريكية مع دعم كامل قبل وأثناء السفر، وهي خيار ذهبي لخريجي الميكاترونيكس الطموحين.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "us-cmu-robotics",
+      "country_id": "usa",
+      "type": "university",
+      "name_ar": "جامعة كارنيجي ميلون — معهد الروبوتات (CMU RI)",
+      "name_en": "Carnegie Mellon University — Robotics Institute",
+      "program_name": "M.S. in Robotics (MSR) — Research Assistantship Track",
+      "tracks": [
+        "robotics",
+        "mechatronics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية للطلاب المدعومين كـ Graduate Research Assistants",
+        "راتب شهري تنافسي طوال العامين يغطي تكاليف المعيشة في بيتسبرغ",
+        "تأمين صحي جامعي ودعم لحضور مؤتمرات الروبوتات العالمية (ICRA / IROS)"
+      ],
+      "status": "closed",
+      "deadline": "2026-12-10",
+      "expected_opening": "سبتمبر - ديسمبر 2027",
+      "apply_url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/",
+      "source_url": "https://www.cs.cmu.edu/academics/graduate-admissions",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو روبوتات أو علوم حاسب أو كهرباء أو ميكانيكا",
+        "min_gpa": "تنافسي جداً — 3.6 / 4.0 فأعلى",
+        "language_tests": "TOEFL iBT 100+ أو IELTS 7.5+ (اختبار GRE اختياري حالياً)",
+        "skills_and_qualifications": [
+          "سجل بحثي متميز (أوراق بحثية في مؤتمرات IEEE أو مشاريع روبوتات متقدمة)",
+          "إتقان عميق لـ C++, Python, ROS2, Computer Vision, Motion Planning",
+          "تحديد 3 مشرفين بحثيين في معهد الروبوتات تتوافق اهتماماتك مع معاملهم"
+        ],
+        "required_documents": [
+          "بيان الغرض البحثي (Statement of Purpose)",
+          "السيرة الذاتية الأكاديمية + رابط Portfolio / GitHub",
+          "3 خطابات توصية بحثية قوية",
+          "كشف الدرجات الرسمي",
+          "فيديو تعريفي قصير (اختياري ومفضل في CMU)",
+          "شهادة IELTS أو TOEFL"
+        ]
+      },
+      "arabic_summary": "معهد الروبوتات في جامعة كارنيجي ميلون هو الأول عالمياً في مجال الروبوتات، وبرنامج MSR البحثي يفتح أبواباً غير محدودة في الذكاء الاصطناعي والروبوتات الذاتية والبايو ميكاترونيكس.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "us-mit-biomechatronics-ra",
+      "country_id": "usa",
+      "type": "university",
+      "name_ar": "زمالة بحثية — مختبر الأنظمة الحيوية والميكاترونيكس (MIT / US Labs)",
+      "name_en": "MIT Biomechatronics & Wearable Robotics Research Fellowship",
+      "program_name": "Funded Graduate Research Assistantship (MS/PhD) — Bio-Mechatronics & Exoskeletons",
+      "tracks": [
+        "biomechatronics",
+        "robotics",
+        "mechatronics",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "تمويل كامل للرسوم الدراسية عبر منحة المختبر البحثي (RA Stipend)",
+        "راتب شهري ممتاز يغطي المعيشة في بوسطن / كامبريدج",
+        "تأمين صحي شامل وميزانية معدات ونماذج أولية (Prototyping Budget)"
+      ],
+      "status": "open",
+      "deadline": "2027-02-12",
+      "expected_opening": "مفتوح حالياً للتقديم المباشر لدورة خريف 2027",
+      "apply_url": "https://www.media.mit.edu/groups/biomechatronics/overview/",
+      "source_url": "https://www.linkedin.com/jobs/",
+      "source_type": "linkedin",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو هندسة طبية حيوية",
+        "min_gpa": "3.5 / 4.0 فأعلى",
+        "language_tests": "TOEFL iBT 100 أو IELTS 7.0",
+        "skills_and_qualifications": [
+          "خبرة عملية في تصميم الأنظمة المدمجة (STM32 / Embedded C++) وحساسات EMG / IMU",
+          "إجادة التصميم الميكانيكي (SolidWorks) والطباعة ثلاثية الأبعاد والـ Actuators",
+          "ملف أعمال (Portfolio) يوثق مشاريع هاردوير حقيقية ومجربة",
+          "شغف بتطوير الأطراف الصناعية الذكية والهياكل الخارجية (Exoskeletons)"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية (CV)",
+          "بورتفوليو هندسي مرئي (Hardware Portfolio PDF / Website)",
+          "خطاب دافع بحثي مخصص لمختبر البايو ميكاترونيكس",
+          "كشف الدرجات الرسمي",
+          "3 خطابات توصية من مشرفين بحثيين أو مشاريع تخرج",
+          "نتيجة اختبار اللغة الإنجليزية"
+        ]
+      },
+      "arabic_summary": "فرصة بحثية ممولة بالكامل تم رصدها عبر إعلانات المختبرات الأكاديمية على LinkedIn لمهندسي الميكاترونيكس ذوي الخبرة العملية في الهاردوير وحساسات الإشارات الحيوية (EMG) والروبوتات القابلة للارتداء.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ca-waterloo-mechatronics",
+      "country_id": "canada",
+      "type": "university",
+      "name_ar": "جامعة واترلو الكندية — ماجستير الميكاترونيكس البحثي",
+      "name_en": "University of Waterloo — MASc in Mechanical & Mechatronics Engineering",
+      "program_name": "MASc in Mechanical & Mechatronics Engineering (Autonomous Systems & Robotics)",
+      "tracks": [
+        "mechatronics",
+        "automation",
+        "robotics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "حد أدنى مضمون للتمويل البحثي (Graduate Research Studentship) يغطي المعيشة",
+        "منحة International Master's Award of Excellence (IMAE) لتغطية فارق الرسوم الدولية",
+        "فرص عمل إضافية كمساعد تدريس (Teaching Assistantship)"
+      ],
+      "status": "open",
+      "deadline": "2027-02-10",
+      "expected_opening": "أكتوبر - 1 فبراير (لدورة الخريف)",
+      "apply_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/mechanical-and-mechatronics-engineering-master-applied-science-masc",
+      "source_url": "https://uwaterloo.ca/mechanical-mechatronics-engineering/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو أنظمة تحكم",
+        "min_gpa": "80% فأعلى (ما يعادل B+ / 3.3+ في آخر سنتين دراسيتين)",
+        "language_tests": "IELTS Academic 6.5 (الكتابة والتحدث 6.0) أو TOEFL iBT 80",
+        "skills_and_qualifications": [
+          "التواصل المسبق مع مشرف بحثي (Professor) في قسم الميكاترونيكس قبل التقديم يُضاعف فرص القبول والتمويل",
+          "خبرة في ROS2، المركبات ذاتية القيادة، أو التحكم الصناعي الذكي",
+          "مهارات برمجة قوية في C++ و Python و MATLAB"
+        ],
+        "required_documents": [
+          "كشف الدرجات الرسمي وشهادة البكالوريوس",
+          "السيرة الذاتية (CV)",
+          "خطاب الاهتمامات البحثية (Statement of Interest)",
+          "3 خطابات توصية أكاديمية",
+          "شهادة IELTS أو TOEFL",
+          "معلومات تواصل المشرف المحتمل (إن وجد)"
+        ]
+      },
+      "arabic_summary": "جامعة واترلو تُلقب بـ «وادي السيليكون الكندي» وتمتلك أحد أقوى أقسام هندسة الميكاترونيكس في أمريكا الشمالية بتمويل بحثي ممتاز لطلاب الـ MASc.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "cn-csc-gov",
+      "country_id": "china",
+      "type": "embassy",
+      "name_ar": "منحة الحكومة الصينية (CSC)",
+      "name_en": "Chinese Government Scholarship (CSC — Type A & Type B)",
+      "program_name": "منح الماجستير الهندسي بالإنجليزية في كبرى الجامعات الصينية",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من المصروفات الدراسية طوال مدة البرنامج (2-3 سنوات)",
+        "سكن جامعي مجاني أو بدل سكن شهري",
+        "راتب شهري 3,000 يوان صيني لطلاب الماجستير",
+        "تأمين طبي شامل داخل الصين"
+      ],
+      "status": "open",
+      "deadline": "2027-03-15",
+      "expected_opening": "ديسمبر - مارس سنوياً",
+      "apply_url": "https://studyinchina.csc.edu.cn/",
+      "source_url": "https://www.campuschina.org/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو أتمتة",
+        "min_gpa": "جيد جداً فأعلى (يُفضل 3.0 / 4.0 فأعلى للجامعات المصنفة C9)",
+        "language_tests": "IELTS 6.0 أو TOEFL iBT 80 أو شهادة إثبات الدراسة بالإنجليزية (English Proficiency Certificate) في العديد من الجامعات",
+        "skills_and_qualifications": [
+          "الحصول على خطاب قبول مبدئي من مشرف صيني (Pre-Acceptance Letter) يرفع فرصة القبول بشكل هائل",
+          "العمر أقل من 35 عاماً لبرنامج الماجستير",
+          "خطة بحثية واضحة في الروبوتات أو التصنيع الذكي أو الميكاترونيكس"
+        ],
+        "required_documents": [
+          "استمارة CSC الإلكترونية",
+          "شهادة البكالوريوس وكشف الدرجات موثقة",
+          "خطة الدراسة والبحث (Study Plan — 800 كلمة فأكثر)",
+          "خطابا توصية من أساتذة بدرجة أستاذ أو أستاذ مشارك",
+          "نموذج الفحص الطبي للأجانب (Foreigner Physical Examination Form)",
+          "شهادة خلو من السوابق الجنائية (فيش وتشبيه بالإنجليزية) + شهادة اللغة"
+        ]
+      },
+      "arabic_summary": "الصين اليوم قوة عالمية أولى في الروبوتات والأتمتة الصناعية والسيارات الكهربائية، ومنحة CSC تغطي بالكامل الدراسة بالإنجليزية في نخبة جامعات مثل Tsinghua و SJTU و Harbin Institute of Technology (HIT).",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "cn-tsinghua-me",
+      "country_id": "china",
+      "type": "university",
+      "name_ar": "جامعة تسينغهوا الصينية — كلية الهندسة الميكانيكية",
+      "name_en": "Tsinghua University — Department of Mechanical Engineering",
+      "program_name": "M.Eng. in Mechanical Engineering (Intelligent Manufacturing & Robotics — English)",
+      "tracks": [
+        "mechatronics",
+        "robotics",
+        "automation",
+        "general_engineering"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من الرسوم الدراسية عبر منحة CSC Type B أو منحة حكومة بكين",
+        "سكن جامعي دولي مجاني داخل حرم جامعة تسينغهوا",
+        "مخصص شهري للمعيشة وتأمين صحي شامل"
+      ],
+      "status": "open",
+      "deadline": "2027-02-28",
+      "expected_opening": "أكتوبر - نهاية فبراير سنوياً",
+      "apply_url": "https://gradadmission.tsinghua.edu.cn/",
+      "source_url": "https://www.tsinghua.edu.cn/en/Admissions/Graduate.htm",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو أتمتة",
+        "min_gpa": "3.4 / 4.0 فأعلى",
+        "language_tests": "IELTS 6.5 أو TOEFL iBT 85 (لا يُشترط اللغة الصينية للبرنامج الإنجليزي)",
+        "skills_and_qualifications": [
+          "قدرة قوية على تصميم الأنظمة الكهروميكانيكية والتحكم والروبوتات الصناعية",
+          "إلمام بـ CAD/CAM و Python/C++ وخوارزميات الذكاء الاصطناعي الصناعي",
+          "اجتياز مقابلة فنية أونلاين مع لجنة قسم الهندسة الميكانيكية"
+        ],
+        "required_documents": [
+          "السيرة الذاتية الأكاديمية",
+          "بيان شخصي وخطة بحثية (Personal Statement)",
+          "شهادة التخرج وكشف الدرجات الرسمي",
+          "خطابا توصية من أساتذة جامعيين",
+          "شهادة اللغة الإنجليزية (IELTS / TOEFL)",
+          "جواز السفر ساري المفعول"
+        ]
+      },
+      "arabic_summary": "جامعة تسينغهوا هي الأولى في آسيا ومن بين الأفضل عالمياً في الهندسة والروبوتات والذكاء الاصطناعي، وتقدم برنامج ماجستير بالكامل بالإنجليزية مع فرص تمويل كاملة وبنية مختبرية مذهلة.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sg-singa-nus",
+      "country_id": "singapore",
+      "type": "embassy",
+      "name_ar": "منحة سنغافورة الدولية للخريجين (SINGA — NUS / NTU / A*STAR)",
+      "name_en": "SINGA — Singapore International Graduate Award",
+      "program_name": "Fully Funded PhD / Direct-PhD in Robotics, AI & Bio-Mechatronics",
+      "tracks": [
+        "robotics",
+        "biomechatronics",
+        "general_engineering",
+        "automation"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من الرسوم الدراسية طوال 4 سنوات في NUS أو NTU أو SUTD",
+        "راتب شهري سخي يبدأ من 2,700 دولار سنغافوري ويرتفع إلى 3,200 بعد الامتحان التأهيلي",
+        "منحة تذكرة طيران تصل إلى 1,500 دولار سنغافوري",
+        "بدل استقرار لمرة واحدة بقيمة 1,000 دولار سنغافوري"
+      ],
+      "status": "open",
+      "deadline": "2027-06-01",
+      "expected_opening": "دورتان سنوياً (1 يونيو لالتحاق يناير، و 1 ديسمبر لالتحاق أغسطس)",
+      "apply_url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+      "source_url": "https://www.a-star.edu.sg/Scholarships",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو كهرباء أو ميكانيكا بتفوق (تقبل خريجي البكالوريوس مباشرة للدكتوراه المباشرة)",
+        "min_gpa": "ممتاز أو جيد جداً مرتفع (3.5 / 4.0 فأعلى)",
+        "language_tests": "IELTS / TOEFL و GRE اختيارية وقت التقديم المبدئي، وتُطلب فقط عند الترشيح النهائي حسب الجامعة",
+        "skills_and_qualifications": [
+          "شغف قوي بالبحث العلمي والابتكار في الروبوتات، الأنظمة الذكية، أو الهندسة الحيوية",
+          "اختيار 3 مشرفين بحثيين من قوائم A*STAR / NUS / NTU داخل بوابة التقديم",
+          "مشاريع بحثية أو مشروع تخرج قوي قابل للنشر"
+        ],
+        "required_documents": [
+          "صورة جواز السفر وصورة شخصية حديثة",
+          "شهادة البكالوريوس وكشف الدرجات مترجم للإنجليزية",
+          "خطابا توصية يُرفعان إلكترونياً من الأساتذة",
+          "السيرة الذاتية الأكاديمية والملخص البحثي",
+          "نتائج اختبارات اللغة / GRE (اختيارية عند التقديم)"
+        ]
+      },
+      "arabic_summary": "من أسهل المنح العالمية في خطوات التقديم وأعلاها جودة؛ تتيح لخريج بكالوريوس الميكاترونيكس المتفوق التقديم المباشر على الدكتوراه الممولة بالكامل في جامعات عالمية مثل NUS و NTU دون رسوم تقديم.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "kr-kaist-grad",
+      "country_id": "south_korea",
+      "type": "university",
+      "name_ar": "معهد كوريا المتقدم للعلوم والتكنولوجيا (KAIST)",
+      "name_en": "KAIST — Korea Advanced Institute of Science and Technology",
+      "program_name": "M.S. in Mechanical Engineering / Robotics Program (KAIST Scholarship)",
+      "tracks": [
+        "mechatronics",
+        "robotics",
+        "automation",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء 100% من الرسوم الدراسية لجميع المقبولين على منحة KAIST",
+        "راتب شهري مضمون يبدأ من 350,000 وون ويصل لأكثر من 1,100,000 وون مع دعم المختبر",
+        "تأمين صحي وطني كوري وسكن جامعي بتكلفة رمزية جداً"
+      ],
+      "status": "open",
+      "deadline": "2027-03-25",
+      "expected_opening": "مارس (لخريف) و أغسطس (لربيع)",
+      "apply_url": "https://admission.kaist.ac.kr/intl-graduate/",
+      "source_url": "https://me.kaist.ac.kr/en/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو هندسة حيوية",
+        "min_gpa": "جيد جداً فأعلى (3.2 / 4.0 فأعلى)",
+        "language_tests": "IELTS 6.5 أو TOEFL iBT 83 فأعلى (الدراسة بالكامل بالإنجليزية)",
+        "skills_and_qualifications": [
+          "معرفة قوية بالروبوتات الشبيهة بالبشر (Humanoid Robotics) أو الهياكل القابلة للارتداء والتحكم الذكي",
+          "إتقان C++ و ROS و MATLAB والتصميم الكهروميكانيكي",
+          "التواصل مع مشرفين في قسم الهندسة الميكانيكية أو برنامج الروبوتات"
+        ],
+        "required_documents": [
+          "استمارة KAIST الإلكترونية + Statement of Purpose",
+          "شهادة البكالوريوس وكشف الدرجات",
+          "خطابا توصية إلكترونيان",
+          "شهادة IELTS 6.5 أو TOEFL 83",
+          "السيرة الذاتية وإثبات الجنسية (جواز السفر)",
+          "قائمة الجوائز أو الأبحاث المنشورة (إن وجدت)"
+        ]
+      },
+      "arabic_summary": "KAIST هو معهد الروبوتات والهندسة الأشهر في كوريا الجنوبية (موطن روبوت HUBO)، وتُدرس برامجه بالإنجليزية مع منح تلقائية ممولة بالكامل لنسبة كبيرة جداً من الطلاب الدوليين المقبولين.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "jp-mext-gov",
+      "country_id": "japan",
+      "type": "embassy",
+      "name_ar": "منحة الحكومة اليابانية (MEXT — مسار السفارة)",
+      "name_en": "MEXT Scholarship (Japanese Government — Research Students)",
+      "program_name": "منحة البحث والماجستير في الجامعات اليابانية (Tokyo Tech / UTokyo / Osaka)",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics",
+        "biomechatronics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "إعفاء كامل من رسوم الاختبارات والقبول والمصروفات الدراسية",
+        "راتب شهري ممتاز 144,000 ين ياباني لطلاب الماجستير",
+        "تذاكر طيران دولية ذهاب وعودة",
+        "فصل تمهيدي (Research Student) لمدة 6 أشهر لتعلم اللغة والاندماج في المعمل"
+      ],
+      "status": "upcoming",
+      "deadline": null,
+      "expected_opening": "أبريل - مايو 2027 (عبر السفارة اليابانية)",
+      "apply_url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+      "source_url": "https://www.mext.go.jp/en/",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو إلكترونيات",
+        "min_gpa": "2.30 / 3.00 حسب معادلة MEXT (تقريباً جيد جداً فأعلى)",
+        "language_tests": "امتحان لغة إنجليزية خاص بالسفارة اليابانية + شهادة IELTS/TOEFL تقوّي الملف جداً (لا تُشترط اليابانية للبرامج الإنجليزية)",
+        "skills_and_qualifications": [
+          "إعداد خطة بحثية أكاديمية دقيقة جداً (Field of Study and Research Plan)",
+          "العمر أقل من 35 عاماً",
+          "تحديد جامعات يابانية رائدة في الروبوتات مثل Institute of Science Tokyo (Tokyo Tech سابقاً) أو جامعة طوكيو"
+        ],
+        "required_documents": [
+          "استمارة التقديم لمنحة MEXT",
+          "خطة الدراسة والبحث المفصلة (Research Plan)",
+          "شهادة البكالوريوس وكشف الدرجات الرسمي",
+          "خطاب توصية من عميد الكلية أو المشرف الأكاديمي",
+          "ملخص مشروع التخرج بالإنجليزية",
+          "شهادة الفحص الطبي وشهادات اللغة"
+        ]
+      },
+      "arabic_summary": "اليابان رائدة العالم في الروبوتات الصناعية والميكاترونيكس الدقيق؛ منحة MEXT الحكومية ممولة بالكامل وتتيح الالتحاق بأعرق معامل الروبوتات في طوكيو وأوساكا وطوهوكو.",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "au-australia-awards",
+      "country_id": "australia",
+      "type": "embassy",
+      "name_ar": "منحة الحكومة الأسترالية (Australia Awards)",
+      "name_en": "Australia Awards Scholarships",
+      "program_name": "منح الماجستير الهندسي والتقني في الجامعات الأسترالية (Group of Eight)",
+      "tracks": [
+        "general_engineering",
+        "automation",
+        "mechatronics",
+        "robotics"
+      ],
+      "funding_type": "full",
+      "funding_details": [
+        "تغطية 100% للرسوم الدراسية في أفضل الجامعات الأسترالية (UNSW, Melbourne, Sydney, QUT)",
+        "بدل معيشة نصف شهري مجزي (Contribution to Living Expenses)",
+        "تذاكر طيران ذهاب وعودة + بدل تأسيس واستقرار عند الوصول",
+        "تأمين صحي شامل للطلاب الدوليين (OSHC) وبرنامج تمهيدي أكاديمي"
+      ],
+      "status": "open",
+      "deadline": "2027-04-30",
+      "expected_opening": "1 فبراير - 30 أبريل سنوياً",
+      "apply_url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+      "source_url": "https://www.dfat.gov.au/people-to-people/australia-awards",
+      "source_type": "official",
+      "requirements": {
+        "degree_required": "بكالوريوس هندسة ميكاترونيكس أو ميكانيكا أو كهرباء أو أنظمة صناعية",
+        "min_gpa": "جيد جداً فأعلى (حسب اشتراطات الجامعة الأسترالية المستهدفة)",
+        "language_tests": "IELTS Academic 6.5 (بحد أدنى 6.0 في كل قسم) أو TOEFL iBT 84",
+        "skills_and_qualifications": [
+          "التركيز على تطبيقات الهندسة والأتمتة والطاقة المستدامة في التنمية",
+          "خبرة عملية أو تدريبية موثقة تعزز خطة الأثر التنموي بعد التخرج",
+          "الالتزام بالعودة للوطن لمدة عامين بعد إتمام الدراسة"
+        ],
+        "required_documents": [
+          "شهادة البكالوريوس وكشف الدرجات موثقة ومترجمة",
+          "السيرة الذاتية المهنية والأكاديمية (CV)",
+          "خطابا توصية (أكاديمي ومهني)",
+          "شهادة IELTS / TOEFL سارية",
+          "شهادة الميلاد وصورة جواز السفر",
+          "إجابات مقالات خطة التطوير والأثر التنموي"
+        ]
+      },
+      "arabic_summary": "المنحة الحكومية الأبرز في أستراليا وأوقيانوسيا، تغطي كامل تكاليف الدراسة والمعيشة في جامعات عالمية رائدة في الروبوتات والأتمتة مثل UNSW وجامعة سيدني وجامعة ملبورن.",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}
