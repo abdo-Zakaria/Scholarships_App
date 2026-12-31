@@ -456,6 +456,22 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  max-height: min(68vh, 520px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* Position urgent tooltip inward inside scrollable dropdowns so it never clips */
+.dropdown-list .urgent-bang::after {
+  bottom: auto;
+  top: 50%;
+  left: calc(100% + 8px);
+  transform: translateY(-50%) translateX(4px);
+}
+.dropdown-list .urgent-bang:hover::after,
+.dropdown-list .urgent-bang:focus-visible::after {
+  transform: translateY(-50%) translateX(0);
 }
 
 .dropdown-country-link {

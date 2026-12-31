@@ -228,6 +228,9 @@ function sortOpenUrgentScholarships(list) {
     const tierA = ca ? ca.priority_tier : 99;
     const tierB = cb ? cb.priority_tier : 99;
     if (tierA !== tierB) return tierA - tierB;
+    const prioA = ca?.is_priority ? 0 : 1;
+    const prioB = cb?.is_priority ? 0 : 1;
+    if (prioA !== prioB) return prioA - prioB;
     return compareDeadlinesAsc(a, b);
   });
 }
@@ -353,6 +356,11 @@ function renderScholarshipCard(scholarship, options = {}) {
           ${isEmbassy ? `<span class="badge badge-embassy">🏛️ سفارة / حكومة</span>` : ''}
           ${renderFundingBadge(scholarship.funding_type)}
           ${
+            scholarship.source_type === 'linkedin'
+              ? `<span class="badge badge-source">🔗 جديد من لينكد إن</span>`
+              : ''
+          }
+          ${
             showPriority && country?.is_priority
               ? `<span class="badge badge-priority">⭐ أولوية ${country.priority_tier}</span>`
               : ''
@@ -369,7 +377,6 @@ function renderScholarshipCard(scholarship, options = {}) {
         <div class="card-country-line">
           <span class="flag-emoji" aria-hidden="true">${escapeHtml(country.flag)}</span>
           <span>${escapeHtml(country.name_ar)}</span>
-          ${scholarship.source_type === 'linkedin' ? `<span class="badge badge-source" style="font-size:0.68rem;">LinkedIn</span>` : ''}
         </div>
       `
           : ''
@@ -725,7 +732,7 @@ function renderHomePage() {
           <p>تغطية شاملة لأفضل منح الماجستير والبحث العلمي في الميكاترونيكس، الروبوتات، الأوتوميشن، والبايو ميكاترونيكس — مرتبة حسب أولوية الدول والمواعيد العاجلة.</p>
         </div>
         <div class="home-hero-meta">
-          <span class="meta-chip">📅 آخر تحديث للبيانات: ${escapeHtml(formatArabicDate(state.metadata?.last_updated))}</span>
+          <span class="meta-chip" title="${escapeHtml(formatArabicDate(state.metadata?.last_updated))}">🔄 آخر تحديث تلقائي: <span class="ltr-text">${escapeHtml(state.metadata?.last_updated || '—')}</span></span>
           <a href="#/my-tracker" class="btn btn-secondary btn-sm">🔖 قائمة متابعتي (${getTrackedCount(state.validScholarshipIds)})</a>
         </div>
       </section>
@@ -1863,7 +1870,7 @@ async function init() {
     state.validScholarshipIds = new Set(state.scholarships.map((s) => s.id));
 
     dom.footerMeta.innerHTML = `
-      <span>الإصدار <span class="ltr-text">v${escapeHtml(state.metadata.version)}</span> · آخر تحديث: ${escapeHtml(formatArabicDate(state.metadata.last_updated))}</span>
+      <span>🔄 آخر تحديث تلقائي: <span class="ltr-text">${escapeHtml(state.metadata.last_updated || '—')}</span> · الإصدار <span class="ltr-text">v${escapeHtml(state.metadata.version)}</span></span>
     `;
 
     handleRouteChange(true);

@@ -1,0 +1,289 @@
+{
+  "config_version": "1.0.0",
+  "target_academic_cycle": "2027-2028",
+  "reference_date": "2026-12-31",
+  "applicant_profile": {
+    "degree": "B.Sc. in Mechatronics Engineering",
+    "nationality_focus": "Egyptian / International",
+    "target_degrees": ["M.Sc.", "M.Eng.", "MASc", "Direct-PhD", "Funded Research Assistantship"],
+    "tracks": [
+      "general_engineering",
+      "automation",
+      "mechatronics",
+      "robotics",
+      "biomechatronics"
+    ]
+  },
+  "serper_queries": {
+    "official_deadlines": [
+      {
+        "priority_tier": 1,
+        "country_id": "saudi_arabia",
+        "query": "(\"KAUST\" OR \"KFUPM\" OR \"Study in Saudi Arabia\") graduate scholarship engineering robotics mechatronics deadline 2027"
+      },
+      {
+        "priority_tier": 1,
+        "country_id": "saudi_arabia",
+        "query": "(\"King Saud University\" OR \"King Abdulaziz University\") international graduate scholarship engineering application 2027"
+      },
+      {
+        "priority_tier": 1,
+        "country_id": "qatar",
+        "query": "(\"HBKU\" OR \"Qatar University\") graduate scholarship assistantship engineering robotics AI deadline 2027"
+      },
+      {
+        "priority_tier": 2,
+        "country_id": "turkey",
+        "query": "(\"Turkiye Burslari\" OR \"Koc University\" OR \"Sabanci University\" OR \"Bilkent\") graduate scholarship mechatronics robotics 2027"
+      },
+      {
+        "priority_tier": 2,
+        "country_id": "turkey",
+        "query": "(\"METU\" OR \"ITU Istanbul Technical University\") master mechatronics control automation international admission 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "germany",
+        "query": "(\"DAAD\" OR \"Erasmus Mundus EU4M\" OR \"TUM\" OR \"RWTH Aachen\" OR \"KIT\") master robotics mechatronics scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "netherlands",
+        "query": "(\"TU Delft\" OR \"TU Eindhoven\" OR \"University of Twente\" OR \"NL Scholarship\") robotics biomechatronics scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "switzerland",
+        "query": "(\"ETH Zurich ESOP\" OR \"EPFL Excellence Fellowship\" OR \"Swiss Government Excellence\") robotics master deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "hungary",
+        "query": "(\"Stipendium Hungaricum\" OR \"BME Budapest\") mechatronics master scholarship deadline 2027 Egypt"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "italy",
+        "query": "(\"MAECI\" OR \"Politecnico di Milano\" OR \"Politecnico di Torino\" OR \"Sant'Anna BioRobotics\") scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "uk",
+        "query": "(\"Chevening\" OR \"GREAT Scholarship Egypt\" OR \"Imperial College\" OR \"University of Edinburgh\") robotics bioengineering master 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "france",
+        "query": "(\"Eiffel Excellence Scholarship\" OR \"JEMARO\" OR \"Erasmus Mundus MIR\") robotics master deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "sweden",
+        "query": "(\"Swedish Institute Scholarship\" OR \"KTH\" OR \"Chalmers\") robotics mechatronics master deadline 2027"
+      },
+      {
+        "priority_tier": 4,
+        "country_id": "usa",
+        "query": "(\"Fulbright Egypt\" OR \"MIT Biomechatronics\" OR \"CMU Robotics\" OR \"Georgia Tech\" OR \"Johns Hopkins LCSR\") funded MS PhD deadline 2027"
+      },
+      {
+        "priority_tier": 4,
+        "country_id": "china",
+        "query": "(\"CSC Scholarship\" OR \"ANSO Scholarship\" OR \"Tsinghua\" OR \"SJTU\" OR \"Harbin Institute of Technology\") robotics mechatronics 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "singapore",
+        "query": "(\"SINGA scholarship\" OR \"NUS\" OR \"NTU Singapore\") robotics biomechatronics graduate scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "south_korea",
+        "query": "(\"GKS Global Korea Scholarship\" OR \"KAIST\" OR \"POSTECH\" OR \"Seoul National University\") robotics engineering deadline 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "japan",
+        "query": "(\"MEXT scholarship Egypt\" OR \"Institute of Science Tokyo\" OR \"University of Tokyo\" OR \"Tohoku University\") robotics 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "canada",
+        "query": "(\"University of Waterloo\" OR \"University of Toronto UTIAS\" OR \"McGill\" OR \"Vanier\") mechatronics robotics funded MASc 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "australia",
+        "query": "(\"Australia Awards\" OR \"RTP scholarship\" OR \"UNSW\" OR \"QUT Robotics\" OR \"ANU\") mechatronics robotics deadline 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "uae",
+        "query": "(\"MBZUAI\" OR \"Khalifa University\") robotics AI full graduate scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "malaysia",
+        "query": "(\"Malaysian International Scholarship MIS\" OR \"UTM Malaysia\") mechatronics robotics postgraduate scholarship 2027"
+      }
+    ],
+    "linkedin_public_posts": [
+      {
+        "priority_tier": 1,
+        "focus": "Gulf Funded MS/PhD & RA Positions",
+        "query": "site:linkedin.com/posts (\"KAUST\" OR \"KFUPM\" OR \"HBKU\" OR \"Qatar University\") (\"fully funded\" OR \"PhD\" OR \"Master\" OR \"Research Assistant\") (\"robotics\" OR \"mechatronics\" OR \"automation\" OR \"embedded\") 2027"
+      },
+      {
+        "priority_tier": 2,
+        "focus": "Turkey Funded Robotics & Bio-Mechatronics Labs",
+        "query": "site:linkedin.com/posts (\"Koc University\" OR \"Sabanci University\" OR \"Bilkent\" OR \"Turkiye Burslari\") (\"fully funded\" OR \"scholarship\" OR \"MSc\") (\"robotics\" OR \"mechatronics\" OR \"haptics\") 2027"
+      },
+      {
+        "priority_tier": 3,
+        "focus": "Europe Funded Robotics, Control & Bio-Mechatronics",
+        "query": "site:linkedin.com/posts (\"fully funded\" OR \"scholarship\" OR \"PhD position\" OR \"Master thesis\") (\"robotics\" OR \"mechatronics\" OR \"biomechatronics\" OR \"exoskeleton\" OR \"ROS2\") (\"Germany\" OR \"Netherlands\" OR \"Switzerland\" OR \"Italy\" OR \"UK\" OR \"Erasmus Mundus\") 2027"
+      },
+      {
+        "priority_tier": 4,
+        "focus": "USA & China Funded Research Assistantships",
+        "query": "site:linkedin.com/posts (\"fully funded\" OR \"GRA\" OR \"Research Assistantship\") (\"robotics\" OR \"biomechatronics\" OR \"surgical robotics\" OR \"autonomous systems\" OR \"control\") (\"USA\" OR \"MIT\" OR \"CMU\" OR \"Georgia Tech\" OR \"China\" OR \"Tsinghua\") 2027"
+      },
+      {
+        "priority_tier": 5,
+        "focus": "Asia-Pacific, Canada & Egypt-Eligible Opportunities",
+        "query": "site:linkedin.com/posts (\"fully funded\" OR \"scholarship\") (\"mechatronics\" OR \"robotics\" OR \"embedded systems\" OR \"AI\") (\"Egypt\" OR \"Egyptian\" OR \"KAIST\" OR \"SINGA\" OR \"Waterloo\" OR \"MBZUAI\" OR \"MEXT\") 2027"
+      }
+    ]
+  },
+  "official_portal_domains": {
+    "saudi_arabia": [
+      "studyinsaudi.moe.gov.sa",
+      "admissions.kaust.edu.sa",
+      "cgis.kfupm.edu.sa",
+      "dgs.ksu.edu.sa",
+      "graduatestudies.kau.edu.sa"
+    ],
+    "qatar": [
+      "admissions.hbku.edu.qa",
+      "qu.edu.qa"
+    ],
+    "turkey": [
+      "turkiyeburslari.gov.tr",
+      "gsse.ku.edu.tr",
+      "fens.sabanciuniv.edu",
+      "fbe.metu.edu.tr",
+      "lee.itu.edu.tr",
+      "w3.bilkent.edu.tr"
+    ],
+    "germany": [
+      "daad.de",
+      "eu4m.eu",
+      "rwth-aachen.de",
+      "tum.de",
+      "kit.edu",
+      "uni-stuttgart.de"
+    ],
+    "netherlands": [
+      "studyinnl.org",
+      "tudelft.nl",
+      "tue.nl",
+      "utwente.nl"
+    ],
+    "switzerland": [
+      "sbfi.admin.ch",
+      "ethz.ch",
+      "epfl.ch"
+    ],
+    "hungary": [
+      "stipendiumhungaricum.hu",
+      "bme.hu",
+      "edu.unideb.hu"
+    ],
+    "italy": [
+      "studyinitaly.esteri.it",
+      "polimi.it",
+      "polito.it",
+      "santannapisa.it"
+    ],
+    "uk": [
+      "chevening.org",
+      "study-uk.britishcouncil.org",
+      "imperial.ac.uk",
+      "ed.ac.uk"
+    ],
+    "france": [
+      "campusfrance.org",
+      "jemaro.ec-nantes.fr",
+      "master-mir.eu",
+      "centralesupelec.fr"
+    ],
+    "sweden": [
+      "si.se",
+      "kth.se",
+      "chalmers.se"
+    ],
+    "belgium": [
+      "kuleuven.be",
+      "studyinflanders.be"
+    ],
+    "finland": [
+      "aalto.fi"
+    ],
+    "usa": [
+      "fulbright-egypt.org",
+      "media.mit.edu",
+      "ri.cmu.edu",
+      "knight-hennessy.stanford.edu",
+      "robotics.gatech.edu",
+      "robotics.umich.edu",
+      "lcsr.jhu.edu",
+      "grasp.upenn.edu"
+    ],
+    "china": [
+      "campuschina.org",
+      "studyinchina.csc.edu.cn",
+      "anso.org.cn",
+      "gradadmission.tsinghua.edu.cn",
+      "isc.sjtu.edu.cn",
+      "iczu.zju.edu.cn",
+      "studyathit.hit.edu.cn"
+    ],
+    "singapore": [
+      "a-star.edu.sg",
+      "cde.nus.edu.sg",
+      "ntu.edu.sg"
+    ],
+    "south_korea": [
+      "studyinkorea.go.kr",
+      "admission.kaist.ac.kr",
+      "adm-g.postech.ac.kr",
+      "en.snu.ac.kr"
+    ],
+    "japan": [
+      "studyinjapan.go.jp",
+      "isct.ac.jp",
+      "u-tokyo.ac.jp",
+      "tohoku.ac.jp"
+    ],
+    "canada": [
+      "vanier.gc.ca",
+      "uwaterloo.ca",
+      "utias.utoronto.ca",
+      "mcgill.ca"
+    ],
+    "australia": [
+      "dfat.gov.au",
+      "unsw.edu.au",
+      "anu.edu.au",
+      "qut.edu.au"
+    ],
+    "uae": [
+      "mbzuai.ac.ae",
+      "ku.ac.ae"
+    ],
+    "malaysia": [
+      "biasiswa.mohe.gov.my",
+      "admission.utm.my"
+    ]
+  }
+}
