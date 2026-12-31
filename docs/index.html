@@ -74,6 +74,68 @@
           <div class="search-results-popover hidden" id="search-results-popover" role="listbox" aria-label="نتائج البحث السريع"></div>
         </div>
 
+        <div class="tools-dropdown-item" id="tools-dropdown-item">
+          <button
+            type="button"
+            class="nav-tool-btn tools-dropdown-trigger"
+            id="tools-dropdown-trigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span class="nav-tool-icon" aria-hidden="true">🛠️</span>
+            <span class="nav-tool-label">أدوات القبول</span>
+            <svg class="continent-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="dropdown-bridge tools-dropdown-bridge">
+            <div class="dropdown-panel tools-dropdown-panel" role="menu">
+              <div class="dropdown-header">
+                <span>أدوات التخطيط والتحضير للقبول</span>
+                <span>4 أدوات</span>
+              </div>
+              <ul class="dropdown-list tools-dropdown-list">
+                <li>
+                  <a href="#/analysis" class="tools-menu-link" id="tools-analysis-link" data-nav-tool>
+                    <span class="tools-menu-icon" aria-hidden="true">📊</span>
+                    <span class="tools-menu-text">
+                      <span class="tools-menu-title">التحليلات وتصنيف الجامعات</span>
+                      <span class="tools-menu-sub">مقارنة القارات، أسهل 10 منح، وتصنيف QS 2026</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#/prep-guide" class="tools-menu-link" id="tools-prep-guide-link" data-nav-tool>
+                    <span class="tools-menu-icon" aria-hidden="true">🎓</span>
+                    <span class="tools-menu-text">
+                      <span class="tools-menu-title">دليل التحضير والمتطلبات</span>
+                      <span class="tools-menu-sub">اختبارات اللغة، أكاديمية الـ 6 خطابات، ATS وخريطة 6 شهور</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#/cv-matcher" class="tools-menu-link" id="tools-cv-matcher-link" data-nav-tool>
+                    <span class="tools-menu-icon" aria-hidden="true">📄</span>
+                    <span class="tools-menu-text">
+                      <span class="tools-menu-title">فاحص الـ CV والمطابقة</span>
+                      <span class="tools-menu-sub">تقييم ATS قياسي (100 نقطة) + مطابقة الـ 80 منحة وتحليل الفجوات</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#/sop-studio" class="tools-menu-link" id="tools-sop-studio-link" data-nav-tool>
+                    <span class="tools-menu-icon" aria-hidden="true">✍️</span>
+                    <span class="tools-menu-text">
+                      <span class="tools-menu-title">استوديو الخطابات (SOP)</span>
+                      <span class="tools-menu-sub">بناء SOP / LOM / LOI / Cold Email بالمقاس + محرر حي</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
         <a href="#/my-tracker" class="tracker-nav-btn" id="tracker-nav-btn">
           <span class="tracker-nav-icon" aria-hidden="true">
             <svg viewBox="0 0 20 20" fill="none">
@@ -133,11 +195,43 @@
 
       <div class="mobile-quick-links">
         <a href="#/" class="mobile-quick-link" data-close-drawer>
-          <span>🏠 الصفحة الرئيسية</span>
+          <span>🏠 الرئيسية</span>
         </a>
         <a href="#/my-tracker" class="mobile-quick-link" data-close-drawer>
           <span>🔖 متابعة تقديمي</span>
           <span class="tracker-count-badge" id="mobile-tracker-count">0</span>
+        </a>
+      </div>
+
+      <div class="mobile-section-label">🛠️ أدوات القبول والتحضير</div>
+      <div class="mobile-tools-links">
+        <a href="#/analysis" class="mobile-tool-link" id="mobile-analysis-link" data-close-drawer>
+          <span class="tools-menu-icon" aria-hidden="true">📊</span>
+          <span class="tools-menu-text">
+            <span class="tools-menu-title">التحليلات وتصنيف الجامعات</span>
+            <span class="tools-menu-sub">مقارنة القارات وتصنيف QS 2026</span>
+          </span>
+        </a>
+        <a href="#/prep-guide" class="mobile-tool-link" id="mobile-prep-guide-link" data-close-drawer>
+          <span class="tools-menu-icon" aria-hidden="true">🎓</span>
+          <span class="tools-menu-text">
+            <span class="tools-menu-title">دليل التحضير والمتطلبات</span>
+            <span class="tools-menu-sub">اختبارات، خطابات، ATS وخريطة 6 شهور</span>
+          </span>
+        </a>
+        <a href="#/cv-matcher" class="mobile-tool-link" id="mobile-cv-matcher-link" data-close-drawer>
+          <span class="tools-menu-icon" aria-hidden="true">📄</span>
+          <span class="tools-menu-text">
+            <span class="tools-menu-title">فاحص الـ CV والمطابقة</span>
+            <span class="tools-menu-sub">فحص ATS قياسي + مطابقة الـ 80 منحة</span>
+          </span>
+        </a>
+        <a href="#/sop-studio" class="mobile-tool-link" id="mobile-sop-studio-link" data-close-drawer>
+          <span class="tools-menu-icon" aria-hidden="true">✍️</span>
+          <span class="tools-menu-text">
+            <span class="tools-menu-title">استوديو الخطابات (SOP)</span>
+            <span class="tools-menu-sub">كتابة SOP / LOM / LOI / Cold Email بالمقاس</span>
+          </span>
         </a>
       </div>
 
@@ -173,6 +267,18 @@
   <!-- Toast Notification Region -->
   <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
 
+  <!-- Chart.js v4 (Analytics Dashboard with built-in CSS fallback if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <!-- PDF.js v3.11.174 (100% Client-Side Browser PDF Extraction for Phase 9 CV Matcher) -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js" defer></script>
+  <!-- Pure Dual-Runtime ATS CV Audit & 80-Scholarship Matcher Engine -->
+  <script src="./js/cv_analyzer.js" defer></script>
+  <!-- Pure Dual-Runtime Academic Letters & SOP Prompt/Word-Budget Engine (Phase 10) -->
+  <script src="./js/sop_engine.js" defer></script>
+  <!-- Phase 11: Automated Academic Letter Rubric, Pure-JS .docx/PDF Exporter & Live Inspector UI -->
+  <script src="./js/sop_rubric.js" defer></script>
+  <script src="./js/sop_exporter.js" defer></script>
+  <script src="./js/sop_tools_ui.js" defer></script>
   <script type="module" src="./js/app.js"></script>
 </body>
 </html>

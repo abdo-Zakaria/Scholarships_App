@@ -1,29 +1,52 @@
-# 🎓 Scholarships_App — بوابة منح هندسة الميكاترونيكس العالمية
+# 🎓 Scholarships_App (V2) — بوابة منح وأدوات القبول لخريجي هندسة الميكاترونيكس
 
-منصة ويب عربية بالكامل (RTL) مع محرك تحديث ذكي يومي بالذكاء الاصطناعي، مصممة خصيصاً لخريجي **هندسة الميكاترونيكس** لمتابعة منح الدراسات العليا العالمية (ماجستير / دكتوراه / زمالات بحثية) في 5 تخصصات أساسية:
+منصة ويب عربية بالكامل (`RTL`) ومجانية 100% بدون أي خطوة بناء (`Zero-Build Static SPA`) تعمل مباشرة على **GitHub Pages** من مجلد `/docs`، ومصممة خصيصاً لخريجي **هندسة الميكاترونيكس** للتخطيط، فحص الجاهزية، كتابة خطابات القبول، ومتابعة المنح العالمية (ماجستير / دكتوراه / زمالات بحثية) عبر 5 تخصصات أساسية:
+
 - **هندسة وعلوم عامة** (`general_engineering` — Software, Mechanical Design, Electrical, Embedded, AI)
 - **أوتوميشن** (`automation` — Automation & Control)
 - **ميكاترونيكس** (`mechatronics`)
 - **روبوتيكس** (`robotics`)
 - **بايو ميكاترونيكس** (`biomechatronics`)
 
-A zero-build-step Arabic RTL web application (deployed directly from `/docs` to GitHub Pages) paired with a quota-smart **Serper.dev + Gemini AI** daily update pipeline and GitHub Actions CI/CD automation.
+A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from `/docs` + automated **Serper.dev + Gemini AI** daily update pipeline on GitHub Actions).
 
 ---
 
-## ✨ Key Features | أبرز المميزات
+## ✨ Complete V2 Platform Features | مميزات المنصة الكاملة
 
-- **Zero-Build Static Frontend (`/docs`)**: Pure HTML5, Modular CSS3 (Dark/Light Mode persisted in `localStorage`), and Vanilla ES6+ client-side hash routing (`#/`, `#/country/<id>`, `#/scholarship/<id>`, `#/my-tracker`).
-- **Priority-First Navigation**: Sticky continent dropdowns (`آسيا`, `أوروبا`, `أمريكا الشمالية`, `أستراليا وأوقيانوسيا`) sorted strictly by user priority tiers (`Tier 1 ⭐` Saudi Arabia & Qatar → `Tier 2 ⭐` Turkey → `Tier 3 ⭐` Europe → `Tier 4 ⭐` USA & China → `Tier 5 ⭐` Asia-Pacific/Canada/Australia + extra countries).
-- **Urgent Free Alerts (`!`)**: Glowing red-amber `!` badge appears strictly when a country has at least one scholarship with `status === "open"` AND `funding_type === "full"`.
-- **Personal Application Tracker (`localStorage`)**: Per-scholarship status tracking (`⭐ مهتم`, `📝 بجهّز الأوراق`, `✅ تم التقديم`), auto-generated interactive document readiness checklists with progress bars, and auto-saved personal notes.
-- **80+ Real Seed Scholarships**: Covers 22 countries across embassy/government programs (Study in Saudi, Türkiye Bursları, DAAD, Erasmus Mundus EU4M/JEMARO/MIR, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, SINGA, GKS, MEXT, Vanier, Australia Awards/RTP) and flagship university robotics/mechatronics/biomechatronics programs.
-- **Automated Daily AI Pipeline (`scripts/daily_updater.py`)**:
-  - Zero-cost deterministic rollover of expired `open` deadlines → `closed`.
-  - Quota-smart Serper rotation (~9 requests/day in `daily` mode so 2,500 free credits last 8–9 months), prioritizing Tier 1 & Tier 2 plus recent LinkedIn public posts (`site:linkedin.com/posts`, past week).
-  - Structured Gemini extraction (`google-genai` + Pydantic v2 `response_schema`) with strict URL/fuzzy deduplication.
-  - Atomic validation gate (`scripts/validate_data.py`) — live `docs/data/scholarships.json` is never overwritten unless validation passes with 0 errors.
-  - Optional Telegram Arabic digest notifications when new or newly opened scholarships are found.
+### 1. Global Scholarship Explorer & Priority Tracker (`#/`, `#/country/<id>`, `#/scholarship/<id>`, `#/my-tracker`)
+- **80 Real Seed Scholarships across 22 Countries & 4 Continents**: Covers national/embassy fellowships (Study in Saudi, Türkiye Bursları, DAAD, Erasmus Mundus EU4M/JEMARO/MIR, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, SINGA, GKS, MEXT, Vanier, Australia Awards/RTP) and flagship Mechatronics/Robotics/Bio-Mechatronics universities.
+- **Priority-First Continent Navigation**: Sticky hover dropdowns (`آسيا`, `أوروبا`, `أمريكا الشمالية`, `أستراليا وأوقيانوسيا`) strictly ordered by priority tiers (`Tier 1 ⭐` Saudi Arabia & Qatar → `Tier 2 ⭐` Turkey → `Tier 3 ⭐` Europe → `Tier 4 ⭐` USA & China → `Tier 5 ⭐` Asia-Pacific/Canada/Australia + extra destinations).
+- **Verified QS 2026 University Rankings**: Every university scholarship carries verified **QS World University Rankings 2026** & **QS Engineering & Technology 2026** metadata (`global_ranking`), distinguishing specialized graduate-only research institutes honestly without fabricated ranks.
+- **Urgent Free Alerts (`!`) & Personal Tracker (`localStorage`)**: Glowing `!` badge whenever a country has an open fully-funded scholarship; per-scholarship status tracking (`⭐ مهتم`, `📝 بجهّز الأوراق`, `✅ تم التقديم`), interactive document checklists, and auto-saved notes.
+
+### 2. Interactive Analytics & University Rankings Dashboard (`#/analysis`)
+- Live filtering across Priority Tier, Status, Funding Type, and Specialization Track.
+- 6 Executive KPIs + **4-Continent Lowest-GPA Comparison**, **Top 10 Most Accessible Scholarships** (deterministic `ease_score`), **QS 2026 University Rankings Leaderboard**, and **6 Chart.js v4 Charts** (with offline CSS bar fallbacks and Dark/Light auto-retheming).
+
+### 3. Comprehensive Requirements & Preparation Guide (`#/prep-guide`)
+- **4 Interactive Sub-Tabs**:
+  1. Official Standardized Tests & Egypt/Global Booking (`IELTS Academic`, `TOEFL iBT`, `GRE General`, `TestDaF/Goethe`, `JLPT`, `TOPIK`, `TYS`, plus `MOI` waiver guide).
+  2. **6-Document Academic Writing Academy** (`SOP`, `LOM`, `LOI`, `Personal Statement`, `Research Proposal`, `Cold Email`) with MIT CommKit before/after examples, word budgets, and authoritative links.
+  3. **ATS & Academic CV Engineering Playbook** (6 scoring pillars, Google XYZ formula, regional CV norms).
+  4. Recommendation Letters, Professor Outreach Templates (one-click copy), Attestation/`uni-assist`/`WES` guides, and a persistent **6-Month Prep Roadmap** saved in `localStorage`.
+
+### 4. Client-Side ATS CV Auditor & 80-Scholarship Gap Matcher (`#/cv-matcher`)
+- **100% Browser-Local Privacy**: Extracts CV PDFs locally via `PDF.js` (never uploaded to any server).
+- **Auditable 100-Point ATS + Academic Engineering Audit** across 6 pillars (`cv_ats_standards.json`), 5-track Mechatronics keyword radar, weak-phrase & regional norm warnings, and auto-profile extraction.
+- **80-Scholarship Eligibility Matcher & What-If Simulator**: Partitions all 80 scholarships into Eligible / Almost Eligible (with concrete fixable gaps) / Stretch, and simulates instant eligibility deltas (e.g., adding `IELTS 6.5` or `GRE`).
+
+### 5. Academic Letters & SOP Studio + Live Rubric & Pure-JS `.docx`/PDF Exporter (`#/sop-studio`, `#/sop-studio/<id>`)
+- **80-Scholarship Auto-Configuration**: Direct shortcuts from every Scholarship Details page (`#/scholarship/<id>`) and CV Matcher card auto-select the exact required document type (`SOP`, `LOM`, `LOI`, `PS`, `Research Proposal`, `Cold Email`), word limit (e.g., KAUST `750w`, German LOM `650w`), and preferred engineering keywords.
+- **Dual Generation Mode**:
+  - **100% Free Master Engineering Prompt Builder**: Generates anti-hallucination, section-budgeted English prompts ready for Gemini/ChatGPT.
+  - **Optional Client-Side BYOK Gemini API**: Calls Google's official REST API directly from the browser (`gemini-2.5-flash` / `gemini-2.5-pro`) with zero hardcoded keys and instant key wipe.
+- **Live 100-Point Rubric & Red-Flag Checker (`docs/js/sop_rubric.js`)**: Real-time evaluation across 5 pillars, regex-based cliché/Red-Flag detection from `writing_standards.json`, **Find-and-Replace Test**, unresolved `[INSERT ...]` placeholder blocker, and one-click **`🔎 حدد في المحرر`** exact text highlighting.
+- **Zero-Dependency Pure-JS `.docx` & Print-Ready PDF Exporter (`docs/js/sop_exporter.js`)**: Generates genuine standards-compliant Office Open XML Word (`.docx`) files offline inside the browser (`Times New Roman`/`Arial`/`Calibri`, `1in` margins, `1.15` line spacing, optional European formal letter header), plus clean A4 Print-PDF and `.txt` export.
+
+### 6. Automated Daily AI Update Pipeline (`scripts/daily_updater.py` & GitHub Actions)
+- Zero-cost deterministic rollover of expired `open` deadlines → `closed`.
+- Quota-smart Serper.dev rotation (~9 queries/day in `daily` mode) prioritizing Tier 1 & 2 plus recent LinkedIn public posts (`site:linkedin.com/posts`), paired with `google-genai` + Pydantic v2 structured extraction, deterministic `ease_score` recalculation, and an atomic `validate_data.py` gate before committing.
 
 ---
 
@@ -36,16 +59,36 @@ Scholarships_App/
 ├── docs/                                # GitHub Pages root (zero build step)
 │   ├── index.html
 │   ├── css/styles.css
-│   ├── js/app.js
-│   ├── js/storage.js
+│   ├── js/
+│   │   ├── app.js                       # SPA hash router, navbar, home/country/details/tracker views
+│   │   ├── storage.js                   # localStorage layer (theme, tracker, roadmap, CV, SOP drafts, BYOK)
+│   │   ├── analysis.js                  # #/analysis interactive analytics & QS 2026 rankings dashboard
+│   │   ├── prep_guide.js                # #/prep-guide exams, writing academy, ATS & 6-month roadmap
+│   │   ├── cv_analyzer.js               # Pure UMD 100-pt ATS CV auditor & 80-scholarship gap matcher
+│   │   ├── cv_matcher.js                # #/cv-matcher PDF.js local uploader & What-If simulator UI
+│   │   ├── sop_engine.js                # Pure UMD SOP config resolver, word-budget & prompt builder
+│   │   ├── sop_studio.js                # #/sop-studio workspace, BYOK Gemini client & live LTR editor
+│   │   ├── sop_rubric.js                # Pure UMD 100-pt letter rubric, Find-and-Replace & Red-Flag auditor
+│   │   ├── sop_exporter.js              # Pure-JS zero-dependency OOXML (.docx), Print-PDF & .txt exporter
+│   │   └── sop_tools_ui.js              # Live Rubric Inspector & Export Toolbar mounted in SOP Studio
 │   └── data/
-│       ├── scholarships.json            # Master live dataset
-│       ├── last_run_report.json         # Generated by automated runs
-│       └── SCHEMA.md                    # Production schema specification
+│       ├── scholarships.json            # Master live dataset (80 scholarships, structured + QS 2026)
+│       ├── writing_standards.json       # Authoritative 6-document writing rules, examples & regexes
+│       ├── cv_ats_standards.json        # 6-pillar 100-pt ATS rubric & 5-track Mechatronics keyword bank
+│       ├── prep_guide.json              # Verified 2026–2027 exams, templates, attestation & 6-month roadmap
+│       ├── last_run_report.json         # Generated by automated updater runs
+│       ├── SCHEMA.md                    # Scholarships & structured metadata schema
+│       └── STANDARDS_SCHEMA.md          # Writing, CV ATS & Prep Guide knowledge-base schema
 ├── scripts/
-│   ├── daily_updater.py                 # Automated AI update engine
-│   ├── validate_data.py                 # Standalone zero-dependency schema validator
-│   └── test_updater.py                  # Offline unit test suite (unittest + mocks)
+│   ├── daily_updater.py                 # Automated AI update engine (Serper + Gemini + validation gate)
+│   ├── enrich_scholarships.py           # Idempotent structured metadata & QS 2026 ranking enricher
+│   ├── scoring_utils.py                 # Shared deterministic ease_score & global_ranking helpers
+│   ├── validate_data.py                 # Zero-dependency validator for scholarships.json
+│   ├── validate_standards.py            # Zero-dependency validator for writing/CV/prep JSON knowledge bases
+│   ├── test_updater.py                  # Python offline unit test suite (unittest + mocks)
+│   ├── test_cv_analyzer.js              # Node.js zero-dependency tests for CV Auditor & Matcher
+│   ├── test_sop_engine.js               # Node.js zero-dependency tests for SOP Studio Engine
+│   └── test_sop_rubric.js               # Node.js zero-dependency tests for SOP Rubric & .docx Exporter
 ├── requirements.txt
 ├── .env.example
 └── .gitignore
@@ -53,7 +96,7 @@ Scholarships_App/
 
 ---
 
-## 🚀 Local Preview & Offline Testing | التشغيل والاختبار محلياً
+## 🚀 Local Preview & Complete Test Suite | التشغيل والاختبار محلياً
 
 ### 1. Preview the Web App Locally
 ```bash
@@ -61,23 +104,22 @@ python -m http.server 8000 --directory docs
 ```
 Open `http://127.0.0.1:8000/` in your browser.
 
-### 2. Validate Data Integrity
+### 2. Run All Python Data & Pipeline Tests (Zero API Calls)
 ```bash
 python scripts/validate_data.py
-```
-
-### 3. Run Offline Unit Tests (Zero API Calls)
-```bash
+python scripts/validate_standards.py
 python scripts/test_updater.py
-```
-
-### 4. Run Local Updater Dry-Run (No File Modifications)
-Offline rollover + validation check (requires zero API keys):
-```bash
 python scripts/daily_updater.py --skip-network --dry-run
 ```
 
-Live API dry-run (after installing dependencies and copying `.env.example` → `.env` with your keys):
+### 3. Run All Node.js Pure Engine Unit Tests (Zero npm Dependencies)
+```bash
+node scripts/test_cv_analyzer.js
+node scripts/test_sop_engine.js
+node scripts/test_sop_rubric.js
+```
+
+### 4. Optional Live AI Updater Dry-Run
 ```bash
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1
@@ -107,14 +149,11 @@ Go to **Settings** → **Secrets and variables** → **Actions** → **New repos
 | `TELEGRAM_BOT_TOKEN` | Optional | Telegram Bot API token for Arabic update digests (skipped silently if unset). |
 | `TELEGRAM_CHAT_ID` | Optional | Your personal Telegram chat ID (skipped silently if unset). |
 
-*(Optional: you can also set a repository variable `GEMINI_MODEL` if you want to override `gemini-2.5-flash`.)*
+*(Optional: set repository variable `GEMINI_MODEL` to override `gemini-2.5-flash`.)*
 
 ### 3. Triggering Manual Runs (`daily` vs `full`)
 The workflow runs automatically every day at **07:00 UTC (09:00 AM Cairo time)**.
 To trigger a manual scan anytime:
 1. Go to the **Actions** tab → **Daily Scholarships AI Update**.
-2. Click **Run workflow**.
-3. Select mode:
-   - `daily` (~9 Serper queries/day, Tier 1 & 2 prioritized + recent LinkedIn posts)
-   - `full` (scans every official & LinkedIn query in `data/monitoring_config.json`)
-4. Click **Run workflow** — the job writes a rich Markdown summary directly into the GitHub Actions run page and commits updated JSON only when real changes are validated.
+2. Click **Run workflow** and choose `daily` (~9 Serper queries/day, Tier 1 & 2 prioritized + LinkedIn) or `full` (all queries in `data/monitoring_config.json`).
+3. The workflow validates `docs/data/scholarships.json` before committing and writes a Markdown run summary directly to the Actions job page.

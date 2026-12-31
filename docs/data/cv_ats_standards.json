@@ -1,0 +1,1355 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-12-31",
+    "total_points": 100,
+    "standards_basis": "Grounded in Enterprise ATS parsing mechanics (Workday, Greenhouse, Lever, Taleo), MIT CAPD Resume & CV Guidelines, Harvard OCS/MCS Action-Verb & Bullet Standards, Google XYZ Impact Formula, IEEE Engineering Resume conventions, and Europass/International Graduate Admissions norms."
+  },
+  "scoring_rubric": [
+    {
+      "id": "ats_parseability",
+      "order": 1,
+      "name_en": "ATS Parseability & Contact Completeness",
+      "name_ar": "قابلية القراءة في أنظمة ATS واكتمال بيانات التواصل",
+      "max_points": 20,
+      "summary_ar": "يقيّم قدرة أنظمة الفرز الآلي (Workday, Greenhouse, Lever, Taleo) وقارئ PDF على استخراج نص واضح، عناوين أقسام قياسية، وبيانات تواصل سليمة دون جداول أو أعمدة معطِّلة.",
+      "checks": {
+        "min_extracted_chars_per_page": 450,
+        "min_alpha_ratio": 0.55,
+        "standard_section_headings": {
+          "education": {
+            "label_ar": "التعليم (Education)",
+            "required": true,
+            "pattern": "\\b(education|academic\\s+background|academic\\s+qualifications|degrees?)\\b"
+          },
+          "experience": {
+            "label_ar": "الخبرة العملية والبحثية (Experience)",
+            "required": false,
+            "pattern": "\\b(experience|work\\s+experience|professional\\s+experience|research\\s+experience|engineering\\s+experience|internships?|employment)\\b"
+          },
+          "projects": {
+            "label_ar": "المشاريع الهندسية (Projects)",
+            "required": true,
+            "pattern": "\\b(projects?|selected\\s+projects|engineering\\s+projects|academic\\s+projects|capstone|graduation\\s+project)\\b"
+          },
+          "skills": {
+            "label_ar": "المهارات التقنية (Technical Skills)",
+            "required": true,
+            "pattern": "\\b(skills|technical\\s+skills|core\\s+competencies|tools\\s+(&|and)\\s+technologies|programming\\s+languages)\\b"
+          },
+          "publications": {
+            "label_ar": "الأبحاث والمنشورات (Publications)",
+            "required": false,
+            "pattern": "\\b(publications?|research\\s+papers?|conference\\s+papers?|preprints?|patents?)\\b"
+          },
+          "certifications": {
+            "label_ar": "الشهادات المهنية والدورات (Certifications)",
+            "required": false,
+            "pattern": "\\b(certifications?|licenses?|courses?|training)\\b"
+          },
+          "awards": {
+            "label_ar": "الجوائز والمسابقات (Awards & Honors)",
+            "required": false,
+            "pattern": "\\b(awards?|honors?|honours?|achievements?|competitions?|scholarships?)\\b"
+          }
+        },
+        "contact_patterns": {
+          "email": {
+            "label_ar": "البريد الإلكتروني المهني",
+            "points": 3,
+            "pattern": "\\b[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}\\b"
+          },
+          "phone": {
+            "label_ar": "رقم الهاتف بصيغة دولية",
+            "points": 2,
+            "pattern": "(\\+?\\d{1,3}[\\s.-]?)?\\(?\\d{2,4}\\)?[\\s.-]?\\d{3,4}[\\s.-]?\\d{3,4}"
+          },
+          "linkedin": {
+            "label_ar": "رابط LinkedIn",
+            "points": 2,
+            "pattern": "(https?://)?(www\\.)?linkedin\\.com/in/[a-z0-9_-]+"
+          },
+          "github_or_portfolio": {
+            "label_ar": "رابط GitHub أو Portfolio هندسي",
+            "points": 3,
+            "pattern": "(https?://)?(www\\.)?(github\\.com/[a-z0-9_.-]+|gitlab\\.com/[a-z0-9_.-]+|scholar\\.google\\.[a-z.]+|orcid\\.org/\\d{4}-\\d{4}-\\d{4}-\\d{3}[0-9x])"
+          }
+        },
+        "layout_risk_warnings": [
+          {
+            "id": "image_only_pdf",
+            "title_ar": "ملف PDF مصوَّر (Scanned / Image-Only)",
+            "trigger_condition": "extracted_chars < 250",
+            "advice_ar": "الملف لا يحتوي على طبقة نص قابلة للتحديد؛ أنظمة ATS سترفضه تلقائياً كملف فارغ. صدّره من LaTeX (Overleaf) أو Word أو Google Docs كـ Text-based PDF."
+          },
+          {
+            "id": "multi_column_or_table_scrambling",
+            "title_ar": "خطر تداخل النصوص بسبب تعدد الأعمدة أو الجداول (Canva/Tables)",
+            "trigger_condition": "short_fragment_line_ratio > 0.48 or excessive_pipe_separators",
+            "advice_ar": "القوالب ثنائية الأعمدة والجداول المصممة في Canva تخلط ترتيب الأسطر داخل Workday و Taleo. استخدم قالباً أحادي العمود (Single-Column) مثل Jake's Resume أو Overleaf Academic CV."
+          },
+          {
+            "id": "graphics_skill_bars",
+            "title_ar": "أشرطة تقييم المهارات الرسومية (Skill Bars / Stars)",
+            "trigger_condition": "low_text_density_with_skill_headers",
+            "advice_ar": "تجنب النجوم أو أشرطة النسبة المئوية للمهارات (مثل 4/5 في ROS)؛ أنظمة ATS لا تقرأ الرسومات وتعتبرها ضوضاء بصرية. اكتب المهارات كنص مصنّف (Embedded, Control, Robotics, CAD)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantified_impact",
+      "order": 2,
+      "name_en": "Quantified Engineering Impact (Google XYZ / STAR)",
+      "name_ar": "قياس الأثر الهندسي بالأرقام (معادلة Google XYZ)",
+      "max_points": 20,
+      "summary_ar": "يقيّم نسبة النقاط (Bullets) التي تثبت نتائج هندسية مقاسة بالأرقام وفق معادلة Google XYZ: «حقّقت [X]، مقاساً بـ [Y]، عبر تنفيذ [Z]» بدلاً من سرد مهام وصفية مجردة.",
+      "checks": {
+        "target_quantified_bullet_ratio": 0.6,
+        "good_quantified_bullet_ratio": 0.4,
+        "min_total_metric_matches": 6,
+        "metric_patterns": [
+          {
+            "id": "percentages",
+            "label_ar": "نسب مئوية وتحسينات (%)",
+            "pattern": "\\b\\d+(?:\\.\\d+)?\\s?%"
+          },
+          {
+            "id": "frequency_units",
+            "label_ar": "ترددات تحكم وأخذ عينات (Hz / kHz / MHz)",
+            "pattern": "\\b\\d+(?:\\.\\d+)?\\s?(hz|khz|mhz|ghz|fps|rpm)\\b"
+          },
+          {
+            "id": "latency_timing",
+            "label_ar": "زمن الاستجابة والكمون (ms / us / sec)",
+            "pattern": "\\b\\d+(?:\\.\\d+)?\\s?(ms|us|ns|msec|seconds?|secs?)\\b"
+          },
+          {
+            "id": "ml_control_metrics",
+            "label_ar": "مقاييس دقة الذكاء الاصطناعي والتحكم (Accuracy / F1 / RMSE / mAP)",
+            "pattern": "\\b(rmse|mae|map|f1(-|\\s)?score|iou|precision|recall|accuracy|overshoot|settling\\s+time|steady-?state\\s+error|repeatability)\\s*[:=<~]?\\s*\\d+(?:\\.\\d+)?%?"
+          },
+          {
+            "id": "mechanical_electrical_units",
+            "label_ar": "وحدات هندسية وفيزيائية (DOF, N·m, V, A, mm, kg, W)",
+            "pattern": "\\b\\d+(?:\\.\\d+)?\\s?(dof|dofs|n\\.?m|nm|kn|kg|mm|cm|um|mv|kv|ma|mw|kw|ah|mah|db|deg|degrees|bar|psi|kpa|mpa)\\b"
+          },
+          {
+            "id": "speedup_multipliers",
+            "label_ar": "مضاعفات السرعة والكفاءة (2x, 10x)",
+            "pattern": "\\b\\d+(?:\\.\\d+)?x\\b"
+          },
+          {
+            "id": "scale_and_counts",
+            "label_ar": "أحجام البيانات والفِرق والأنظمة (Samples, Nodes, Sensors, Team Size)",
+            "pattern": "\\b\\d+[,\\d]*\\+?\\s+(sensors?|actuators?|joints?|motors?|axes|channels?|samples?|images?|frames?|nodes?|robots?|students?|engineers?|members?|lines?|shifts?|machines?|patients?|volunteers?|papers?|datasets?)\\b"
+          },
+          {
+            "id": "cost_and_budget",
+            "label_ar": "توفير التكلفة والميزانيات ($ / € / EGP / SAR)",
+            "pattern": "(\\$|€|£)\\s?\\d+[,\\d]*(?:\\.\\d+)?[km]?|\\b\\d+[,\\d]*\\s?(usd|eur|egp|sar|qar|aed)\\b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "action_verbs_and_language",
+      "order": 3,
+      "name_en": "Engineering Action Verbs & Tone",
+      "name_ar": "أفعال القيادة الهندسية واللغة المهنية",
+      "max_points": 15,
+      "summary_ar": "يتحقق من بدء النقاط بأفعال هندسية قوية مبنية للمعلوم (MIT CAPD / Harvard OCS)، وخلو السيرة الذاتية من العبارات السلبية (Responsible for / Worked on) وضمائر المتكلم (I / My).",
+      "checks": {
+        "strong_engineering_verbs": [
+          "accelerated",
+          "achieved",
+          "adapted",
+          "analyzed",
+          "architected",
+          "assembled",
+          "authored",
+          "automated",
+          "benchmarked",
+          "built",
+          "calibrated",
+          "characterised",
+          "characterized",
+          "co-authored",
+          "coded",
+          "commissioned",
+          "compiled",
+          "computed",
+          "configured",
+          "constructed",
+          "controlled",
+          "converted",
+          "coordinated",
+          "created",
+          "customized",
+          "debugged",
+          "decreased",
+          "delivered",
+          "deployed",
+          "derived",
+          "designed",
+          "developed",
+          "diagnosed",
+          "eliminated",
+          "embedded",
+          "enabled",
+          "engineered",
+          "enhanced",
+          "established",
+          "estimated",
+          "evaluated",
+          "executed",
+          "extended",
+          "fabricated",
+          "formulated",
+          "fused",
+          "generated",
+          "guided",
+          "implemented",
+          "improved",
+          "increased",
+          "instrumented",
+          "integrated",
+          "interfaced",
+          "investigated",
+          "launched",
+          "led",
+          "machined",
+          "manufactured",
+          "mentored",
+          "migrated",
+          "minimized",
+          "modeled",
+          "modelled",
+          "modernized",
+          "mounted",
+          "navigated",
+          "optimized",
+          "orchestrated",
+          "pioneered",
+          "presented",
+          "programmed",
+          "prototyped",
+          "published",
+          "quantized",
+          "re-engineered",
+          "reduced",
+          "refined",
+          "refactored",
+          "regulated",
+          "resolved",
+          "routed",
+          "scaled",
+          "secured",
+          "simulated",
+          "soldered",
+          "solved",
+          "spearheaded",
+          "stabilized",
+          "streamlined",
+          "supervised",
+          "synthesized",
+          "tested",
+          "trained",
+          "troubleshot",
+          "tuned",
+          "upgraded",
+          "validated",
+          "verified",
+          "wired"
+        ],
+        "weak_phrases": [
+          {
+            "phrase": "responsible for",
+            "pattern": "\\bresponsible\\s+for\\b"
+          },
+          {
+            "phrase": "helped with",
+            "pattern": "\\bhelped\\s+(with|to|in)\\b"
+          },
+          {
+            "phrase": "worked on",
+            "pattern": "\\bworked\\s+(on|with)\\b"
+          },
+          {
+            "phrase": "assisted in",
+            "pattern": "\\bassisted\\s+(in|with)\\b"
+          },
+          {
+            "phrase": "duties included",
+            "pattern": "\\bduties\\s+included\\b"
+          },
+          {
+            "phrase": "tasked with",
+            "pattern": "\\btasked\\s+with\\b"
+          },
+          {
+            "phrase": "participated in",
+            "pattern": "\\bparticipated\\s+in\\b"
+          },
+          {
+            "phrase": "involved in",
+            "pattern": "\\binvolved\\s+in\\b"
+          },
+          {
+            "phrase": "tried to",
+            "pattern": "\\btried\\s+to\\b"
+          },
+          {
+            "phrase": "various projects",
+            "pattern": "\\bvarious\\s+(projects|tasks|duties)\\b"
+          },
+          {
+            "phrase": "dealt with",
+            "pattern": "\\bdealt\\s+with\\b"
+          },
+          {
+            "phrase": "familiar with",
+            "pattern": "\\bfamiliar\\s+with\\b"
+          },
+          {
+            "phrase": "hard-working",
+            "pattern": "\\bhard-?working\\b"
+          },
+          {
+            "phrase": "team player",
+            "pattern": "\\bteam\\s+player\\b"
+          },
+          {
+            "phrase": "passionate about",
+            "pattern": "\\bpassionate\\s+about\\b"
+          },
+          {
+            "phrase": "fast learner",
+            "pattern": "\\b(fast|quick)\\s+learner\\b"
+          },
+          {
+            "phrase": "references available upon request",
+            "pattern": "\\breferences\\s+available\\s+upon\\s+request\\b"
+          }
+        ],
+        "first_person_pronouns_pattern": "\\b(i|me|my|mine|myself)\\b",
+        "max_acceptable_weak_phrases": 1,
+        "max_acceptable_first_person": 0
+      }
+    },
+    {
+      "id": "mechatronics_domain_keywords",
+      "order": 4,
+      "name_en": "Mechatronics & Track-Specific Technical Keywords",
+      "name_ar": "الكلمات المفتاحية الهندسية حسب التخصصات الخمسة",
+      "max_points": 20,
+      "summary_ar": "يطابق السيرة الذاتية مع بنك المهارات التقنية القياسية لتخصصات الميكاترونيكس الخمسة المعتمدة في المنصة، لتحديد نقاط القوة والفجوات التقنية قبل التقديم لأي منحة.",
+      "tracks": {
+        "general_engineering": {
+          "name_ar": "هندسة وعلوم عامة (Software, Mechanical, Electrical, Embedded, AI)",
+          "core_keywords": [
+            {
+              "label": "C / C++",
+              "aliases": [
+                "C++",
+                "C/C++",
+                "Modern C++",
+                "Embedded C"
+              ],
+              "pattern": "\\bc\\+\\+|\\bc\\s*/\\s*c\\+\\+|\\bembedded\\s+c\\b"
+            },
+            {
+              "label": "Python",
+              "aliases": [
+                "Python",
+                "NumPy",
+                "SciPy"
+              ],
+              "pattern": "\\b(python|numpy|scipy)\\b"
+            },
+            {
+              "label": "Embedded Systems",
+              "aliases": [
+                "Embedded Systems",
+                "Firmware",
+                "Bare-Metal"
+              ],
+              "pattern": "\\b(embedded\\s+systems?|firmware|bare-?metal)\\b"
+            },
+            {
+              "label": "STM32 / ARM Cortex",
+              "aliases": [
+                "STM32",
+                "ARM Cortex",
+                "ARM",
+                "Microcontroller",
+                "MCU"
+              ],
+              "pattern": "\\b(stm32[a-z0-9]*|arm\\s+cortex|microcontrollers?|mcu)\\b"
+            },
+            {
+              "label": "ESP32 / Arduino",
+              "aliases": [
+                "ESP32",
+                "Arduino",
+                "AVR",
+                "PIC"
+              ],
+              "pattern": "\\b(esp32|esp8266|arduino|avr|pic\\d*)\\b"
+            },
+            {
+              "label": "FreeRTOS / RTOS",
+              "aliases": [
+                "FreeRTOS",
+                "RTOS",
+                "Real-Time OS"
+              ],
+              "pattern": "\\b(freertos|rtos|real-?time\\s+(os|operating\\s+system))\\b"
+            },
+            {
+              "label": "Linux / Embedded Linux",
+              "aliases": [
+                "Linux",
+                "Ubuntu",
+                "Raspberry Pi",
+                "Jetson"
+              ],
+              "pattern": "\\b(linux|ubuntu|raspberry\\s+pi|nvidia\\s+jetson|jetson\\s+(nano|orin|xavier))\\b"
+            },
+            {
+              "label": "SolidWorks / CAD",
+              "aliases": [
+                "SolidWorks",
+                "AutoCAD",
+                "Fusion 360",
+                "CATIA",
+                "CAD"
+              ],
+              "pattern": "\\b(solidworks|autocad|fusion\\s*360|catia|creo|nx\\s+cad|\\bcad\\b)\\b"
+            },
+            {
+              "label": "ANSYS / FEA",
+              "aliases": [
+                "ANSYS",
+                "FEA",
+                "Finite Element",
+                "ABAQUS",
+                "COMSOL"
+              ],
+              "pattern": "\\b(ansys|fea|finite\\s+element|abaqus|comsol)\\b"
+            },
+            {
+              "label": "PCB Design",
+              "aliases": [
+                "Altium",
+                "KiCad",
+                "Eagle",
+                "PCB",
+                "Schematic"
+              ],
+              "pattern": "\\b(altium|kicad|eagle\\s+cad|pcb\\s+(design|layout)|schematic\\s+capture)\\b"
+            },
+            {
+              "label": "PyTorch / TensorFlow",
+              "aliases": [
+                "PyTorch",
+                "TensorFlow",
+                "Keras",
+                "Deep Learning"
+              ],
+              "pattern": "\\b(pytorch|tensorflow|keras|deep\\s+learning|neural\\s+networks?)\\b"
+            },
+            {
+              "label": "OpenCV / Computer Vision",
+              "aliases": [
+                "OpenCV",
+                "Computer Vision",
+                "YOLO",
+                "Image Processing"
+              ],
+              "pattern": "\\b(opencv|computer\\s+vision|yolov?\\d*|image\\s+processing)\\b"
+            },
+            {
+              "label": "Git / CI",
+              "aliases": [
+                "Git",
+                "GitHub",
+                "GitLab",
+                "Docker",
+                "CMake"
+              ],
+              "pattern": "\\b(git|github|gitlab|docker|cmake)\\b"
+            }
+          ],
+          "bonus_keywords": [
+            {
+              "label": "FPGA / Verilog / VHDL",
+              "aliases": [
+                "FPGA",
+                "Verilog",
+                "VHDL",
+                "Vivado"
+              ],
+              "pattern": "\\b(fpga|verilog|vhdl|vivado|quartus)\\b"
+            },
+            {
+              "label": "Power Electronics",
+              "aliases": [
+                "Power Electronics",
+                "MOSFET",
+                "Inverter",
+                "Motor Driver"
+              ],
+              "pattern": "\\b(power\\s+electronics|mosfet|igbt|inverter|buck-?boost|motor\\s+driver)\\b"
+            },
+            {
+              "label": "3D Printing / CNC",
+              "aliases": [
+                "3D Printing",
+                "Additive Manufacturing",
+                "CNC",
+                "CAM"
+              ],
+              "pattern": "\\b(3d\\s+printing|additive\\s+manufacturing|cnc|laser\\s+cutting|rapid\\s+prototyping)\\b"
+            },
+            {
+              "label": "Edge AI / TensorRT",
+              "aliases": [
+                "TensorRT",
+                "ONNX",
+                "TinyML",
+                "Edge AI",
+                "Quantization"
+              ],
+              "pattern": "\\b(tensorrt|onnx|tinyml|edge\\s+ai|tflite|quantiz(ed|ation))\\b"
+            }
+          ]
+        },
+        "automation": {
+          "name_ar": "أوتوميشن (Automation & Control)",
+          "core_keywords": [
+            {
+              "label": "PLC Programming",
+              "aliases": [
+                "PLC",
+                "Siemens S7",
+                "Allen-Bradley",
+                "Schneider"
+              ],
+              "pattern": "\\b(plc|siemens\\s+s7|s7-?(1200|1500|300)|allen-?bradley|mitsubishi\\s+plc)\\b"
+            },
+            {
+              "label": "TIA Portal / Ladder Logic",
+              "aliases": [
+                "TIA Portal",
+                "Ladder Logic",
+                "Structured Text",
+                "FBD",
+                "IEC 61131"
+              ],
+              "pattern": "\\b(tia\\s+portal|ladder\\s+logic|structured\\s+text|iec\\s*61131|codesys|step\\s*7)\\b"
+            },
+            {
+              "label": "SCADA / HMI",
+              "aliases": [
+                "SCADA",
+                "HMI",
+                "WinCC",
+                "Ignition"
+              ],
+              "pattern": "\\b(scada|hmi|wincc|factorytalk|ignition)\\b"
+            },
+            {
+              "label": "PID Control",
+              "aliases": [
+                "PID",
+                "Proportional-Integral-Derivative",
+                "Closed-Loop"
+              ],
+              "pattern": "\\b(pid(\\s+control(ler)?)?|closed-?loop\\s+control)\\b"
+            },
+            {
+              "label": "State-Space & Modern Control",
+              "aliases": [
+                "State-Space",
+                "LQR",
+                "MPC",
+                "Optimal Control",
+                "Nonlinear Control"
+              ],
+              "pattern": "\\b(state-?space|lqr|lqg|mpc|model\\s+predictive\\s+control|nonlinear\\s+control|robust\\s+control|sliding\\s+mode)\\b"
+            },
+            {
+              "label": "MATLAB / Simulink",
+              "aliases": [
+                "MATLAB",
+                "Simulink",
+                "Simscape",
+                "Control System Toolbox"
+              ],
+              "pattern": "\\b(matlab|simulink|simscape)\\b"
+            },
+            {
+              "label": "Industrial Protocols",
+              "aliases": [
+                "Modbus",
+                "PROFINET",
+                "PROFIBUS",
+                "OPC UA",
+                "EtherCAT"
+              ],
+              "pattern": "\\b(modbus|profinet|profibus|opc\\s*-?ua|ethercat|canopen)\\b"
+            },
+            {
+              "label": "VFD & Motor Control",
+              "aliases": [
+                "VFD",
+                "Servo Drive",
+                "Stepper",
+                "FOC",
+                "BLDC"
+              ],
+              "pattern": "\\b(vfd|variable\\s+frequency\\s+drive|servo\\s+drives?|field-?oriented\\s+control|\\bfoc\\b|bldc)\\b"
+            },
+            {
+              "label": "Pneumatics & Hydraulics",
+              "aliases": [
+                "Pneumatics",
+                "Hydraulics",
+                "Electro-Pneumatics",
+                "FluidSIM"
+              ],
+              "pattern": "\\b(pneumatics?|hydraulics?|electro-?pneumatics?|fluidsim)\\b"
+            },
+            {
+              "label": "System Identification",
+              "aliases": [
+                "System Identification",
+                "Transfer Function",
+                "Bode",
+                "Root Locus"
+              ],
+              "pattern": "\\b(system\\s+identification|transfer\\s+function|frequency\\s+response|stability\\s+analysis)\\b"
+            }
+          ],
+          "bonus_keywords": [
+            {
+              "label": "Industry 4.0 / IIoT",
+              "aliases": [
+                "Industry 4.0",
+                "IIoT",
+                "Digital Twin",
+                "MQTT"
+              ],
+              "pattern": "\\b(industry\\s*4\\.0|iiot|digital\\s+twin|mqtt|smart\\s+manufacturing)\\b"
+            },
+            {
+              "label": "DCS & Instrumentation",
+              "aliases": [
+                "DCS",
+                "Instrumentation",
+                "P&ID",
+                "4-20mA"
+              ],
+              "pattern": "\\b(dcs|distributed\\s+control|instrumentation|p&id|4-?20\\s?ma)\\b"
+            },
+            {
+              "label": "Industrial Robot Cells",
+              "aliases": [
+                "KUKA",
+                "ABB RobotStudio",
+                "FANUC",
+                "Yaskawa"
+              ],
+              "pattern": "\\b(kuka|abb\\s+robotstudio|fanuc|yaskawa|universal\\s+robots)\\b"
+            },
+            {
+              "label": "Safety PLC / ISO 13849",
+              "aliases": [
+                "Safety PLC",
+                "SIL",
+                "ISO 13849",
+                "Fail-Safe"
+              ],
+              "pattern": "\\b(safety\\s+plc|iso\\s*13849|iec\\s*61508|fail-?safe)\\b"
+            }
+          ]
+        },
+        "mechatronics": {
+          "name_ar": "ميكاترونيكس (Mechatronics)",
+          "core_keywords": [
+            {
+              "label": "Mechatronic System Integration",
+              "aliases": [
+                "Mechatronics",
+                "Electromechanical",
+                "Cyber-Physical"
+              ],
+              "pattern": "\\b(mechatronics?|electromechanical|cyber-?physical)\\b"
+            },
+            {
+              "label": "Communication Buses",
+              "aliases": [
+                "CAN Bus",
+                "I2C",
+                "SPI",
+                "UART",
+                "RS-485"
+              ],
+              "pattern": "\\b(can\\s*bus|can-?fd|i2c|spi|uart|usart|rs-?485|rs-?232|pwm)\\b"
+            },
+            {
+              "label": "Sensors & Actuators",
+              "aliases": [
+                "IMU",
+                "Encoder",
+                "LiDAR",
+                "Load Cell",
+                "Actuator"
+              ],
+              "pattern": "\\b(imu|encoder|lidar|load\\s+cell|ultrasonic|actuators?|strain\\s+gauge|hall\\s+effect)\\b"
+            },
+            {
+              "label": "Sensor Fusion / Kalman Filter",
+              "aliases": [
+                "Kalman Filter",
+                "EKF",
+                "UKF",
+                "Sensor Fusion",
+                "Madgwick"
+              ],
+              "pattern": "\\b(kalman\\s+filter|ekf|ukf|sensor\\s+fusion|complementary\\s+filter|madgwick)\\b"
+            },
+            {
+              "label": "Signal Processing",
+              "aliases": [
+                "DSP",
+                "FFT",
+                "Filtering",
+                "ADC/DAC",
+                "Signal Conditioning"
+              ],
+              "pattern": "\\b(signal\\s+processing|dsp|fft|low-?pass\\s+filter|adc|dac|signal\\s+conditioning)\\b"
+            },
+            {
+              "label": "Kinematics & Dynamics",
+              "aliases": [
+                "Kinematics",
+                "Inverse Kinematics",
+                "Dynamics",
+                "Rigid Body",
+                "Lagrangian"
+              ],
+              "pattern": "\\b(kinematics|inverse\\s+kinematics|forward\\s+kinematics|dynamics|lagrangian|newton-?euler)\\b"
+            },
+            {
+              "label": "MATLAB / Simulink",
+              "aliases": [
+                "MATLAB",
+                "Simulink",
+                "Simscape Multibody"
+              ],
+              "pattern": "\\b(matlab|simulink|simscape)\\b"
+            },
+            {
+              "label": "Embedded Firmware (STM32/C++)",
+              "aliases": [
+                "STM32",
+                "Embedded C",
+                "C++",
+                "RTOS",
+                "HAL"
+              ],
+              "pattern": "\\b(stm32[a-z0-9]*|embedded\\s+c(\\+\\+)?|freertos|dma|interrupts?)\\b"
+            },
+            {
+              "label": "CAD & Mechanical Design",
+              "aliases": [
+                "SolidWorks",
+                "DFM",
+                "GD&T",
+                "Gearbox",
+                "Mechanism"
+              ],
+              "pattern": "\\b(solidworks|dfm|gd&t|mechanism\\s+design|transmission|gearbox|bearing)\\b"
+            },
+            {
+              "label": "PCB & Circuit Simulation",
+              "aliases": [
+                "Altium",
+                "KiCad",
+                "SPICE",
+                "Proteus",
+                "Oscilloscope"
+              ],
+              "pattern": "\\b(altium|kicad|ltspice|proteus|oscilloscope|multimeter|logic\\s+analyzer)\\b"
+            }
+          ],
+          "bonus_keywords": [
+            {
+              "label": "Autonomous Vehicles / ADAS",
+              "aliases": [
+                "ADAS",
+                "AUTOSAR",
+                "Autonomous Vehicle",
+                "EV Powertrain"
+              ],
+              "pattern": "\\b(adas|autosar|autonomous\\s+vehicles?|ev\\s+powertrain|bms|battery\\s+management)\\b"
+            },
+            {
+              "label": "Precision Engineering / MEMS",
+              "aliases": [
+                "MEMS",
+                "Micro-Mechatronics",
+                "Piezo",
+                "Compliant Mechanism"
+              ],
+              "pattern": "\\b(mems|micro-?mechatronics|piezoelectric|compliant\\s+mechanism|precision\\s+engineering)\\b"
+            },
+            {
+              "label": "Hardware-in-the-Loop (HIL)",
+              "aliases": [
+                "HIL",
+                "SIL",
+                "dSPACE",
+                "Real-Time Testing"
+              ],
+              "pattern": "\\b(hardware-?in-?the-?loop|\\bhil\\b|dspace|labview)\\b"
+            }
+          ]
+        },
+        "robotics": {
+          "name_ar": "روبوتيكس (Robotics)",
+          "core_keywords": [
+            {
+              "label": "ROS / ROS 2",
+              "aliases": [
+                "ROS 2",
+                "ROS2",
+                "ROS",
+                "Robot Operating System"
+              ],
+              "pattern": "\\b(ros\\s*2|ros2|\\bros\\b|robot\\s+operating\\s+system)\\b"
+            },
+            {
+              "label": "Gazebo / Isaac Sim / MuJoCo",
+              "aliases": [
+                "Gazebo",
+                "Isaac Sim",
+                "MuJoCo",
+                "Webots",
+                "PyBullet",
+                "CoppeliaSim"
+              ],
+              "pattern": "\\b(gazebo|isaac\\s+sim|mujoco|webots|pybullet|coppeliasim|v-?rep)\\b"
+            },
+            {
+              "label": "URDF / Xacro / TF2",
+              "aliases": [
+                "URDF",
+                "Xacro",
+                "SDF",
+                "TF2"
+              ],
+              "pattern": "\\b(urdf|xacro|sdf|tf2)\\b"
+            },
+            {
+              "label": "SLAM & Localization",
+              "aliases": [
+                "SLAM",
+                "AMCL",
+                "Cartographer",
+                "ORB-SLAM",
+                "LIO-SAM",
+                "Odometry"
+              ],
+              "pattern": "\\b(slam|amcl|cartographer|orb-?slam|lio-?sam|visual\\s+odometry|localization)\\b"
+            },
+            {
+              "label": "Nav2 & Path Planning",
+              "aliases": [
+                "Nav2",
+                "Path Planning",
+                "A*",
+                "RRT",
+                "RRT*",
+                "DWA",
+                "TEB",
+                "Trajectory"
+              ],
+              "pattern": "\\b(nav2|navigation\\s+stack|path\\s+planning|motion\\s+planning|rrt\\*?|a-?star|trajectory\\s+(planning|optimization|tracking))\\b"
+            },
+            {
+              "label": "MoveIt & Manipulation",
+              "aliases": [
+                "MoveIt",
+                "MoveIt 2",
+                "Manipulator",
+                "Grasping",
+                "End-Effector"
+              ],
+              "pattern": "\\b(moveit\\s*2?|manipulator|robotic\\s+arm|grasping|end-?effector|pick-?and-?place)\\b"
+            },
+            {
+              "label": "Robot Kinematics & Control",
+              "aliases": [
+                "Inverse Kinematics",
+                "Jacobian",
+                "Impedance Control",
+                "Whole-Body Control"
+              ],
+              "pattern": "\\b(inverse\\s+kinematics|jacobian|impedance\\s+control|admittance\\s+control|whole-?body\\s+control|mpc)\\b"
+            },
+            {
+              "label": "3D Perception & Point Clouds",
+              "aliases": [
+                "PCL",
+                "Point Cloud",
+                "RGB-D",
+                "Depth Camera",
+                "RealSense",
+                "LiDAR"
+              ],
+              "pattern": "\\b(pcl|point\\s+clouds?|rgb-?d|realsense|stereo\\s+vision|3d\\s+perception|lidar)\\b"
+            },
+            {
+              "label": "Reinforcement Learning / Embodied AI",
+              "aliases": [
+                "Reinforcement Learning",
+                "RL",
+                "PPO",
+                "Sim-to-Real",
+                "Imitation Learning"
+              ],
+              "pattern": "\\b(reinforcement\\s+learning|sim-?to-?real|imitation\\s+learning|embodied\\s+ai|ppo|sac)\\b"
+            },
+            {
+              "label": "Autonomous Mobile / Aerial / Marine Robots",
+              "aliases": [
+                "AMR",
+                "AGV",
+                "Quadrotor",
+                "UAV",
+                "Drone",
+                "PX4",
+                "ROV",
+                "AUV"
+              ],
+              "pattern": "\\b(amr|agv|mobile\\s+robot|quadrotor|quadruped|humanoid|uav|px4|ardupilot|\\brov\\b|\\bauv\\b)\\b"
+            }
+          ],
+          "bonus_keywords": [
+            {
+              "label": "Control Barrier Functions (CBF)",
+              "aliases": [
+                "CBF",
+                "Safe Robotics",
+                "Lyapunov"
+              ],
+              "pattern": "\\b(control\\s+barrier|lyapunov|safe\\s+control|formal\\s+verification)\\b"
+            },
+            {
+              "label": "Haptics & Teleoperation",
+              "aliases": [
+                "Haptics",
+                "Teleoperation",
+                "Force Feedback"
+              ],
+              "pattern": "\\b(haptics?|teleoperation|force\\s+feedback|bilateral\\s+control)\\b"
+            },
+            {
+              "label": "Soft Robotics",
+              "aliases": [
+                "Soft Robotics",
+                "Pneumatic Actuator",
+                "Tendon-Driven"
+              ],
+              "pattern": "\\b(soft\\s+robotics?|tendon-?driven|cable-?driven|compliant\\s+actuator)\\b"
+            },
+            {
+              "label": "Multi-Robot / Swarm",
+              "aliases": [
+                "Multi-Robot",
+                "Swarm Robotics",
+                "Fleet Management"
+              ],
+              "pattern": "\\b(multi-?robot|swarm\\s+robotics?|multi-?agent|fleet\\s+management)\\b"
+            }
+          ]
+        },
+        "biomechatronics": {
+          "name_ar": "بايو ميكاترونيكس (Bio-Mechatronics)",
+          "core_keywords": [
+            {
+              "label": "Bio-Mechatronics / Bionics",
+              "aliases": [
+                "Biomechatronics",
+                "Bio-Mechatronics",
+                "Bionics",
+                "Bio-Robotics"
+              ],
+              "pattern": "\\b(bio-?mechatronics?|bionics?|bio-?robotics?|neurobionics?)\\b"
+            },
+            {
+              "label": "Prosthetics & Orthotics",
+              "aliases": [
+                "Prosthetic",
+                "Myoelectric",
+                "Bionic Hand",
+                "Orthosis",
+                "Orthotics"
+              ],
+              "pattern": "\\b(prosthet(ic|ics)|myoelectric|bionic\\s+(hand|arm|leg|limb)|orthos(is|es)|orthotics)\\b"
+            },
+            {
+              "label": "Exoskeletons & Wearable Robotics",
+              "aliases": [
+                "Exoskeleton",
+                "Wearable Robotics",
+                "Assistive Robotics"
+              ],
+              "pattern": "\\b(exoskeletons?|wearable\\s+robots?|wearable\\s+robotics|assistive\\s+robotics?)\\b"
+            },
+            {
+              "label": "Rehabilitation Robotics",
+              "aliases": [
+                "Rehabilitation Robotics",
+                "Neurorehabilitation",
+                "Gait Analysis"
+              ],
+              "pattern": "\\b(rehabilitation\\s+robotics?|neurorehabilitation|gait\\s+(analysis|cycle|training))\\b"
+            },
+            {
+              "label": "Biosignals (EMG / EEG / ECG)",
+              "aliases": [
+                "EMG",
+                "sEMG",
+                "EEG",
+                "ECG",
+                "BCI",
+                "Biosignal"
+              ],
+              "pattern": "\\b(s?emg|electromyograph(y|ic)|eeg|electroencephalograph(y|ic)|ecg|bci|brain-?computer\\s+interface|biosignals?)\\b"
+            },
+            {
+              "label": "Surgical & Medical Robotics",
+              "aliases": [
+                "Surgical Robotics",
+                "Medical Robotics",
+                "Minimally Invasive",
+                "Continuum Robot"
+              ],
+              "pattern": "\\b(surgical\\s+robotics?|medical\\s+robotics?|minimally\\s+invasive|continuum\\s+robot|endoscop(ic|y))\\b"
+            },
+            {
+              "label": "Human-Robot Interaction (pHRI)",
+              "aliases": [
+                "pHRI",
+                "Human-Robot Interaction",
+                "Impedance Control",
+                "Compliant"
+              ],
+              "pattern": "\\b(phri|human-?robot\\s+interaction|physical\\s+human-?robot|impedance\\s+control|compliant\\s+actuat(or|ion))\\b"
+            },
+            {
+              "label": "Biomechanics & OpenSim",
+              "aliases": [
+                "Biomechanics",
+                "OpenSim",
+                "Musculoskeletal",
+                "Motion Capture"
+              ],
+              "pattern": "\\b(biomechanics?|opensim|musculoskeletal|motion\\s+capture|vicon|kinematic\\s+gait)\\b"
+            },
+            {
+              "label": "Biomedical Sensors & IMU",
+              "aliases": [
+                "Biomedical Sensors",
+                "IMU",
+                "Force Plate",
+                "FSR",
+                "PPG",
+                "Wearable Sensor"
+              ],
+              "pattern": "\\b(biomedical\\s+sensors?|force\\s+plate|fsr|force\\s+sensitive\\s+resistor|ppg|wearable\\s+sensors?|imu)\\b"
+            },
+            {
+              "label": "Embedded Real-Time Inference",
+              "aliases": [
+                "Real-Time Classification",
+                "STM32",
+                "DSP",
+                "Wavelet",
+                "Kalman"
+              ],
+              "pattern": "\\b(wavelet|band-?pass|notch\\s+filter|real-?time\\s+classification|pattern\\s+recognition|stm32)\\b"
+            }
+          ],
+          "bonus_keywords": [
+            {
+              "label": "Neural Interfaces / FES",
+              "aliases": [
+                "FES",
+                "Functional Electrical Stimulation",
+                "Neural Engineering",
+                "Haptic Feedback"
+              ],
+              "pattern": "\\b(functional\\s+electrical\\s+stimulation|\\bfes\\b|neural\\s+(engineering|interface|decoding)|tactile\\s+feedback|haptic\\s+feedback)\\b"
+            },
+            {
+              "label": "Medical Device Standards (ISO 13485)",
+              "aliases": [
+                "ISO 13485",
+                "IEC 60601",
+                "Biocompatible",
+                "FDA"
+              ],
+              "pattern": "\\b(iso\\s*13485|iec\\s*60601|biocompatib(le|ility)|medical\\s+device)\\b"
+            },
+            {
+              "label": "Soft / Tendon-Driven Actuation",
+              "aliases": [
+                "Soft Actuator",
+                "Pneumatic Artificial Muscle",
+                "Bowden Cable",
+                "SMA"
+              ],
+              "pattern": "\\b(soft\\s+actuators?|pneumatic\\s+artificial\\s+muscle|bowden\\s+cable|shape\\s+memory\\s+alloy|tendon-?driven)\\b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "academic_scholarship_readiness",
+      "order": 5,
+      "name_en": "Graduate Scholarship & Academic Readiness",
+      "name_ar": "جاهزية الملف للمنح الأكاديمية والدراسات العليا",
+      "max_points": 15,
+      "summary_ar": "يفحص وجود الإشارات الأكاديمية الحاسمة للجان المنح العالمية: المعدل التراكمي (GPA/التقدير)، تفاصيل البكالوريوس وسنة التخرج، مشروع التخرج أو الأبحاث والمسابقات، اختبارات اللغة/GRE، وروابط الإثبات التقني.",
+      "checks": {
+        "gpa_grade_patterns": [
+          "\\b(c?gpa|grade\\s+point\\s+average)\\s*[:=-]?\\s*\\d(?:\\.\\d{1,2})?\\s*(/\\s*(4(?:\\.0+)?|5(?:\\.0+)?|10(?:\\.0+)?|100))?",
+          "\\b\\d(?:\\.\\d{1,2})\\s*/\\s*(4(?:\\.0+)?|5(?:\\.0+)?)\\b",
+          "\\b(grade|cumulative|overall|score)\\s*[:=-]?\\s*(7\\d|8\\d|9\\d|100)(?:\\.\\d{1,2})?\\s?%",
+          "\\b(excellent\\s+with\\s+honors?|distinction|first\\s+class\\s+honours?|very\\s+good\\s+with\\s+honors?|very\\s+good|magna\\s+cum\\s+laude|summa\\s+cum\\s+laude|cum\\s+laude)\\b",
+          "(امتياز\\s+مع\\s+مرتبة\\s+الشرف|امتياز|جيد\\s+جداً|جيد\\s+جدا)"
+        ],
+        "degree_graduation_patterns": [
+          "\\b(b\\.?\\s?sc\\.?|b\\.?\\s?eng\\.?|bachelor(\\s+of\\s+(science|engineering))?)\\b",
+          "\\b(mechatronics|robotics|mechanical|electrical|automation|biomedical)\\s+engineering\\b",
+          "\\b(201[5-9]|202[0-9]|2030)\\b"
+        ],
+        "capstone_research_competitions_patterns": [
+          "\\b(graduation\\s+project|capstone\\s+project|bachelor'?s?\\s+thesis|senior\\s+design\\s+project|undergraduate\\s+thesis)\\b",
+          "\\b(ieee|arxiv|springer|elsevier|icra|iros|ra-?l|published|publication|conference\\s+paper|journal\\s+article|co-?authored|patent)\\b",
+          "\\b(formula\\s+student|mate\\s+rov|\\brov\\b\\s+competition|robocup|\\broar\\b|teknofest|minesweepers|irc|first\\s+robotics|hackathon)\\b"
+        ],
+        "standardized_test_patterns": [
+          "\\bielts(\\s+academic)?\\s*[:=-]?\\s*[5-9](?:\\.[05])?\\b",
+          "\\btoefl(\\s+ibt|\\s+itp)?\\s*[:=-]?\\s*(6\\d|7\\d|8\\d|9\\d|1[0-2]\\d|5\\d\\d|6\\d\\d)\\b",
+          "\\bgre\\b(\\s+(general|quant|quantitative|verbal|score))?\\s*[:=-]?\\s*\\d{3}\\b",
+          "\\b(testdaf|dsh|goethe-?zertifikat|jlpt\\s*n[1-5]|topik\\s*(i|ii|[1-6])|dele|delf|dalf)\\b"
+        ],
+        "technical_proof_links_patterns": [
+          "(https?://)?(www\\.)?github\\.com/[a-z0-9_.-]+",
+          "(https?://)?(www\\.)?linkedin\\.com/in/[a-z0-9_-]+",
+          "(https?://)?scholar\\.google\\.[a-z.]+/citations",
+          "(https?://)?orcid\\.org/\\d{4}-\\d{4}-\\d{4}-\\d{3}[0-9x]",
+          "(https?://)?(www\\.)?(gitlab\\.com|hackster\\.io|youtube\\.com|youtu\\.be|behance\\.net|grabcad\\.com)/[a-z0-9_./-]+"
+        ]
+      }
+    },
+    {
+      "id": "structure_and_length",
+      "order": 6,
+      "name_en": "Structure, Length & Regional Compliance",
+      "name_ar": "الهيكل والطول والالتزام بالمعايير الإقليمية",
+      "max_points": 10,
+      "summary_ar": "يتحقق من الطول المثالي لسيرة ذاتية هندسية/أكاديمية لحديث التخرج (1–2 صفحة)، الترتيب الزمني العكسي للتواريخ، كثافة النقاط المختصرة، وخلو الملف من البيانات الشخصية الممنوعة في أمريكا وبريطانيا.",
+      "checks": {
+        "word_count_thresholds": {
+          "min_words": 300,
+          "ideal_min": 400,
+          "ideal_max": 950,
+          "max_words": 1300
+        },
+        "ideal_bullet_ratio_min": 0.35,
+        "reverse_chronological_date_pattern": "\\b((jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\\.?\\s+20\\d{2}|20\\d{2}\\s*[-–—]\\s*(20\\d{2}|present|current|expected))\\b",
+        "personal_info_warning_patterns": [
+          {
+            "id": "date_of_birth",
+            "label_ar": "تاريخ الميلاد (Date of Birth)",
+            "pattern": "\\b(date\\s+of\\s+birth|d\\.?o\\.?b\\.?|birth\\s*date|age\\s*:\\s*\\d{2})\\b",
+            "regions_forbidden": [
+              "usa_canada_uk"
+            ]
+          },
+          {
+            "id": "marital_status",
+            "label_ar": "الحالة الاجتماعية (Marital Status)",
+            "pattern": "\\b(marital\\s+status|single|married)\\s*:",
+            "regions_forbidden": [
+              "usa_canada_uk",
+              "germany_europe"
+            ]
+          },
+          {
+            "id": "religion_or_military",
+            "label_ar": "الديانة أو الموقف من التجنيد (Religion / Military Status)",
+            "pattern": "\\b(religion\\s*:|military\\s+(status|service)\\s*:)\\b",
+            "regions_forbidden": [
+              "usa_canada_uk",
+              "germany_europe"
+            ]
+          },
+          {
+            "id": "national_id_number",
+            "label_ar": "رقم قومي أو جواز سفر كامل داخل السيرة",
+            "pattern": "\\b(national\\s+id|passport\\s+(no|number)|ssn)\\s*:\\s*[a-z0-9-]{6,}",
+            "regions_forbidden": [
+              "usa_canada_uk",
+              "germany_europe",
+              "gulf_saudi_qatar",
+              "east_asia"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "regional_cv_norms": {
+    "usa_canada_uk": {
+      "region_name_ar": "الولايات المتحدة، كندا، والمملكة المتحدة",
+      "preferred_length_ar": "صفحة واحدة (Resume) للماجستير المنهجي والصناعة؛ 1 إلى 2 صفحة (Academic CV) للماجستير البحثي والدكتوراه.",
+      "photo_policy_ar": "ممنوع تماماً وضع صورة شخصية أو تاريخ الميلاد أو الحالة الاجتماعية أو الجنسية (بسبب قوانين منع التمييز EEO في التوظيف والقبول).",
+      "key_expectations_ar": [
+        "ترتيب زمني عكسي صارم، أفعال قيادية قوية، وأرقام قابلة للقياس في كل مشروع وفق معادلة Google XYZ.",
+        "إبراز Education مع GPA و Relevant Coursework في الأعلى مباشرة، يليها Research / Projects ثم Experience ثم Technical Skills.",
+        "روابط مباشرة قابلة للنقر إلى GitHub و LinkedIn و Google Scholar (إن وجد)."
+      ]
+    },
+    "germany_europe": {
+      "region_name_ar": "ألمانيا وأوروبا (DAAD / ETH / TU Delft / إيطاليا / إيراسموس)",
+      "preferred_length_ar": "1 إلى 2 صفحة (بحد أقصى 3 صفحات في مسار DAAD Europass مع ذكر كامل التواريخ بدون فجوات غير مبررة).",
+      "photo_policy_ar": "اختيارية في ألمانيا وأوروبا (مقبولة إن كانت صورة مهنية رسمية عالية الجودة، وغير مطلوبة في هولندا وسويسرا والسويد).",
+      "key_expectations_ar": [
+        "منحة DAAD وبرامج Erasmus Mundus (EU4M / JEMARO) غالباً تفضل أو تشترط قالب Europass أو تنسيقاً أكاديمياً واضحاً يتضمن تاريخ وتوقيع في الأسفل لبعض برامج DAAD.",
+        "أوضح دائماً تحويل التقدير أو نظام الدرجات (مثل GPA 3.6/4.0 — Highest 10%) وساعات العمل/التدريب بدقة الشهر والسنة (MM/YYYY).",
+        "أضف قسماً واضحاً للغات وفق الإطار الأوروبي CEFR (مثل English: C1 — IELTS 7.0، German: A2)."
+      ]
+    },
+    "gulf_saudi_qatar": {
+      "region_name_ar": "الخليج (السعودية — KAUST / KFUPM / KSU، وقطر — HBKU / QU)",
+      "preferred_length_ar": "1 إلى 2 صفحة (Academic CV منظم باللغة الإنجليزية بمعايير الجامعات البحثية الأمريكية).",
+      "photo_policy_ar": "غير مطلوبة في KAUST و KFUPM و HBKU (تتبع المعايير الأكاديمية الأمريكية)، ومقبولة في المنح الحكومية العامة إذا طُلبت في البوابة.",
+      "key_expectations_ar": [
+        "KAUST و KFUPM و HBKU تعطي وزناً كبيراً جداً لمشروع التخرج البحثي، المنشورات أو المشاريع الموثقة، ودرجة IELTS/TOEFL و GRE.",
+        "اذكر الجنسية وبلد الإقامة بوضوح في المنح الحكومية (مثل منصة ادرس في السعودية) مع مطابقة شرط العمر (< 30 للماجستير)."
+      ]
+    },
+    "east_asia": {
+      "region_name_ar": "شرق آسيا (اليابان MEXT، كوريا KAIST/GKS، الصين CSC، سنغافورة SINGA/NUS/NTU)",
+      "preferred_length_ar": "1 إلى 2 صفحة (Academic CV مركز على الأبحاث والمشاريع والمهارات المخبرية).",
+      "photo_policy_ar": "بوابات المنح الحكومية (MEXT / GKS / CSC / SINGA) تطلب صورة رسمية منفصلة في الاستمارة، ويمكن إضافتها بصورة مهنية نظيفة أو ترك السيرة بدونها لجامعات مثل NUS/NTU/KAIST.",
+      "key_expectations_ar": [
+        "تركيز واضح على المهارات المعملية الجاهزة للاستخدام (ROS 2, C++, Embedded Hardware, CAD, Publications) لتسهيل إقناع المشرف البحثي (Professor).",
+        "إبراز ملخص مشروع التخرج (Bachelor's Thesis Title & Supervisor) ودرجات الاختبارات الإنجليزية بوضوح."
+      ]
+    }
+  },
+  "before_after_bullets": [
+    {
+      "track": "robotics",
+      "before_en": "Worked on a ROS robot for my graduation project and helped with navigation and mapping.",
+      "after_en": "Engineered a ROS 2 Nav2 autonomous navigation stack fusing 2D LiDAR and wheel-IMU EKF odometry on Jetson Orin Nano, achieving 4.2 cm mean trajectory RMSE across 120 m indoor warehouse trials.",
+      "explanation_ar": "حولنا العبارة الغامضة (Worked on / helped with) إلى فعل هندسي دقيق (Engineered) مع ذكر التقنيات المحددة (ROS 2, Nav2, EKF, Jetson) والنتيجة المقاسة (4.2 cm RMSE عبر 120 متراً)."
+    },
+    {
+      "track": "biomechatronics",
+      "before_en": "Built a prosthetic hand using EMG sensors and Arduino for amputees.",
+      "after_en": "Designed a 5-DOF myoelectric prosthetic hand on STM32H7 sampling 4-channel sEMG at 1 kHz, deploying a quantized 1D-CNN classifier that reached 93.4% 6-grasp accuracy with 38 ms latency.",
+      "explanation_ar": "معادلة Google XYZ الكاملة: الإنجاز (93.4% دقة وزمن استجابة 38 ms) + الهاردوير الدقيق (STM32H7, 4-channel sEMG @ 1 kHz) + الخوارزمية (quantized 1D-CNN)."
+    },
+    {
+      "track": "automation",
+      "before_en": "Responsible for programming Siemens PLCs and fixing machine stoppages in the factory.",
+      "after_en": "Automated a 3-stage bottle-sorting line using Siemens S7-1500 PLC (TIA Portal) and WinCC HMI diagnostics, cutting unplanned downtime by 24% and increasing throughput from 42 to 55 units/min.",
+      "explanation_ar": "استبدلنا «Responsible for» بفعل قوي (Automated) وأظهرنا أثراً صناعياً ملموساً (تقليل الأعطال 24% ورفع الإنتاجية من 42 إلى 55 وحدة/دقيقة)."
+    },
+    {
+      "track": "mechatronics",
+      "before_en": "Designed a PCB and motor controller for our university ROV team.",
+      "after_en": "Architected a 4-layer 24V/40A power distribution and CAN-bus motor-control PCB in Altium Designer for a 6-thruster MATE ROV, passing 4-hour continuous submersion tests with zero thermal throttling.",
+      "explanation_ar": "أضافت المواصفات الكهربائية والميكانيكية (4-layer, 24V/40A, CAN-bus, Altium, 6-thruster) ونتيجة التحقق التجريبي مصداقية هندسية فورية."
+    },
+    {
+      "track": "general_engineering",
+      "before_en": "Used SolidWorks and ANSYS to design a robotic arm frame.",
+      "after_en": "Modeled a 6-DOF manipulator link assembly in SolidWorks and executed static/modal FEA in ANSYS, reducing moving-link mass by 29% (1.8 kg to 1.28 kg) while preserving a 2.4x safety factor under 5 kg payload.",
+      "explanation_ar": "تُظهر النقطة القوية القرار الهندسي والمفاضلة (Trade-off): خفض الوزن 29% مع الحفاظ على معامل أمان 2.4x تحت حمل 5 كجم."
+    },
+    {
+      "track": "robotics",
+      "before_en": "Used OpenCV and Python to detect objects with a camera.",
+      "after_en": "Deployed a TensorRT-optimized YOLOv8 + RealSense RGB-D perception node in C++/Python running at 48 FPS on Jetson Xavier, achieving 91.6% mAP@0.5 for dynamic obstacle avoidance.",
+      "explanation_ar": "أثبتت النقطة قدرة النشر الفعلي على الهاردوير (TensorRT, 48 FPS, Jetson Xavier) ومقياس دقة قياسياً (91.6% mAP@0.5)."
+    },
+    {
+      "track": "automation",
+      "before_en": "Simulated a PID controller in MATLAB for a DC motor.",
+      "after_en": "Synthesized and tuned a cascaded PID and State-Space LQR position controller in MATLAB/Simulink for a nonlinear inverted-pendulum rig, reducing settling time by 52% (2.1 s to 1.0 s) and overshoot below 3%.",
+      "explanation_ar": "قارنت الأداء قبل وبعد بالأرقام الدقيقة (زمن الاستقرار من 2.1 إلى 1.0 ثانية وتجاوز أقل من 3%) مع إبراز التحكم الحديث (LQR)."
+    },
+    {
+      "track": "biomechatronics",
+      "before_en": "Helped a professor analyze gait data for a lower-limb exoskeleton.",
+      "after_en": "Processed 18-subject IMU and force-plate gait datasets in Python/OpenSim to estimate knee joint torque profiles, improving exoskeleton phase-detection F1-score from 0.84 to 0.94 across variable walking speeds.",
+      "explanation_ar": "استبدلنا «Helped» بفعل تحليلي محدد (Processed) مع حجم العينة (18-subject) والأدوات (IMU, OpenSim) وتحسين مقياس F1-score."
+    }
+  ],
+  "authoritative_resources": [
+    {
+      "title": "Resumes, Cover Letters, Portfolios, and CVs Guide",
+      "organization": "MIT Career Advising & Professional Development (CAPD)",
+      "category": "engineering_cv",
+      "description_ar": "الدليل المعتمد من معهد MIT لبناء السيرة الذاتية الهندسية والأكاديمية، قوائم الأفعال القوية، وتنسيق المشاريع التقنية.",
+      "url": "https://capd.mit.edu/tracks/resumes-cover-letters-portfolios-and-cvs/resumes/"
+    },
+    {
+      "title": "MIT CAPD Resume Checklist & Action Worksheet",
+      "organization": "Massachusetts Institute of Technology (MIT CAPD)",
+      "category": "ats_checklist",
+      "description_ar": "قائمة مراجعة سريعة من MIT للتدقيق النهائي على السيرة الذاتية قبل رفعها لبوابات التقديم.",
+      "url": "https://capd.mit.edu/resource/resume-checklist-and-worksheet/"
+    },
+    {
+      "title": "Harvard College Resumes & Cover Letter Guide (Action Verbs & Templates)",
+      "organization": "Harvard University — Mignone Center for Career Success (formerly OCS)",
+      "category": "action_verbs",
+      "description_ar": "أشهر مرجع عالمي لأفعال البدء القوية وهيكلة نقاط الإنجازات الهندسية والأكاديمية بنماذج عملية.",
+      "url": "https://careerservices.fas.harvard.edu/resources/harvard-college-resumes-cover-letter-guide/"
+    },
+    {
+      "title": "Writing the Curriculum Vitae (Academic CV Standards)",
+      "organization": "Purdue Online Writing Lab (Purdue OWL)",
+      "category": "academic_cv",
+      "description_ar": "شرح دقيق للفرق بين Resume و Academic CV وأقسام السيرة الذاتية المخصصة للتقديم على الماجستير والدكتوراه والمنح.",
+      "url": "https://owl.purdue.edu/owl/job_search_writing/resumes_and_vitas/writing_the_cv.html"
+    },
+    {
+      "title": "Create Your Europass CV (Official European Portal)",
+      "organization": "European Union — Europass",
+      "category": "europe_cv",
+      "description_ar": "البوابة الأوروبية الرسمية لبناء سيرة Europass المطلوبة في منحة DAAD وبرامج إيراسموس موندوس والجامعات الأوروبية.",
+      "url": "https://europass.europa.eu/en/create-europass-cv"
+    },
+    {
+      "title": "Overleaf LaTeX Academic & Engineering CV Templates",
+      "organization": "Overleaf",
+      "category": "latex_templates",
+      "description_ar": "مكتبة قوالب LaTeX احترافية أحادية العمود (مثل Jake's Resume و Academic CV) تضمن أعلى درجة قراءة في أنظمة ATS.",
+      "url": "https://www.overleaf.com/gallery/tagged/cv"
+    }
+  ]
+}

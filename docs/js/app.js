@@ -15,6 +15,10 @@ import {
   getTrackedCount,
   getDocumentProgress,
 } from './storage.js';
+import { ScholarshipsAnalysis } from './analysis.js';
+import { ScholarshipsPrepGuide } from './prep_guide.js';
+import { ScholarshipsCVMatcher } from './cv_matcher.js';
+import { ScholarshipsSOPStudio } from './sop_studio.js';
 
 /* ==========================================================================
    Canonical Specialization Tracks (5 Exact Country Page Tabs)
@@ -79,6 +83,16 @@ const dom = {
   appMain: document.getElementById('app-main'),
   continentsNav: document.getElementById('continents-nav'),
   footerMeta: document.getElementById('footer-meta'),
+  toolsDropdownItem: document.getElementById('tools-dropdown-item'),
+  toolsDropdownTrigger: document.getElementById('tools-dropdown-trigger'),
+  toolsAnalysisLink: document.getElementById('tools-analysis-link'),
+  toolsPrepGuideLink: document.getElementById('tools-prep-guide-link'),
+  toolsCvMatcherLink: document.getElementById('tools-cv-matcher-link'),
+  toolsSopStudioLink: document.getElementById('tools-sop-studio-link'),
+  mobileAnalysisLink: document.getElementById('mobile-analysis-link'),
+  mobilePrepGuideLink: document.getElementById('mobile-prep-guide-link'),
+  mobileCvMatcherLink: document.getElementById('mobile-cv-matcher-link'),
+  mobileSopStudioLink: document.getElementById('mobile-sop-studio-link'),
   trackerNavBtn: document.getElementById('tracker-nav-btn'),
   trackerCountBadge: document.getElementById('tracker-count-badge'),
   mobileTrackerCount: document.getElementById('mobile-tracker-count'),
@@ -272,6 +286,46 @@ function renderTrackerBadge(scholarshipId) {
   return `<span class="badge badge-tracker-${escapeHtml(entry.status)}">${escapeHtml(meta.shortLabel)}</span>`;
 }
 
+function renderRankingBadge(scholarship, { verbose = false } = {}) {
+  const gr = scholarship?.structured?.global_ranking;
+  if (!gr || gr.ranking_tier === 'multi_university') return '';
+
+  const tooltipParts = [gr.ranking_source || 'QS World University Rankings 2026'];
+  if (gr.qs_eng_tech_rank_display) {
+    tooltipParts.push(`الهندسة والتكنولوجيا: QS ${gr.qs_eng_tech_rank_display}`);
+  }
+  if (gr.ranking_note_ar) {
+    tooltipParts.push(gr.ranking_note_ar);
+  }
+  const titleAttr = escapeHtml(tooltipParts.join(' — '));
+
+  if (gr.qs_world_rank_display) {
+    const tierClass =
+      gr.ranking_tier === 'top_10'
+        ? 'badge-rank-gold'
+        : gr.ranking_tier === 'top_50'
+          ? 'badge-rank-silver'
+          : gr.ranking_tier === 'top_100'
+            ? 'badge-rank-bronze'
+            : 'badge-rank-standard';
+    const engChip =
+      verbose && gr.qs_eng_tech_rank_display
+        ? `<span class="badge badge-rank-eng" title="${titleAttr}">⚙️ الهندسة <span class="ltr-text">QS ${escapeHtml(gr.qs_eng_tech_rank_display)}</span></span>`
+        : '';
+    return `<span class="badge ${tierClass}" title="${titleAttr}">🏅 <span class="ltr-text">QS ${escapeHtml(gr.qs_world_rank_display)}</span> عالمياً</span>${engChip}`;
+  }
+
+  if (gr.ranking_tier === 'specialized_research') {
+    const engSub =
+      gr.qs_eng_tech_rank_display
+        ? ` · <span class="ltr-text">Eng ${escapeHtml(gr.qs_eng_tech_rank_display)}</span>`
+        : '';
+    return `<span class="badge badge-rank-research" title="${titleAttr}">🏅 جامعة بحثية متخصصة${verbose ? engSub : ''}</span>`;
+  }
+
+  return '';
+}
+
 function renderStatusStrip(scholarship) {
   if (scholarship.status === 'open') {
     const days = getDaysRemaining(scholarship.deadline);
@@ -355,6 +409,7 @@ function renderScholarshipCard(scholarship, options = {}) {
         <div class="card-badges-right">
           ${isEmbassy ? `<span class="badge badge-embassy">🏛️ سفارة / حكومة</span>` : ''}
           ${renderFundingBadge(scholarship.funding_type)}
+          ${renderRankingBadge(scholarship)}
           ${
             scholarship.source_type === 'linkedin'
               ? `<span class="badge badge-source">🔗 جديد من لينكد إن</span>`
@@ -537,7 +592,21 @@ function renderNavigation() {
     })
     .join('');
 
-  // Highlight My Tracker active button
+  // Highlight Admissions Tools dropdown & My Tracker active states
+  const isAnalysis = state.currentRoute.name === 'analysis';
+  const isPrepGuide = state.currentRoute.name === 'prep-guide';
+  const isCvMatcher = state.currentRoute.name === 'cv-matcher';
+  const isSopStudio = state.currentRoute.name === 'sop-studio';
+  const isAnyTool = isAnalysis || isPrepGuide || isCvMatcher || isSopStudio;
+  dom.toolsDropdownTrigger?.classList.toggle('is-active', isAnyTool);
+  dom.toolsAnalysisLink?.classList.toggle('is-active', isAnalysis);
+  dom.toolsPrepGuideLink?.classList.toggle('is-active', isPrepGuide);
+  dom.toolsCvMatcherLink?.classList.toggle('is-active', isCvMatcher);
+  dom.toolsSopStudioLink?.classList.toggle('is-active', isSopStudio);
+  dom.mobileAnalysisLink?.classList.toggle('is-active', isAnalysis);
+  dom.mobilePrepGuideLink?.classList.toggle('is-active', isPrepGuide);
+  dom.mobileCvMatcherLink?.classList.toggle('is-active', isCvMatcher);
+  dom.mobileSopStudioLink?.classList.toggle('is-active', isSopStudio);
   dom.trackerNavBtn.classList.toggle('is-active', state.currentRoute.name === 'my-tracker');
   updateTrackerBadgeUI();
 }
@@ -556,7 +625,15 @@ function closeAllDesktopDropdowns() {
     const trigger = el.querySelector('.continent-trigger');
     if (trigger) trigger.setAttribute('aria-expanded', 'false');
   });
-  if (document.activeElement && dom.continentsNav.contains(document.activeElement)) {
+  if (dom.toolsDropdownItem) {
+    dom.toolsDropdownItem.classList.remove('is-open');
+    dom.toolsDropdownTrigger?.setAttribute('aria-expanded', 'false');
+  }
+  if (
+    document.activeElement &&
+    (dom.continentsNav.contains(document.activeElement) ||
+      dom.toolsDropdownItem?.contains(document.activeElement))
+  ) {
     document.activeElement.blur();
   }
 }
@@ -733,6 +810,9 @@ function renderHomePage() {
         </div>
         <div class="home-hero-meta">
           <span class="meta-chip" title="${escapeHtml(formatArabicDate(state.metadata?.last_updated))}">🔄 آخر تحديث تلقائي: <span class="ltr-text">${escapeHtml(state.metadata?.last_updated || '—')}</span></span>
+          <a href="#/analysis" class="btn btn-secondary btn-sm">📊 التحليلات وتصنيف الجامعات</a>
+          <a href="#/prep-guide" class="btn btn-secondary btn-sm">🎓 دليل التحضير والمتطلبات</a>
+          <a href="#/cv-matcher" class="btn btn-secondary btn-sm">📄 فاحص الـ CV والمطابقة</a>
           <a href="#/my-tracker" class="btn btn-secondary btn-sm">🔖 قائمة متابعتي (${getTrackedCount(state.validScholarshipIds)})</a>
         </div>
       </section>
@@ -1199,6 +1279,7 @@ function renderScholarshipDetailsPage(scholarshipId) {
                   : `<span class="badge badge-source">🎓 منحة جامعية</span>`
               }
               ${renderFundingBadge(s.funding_type)}
+              ${renderRankingBadge(s, { verbose: true })}
               ${
                 country
                   ? `<a href="#/country/${encodeURIComponent(country.id)}" class="count-pill" style="gap:6px;">
@@ -1234,6 +1315,22 @@ function renderScholarshipDetailsPage(scholarshipId) {
                 class="btn btn-primary details-cta-primary"
               >
                 الذهاب لرابط التقديم الرسمي ↗
+              </a>
+              <a
+                href="#/sop-studio/${encodeURIComponent(s.id)}"
+                class="btn btn-secondary"
+                id="details-sop-studio-btn"
+              >
+                ✍️ جهّز خطاب ${escapeHtml(
+                  {
+                    sop: 'SOP',
+                    lom: 'LOM',
+                    loi: 'LOI',
+                    personal_statement: 'Personal Statement',
+                    research_proposal: 'Research Proposal',
+                    cold_email: 'Cold Email',
+                  }[s.structured?.primary_doc_type] || 'SOP'
+                )} للمنحة دي
               </a>
               ${
                 hasDistinctSource
@@ -1635,9 +1732,14 @@ function renderNotFoundPage(message = 'الصفحة المطلوبة غير مو
 function parseHashRoute() {
   const raw = window.location.hash.replace(/^#/, '');
   if (!raw || raw === '/' || raw === '') {
-    return { name: 'home', param: null };
+    return { name: 'home', param: null, query: new URLSearchParams() };
   }
-  const clean = raw.startsWith('/') ? raw.slice(1) : raw;
+  const qIdx = raw.indexOf('?');
+  const pathRaw = qIdx >= 0 ? raw.slice(0, qIdx) : raw;
+  const queryStr = qIdx >= 0 ? raw.slice(qIdx + 1) : '';
+  const query = new URLSearchParams(queryStr);
+
+  const clean = pathRaw.startsWith('/') ? pathRaw.slice(1) : pathRaw;
   const parts = clean.split('/').map((p) => {
     try {
       return decodeURIComponent(p);
@@ -1647,15 +1749,27 @@ function parseHashRoute() {
   });
 
   if (parts[0] === 'country' && parts[1]) {
-    return { name: 'country', param: parts[1] };
+    return { name: 'country', param: parts[1], query };
   }
   if (parts[0] === 'scholarship' && parts[1]) {
-    return { name: 'scholarship', param: parts[1] };
+    return { name: 'scholarship', param: parts[1], query };
   }
   if (parts[0] === 'my-tracker') {
-    return { name: 'my-tracker', param: null };
+    return { name: 'my-tracker', param: null, query };
   }
-  return { name: 'not-found', param: clean };
+  if (parts[0] === 'analysis') {
+    return { name: 'analysis', param: null, query };
+  }
+  if (parts[0] === 'prep-guide') {
+    return { name: 'prep-guide', param: parts[1] || null, query };
+  }
+  if (parts[0] === 'cv-matcher') {
+    return { name: 'cv-matcher', param: parts[1] || null, query };
+  }
+  if (parts[0] === 'sop-studio') {
+    return { name: 'sop-studio', param: parts[1] || null, query };
+  }
+  return { name: 'not-found', param: clean, query };
 }
 
 function handleRouteChange(isInitial = false) {
@@ -1665,6 +1779,9 @@ function handleRouteChange(isInitial = false) {
   closeAllDesktopDropdowns();
   closeMobileDrawer();
   hideDesktopSearchPopover();
+
+  // Always destroy active analytics charts on route leave / re-entry (zero memory leaks)
+  ScholarshipsAnalysis.destroy();
 
   const route = parseHashRoute();
   state.currentRoute = route;
@@ -1696,6 +1813,54 @@ function handleRouteChange(isInitial = false) {
     case 'my-tracker':
       document.title = 'متابعة تقديمي — بوابة المنح';
       renderMyTrackerPage();
+      break;
+    case 'analysis':
+      document.title = 'التحليلات وتصنيف الجامعات — بوابة المنح';
+      ScholarshipsAnalysis.render(dom.appMain, {
+        scholarships: state.scholarships,
+        countries: state.countries,
+        continents: state.continents,
+        countriesById: state.countriesById,
+        continentsById: state.continentsById,
+        tracks: TRACKS,
+      });
+      break;
+    case 'prep-guide':
+      document.title = 'دليل المتطلبات والتحضير الشامل — بوابة المنح';
+      ScholarshipsPrepGuide.render(dom.appMain, {
+        scholarships: state.scholarships,
+        countries: state.countries,
+        continents: state.continents,
+        countriesById: state.countriesById,
+        tracks: TRACKS,
+        subTab: route.param,
+        showToast,
+      });
+      break;
+    case 'cv-matcher':
+      document.title = 'فاحص الـ CV القياسي ومطابقة المنح — بوابة المنح';
+      ScholarshipsCVMatcher.render(dom.appMain, {
+        scholarships: state.scholarships,
+        countries: state.countries,
+        continents: state.continents,
+        countriesById: state.countriesById,
+        tracks: TRACKS,
+        showToast,
+      });
+      break;
+    case 'sop-studio':
+      document.title = 'استوديو كتابة الخطابات الأكاديمية (SOP) — بوابة المنح';
+      ScholarshipsSOPStudio.render(dom.appMain, {
+        scholarships: state.scholarships,
+        countries: state.countries,
+        continents: state.continents,
+        countriesById: state.countriesById,
+        scholarshipsById: state.scholarshipsById,
+        tracks: TRACKS,
+        scholarshipIdParam: route.param,
+        docTypeParam: route.query?.get('doc') || null,
+        showToast,
+      });
       break;
     default:
       document.title = 'صفحة غير موجودة — بوابة المنح';
@@ -1733,6 +1898,9 @@ function bindGlobalEvents() {
   // Theme toggle
   dom.themeToggleBtn.addEventListener('click', () => {
     const next = toggleTheme();
+    if (state.currentRoute.name === 'analysis') {
+      ScholarshipsAnalysis.onThemeChange(next);
+    }
     showToast(next === 'dark' ? 'تم تفعيل الوضع الداكن 🌙' : 'تم تفعيل الوضع الفاتح ☀️');
   });
 
@@ -1755,9 +1923,26 @@ function bindGlobalEvents() {
     }
   });
 
+  // Admissions Tools dropdown click / keyboard support
+  dom.toolsDropdownItem?.addEventListener('click', (e) => {
+    const trigger = e.target.closest('#tools-dropdown-trigger');
+    if (trigger) {
+      const wasOpen = dom.toolsDropdownItem.classList.contains('is-open');
+      closeAllDesktopDropdowns();
+      if (!wasOpen) {
+        dom.toolsDropdownItem.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+      return;
+    }
+    if (e.target.closest('[data-nav-tool]')) {
+      closeAllDesktopDropdowns();
+    }
+  });
+
   // Close dropdowns & search popover when clicking outside
   document.addEventListener('click', (e) => {
-    if (!dom.continentsNav.contains(e.target)) {
+    if (!dom.continentsNav.contains(e.target) && !dom.toolsDropdownItem?.contains(e.target)) {
       closeAllDesktopDropdowns();
     }
     if (!dom.desktopSearchWrapper.contains(e.target)) {

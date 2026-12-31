@@ -4,6 +4,13 @@
 
 const THEME_KEY = 'scholarships_app_theme';
 const TRACKER_KEY = 'scholarships_app_tracker_v1';
+const ROADMAP_KEY = 'scholarships_app_prep_roadmap_v1';
+const CV_PROFILE_KEY = 'scholarships_app_cv_profile_v1';
+const SOP_DRAFTS_KEY = 'scholarships_app_sop_drafts_v1';
+const BYOK_KEY = 'scholarships_app_byok_v1';
+
+// In-memory session fallback when user chooses NOT to persist Gemini API key in localStorage
+let sessionByokConfig = null;
 
 export const TRACKER_STATUSES = [
   { id: 'none', label: 'غير متابع', shortLabel: 'غير متابع' },
@@ -156,4 +163,249 @@ export function getDocumentProgress(scholarshipId, requiredDocuments = []) {
   const completed = docs.filter((doc) => checkedSet.has(doc)).length;
   const percent = Math.round((completed / total) * 100);
   return { completed, total, percent };
+}
+
+/* ---------- 6-Month Prep Roadmap Persistence (Phase 8) ---------- */
+
+export function getRoadmapCheckedIds() {
+  try {
+    const raw = localStorage.getItem(ROADMAP_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return Array.from(new Set(parsed.filter((x) => typeof x === 'string' && x.trim())));
+  } catch {
+    return [];
+  }
+}
+
+export function toggleRoadmapStep(stepId, checked) {
+  const set = new Set(getRoadmapCheckedIds());
+  if (checked) {
+    set.add(stepId);
+  } else {
+    set.delete(stepId);
+  }
+  const next = Array.from(set);
+  try {
+    localStorage.setItem(ROADMAP_KEY, JSON.stringify(next));
+  } catch {
+    // Ignore storage quota or privacy-mode errors gracefully
+  }
+  return next;
+}
+
+export function resetRoadmapSteps() {
+  try {
+    localStorage.removeItem(ROADMAP_KEY);
+  } catch {
+    // Ignore storage errors gracefully
+  }
+  return [];
+}
+
+export function getRoadmapProgress(validStepIds = []) {
+  const validList = Array.isArray(validStepIds) ? validStepIds : [];
+  const total = validList.length;
+  if (total === 0) return { completed: 0, total: 0, percent: 0 };
+  const checkedSet = new Set(getRoadmapCheckedIds());
+  const completed = validList.filter((id) => checkedSet.has(id)).length;
+  const percent = Math.round((completed / total) * 100);
+  return { completed, total, percent };
+}
+
+/* ---------- CV & Applicant Profile Persistence (Phase 9 & Phase 10 SOP Studio) ---------- */
+
+const DEFAULT_CV_PROFILE = {
+  applicantName: '',
+  cvText: '',
+  fileName: '',
+  lastAnalyzedAt: null,
+  gpaScale: '4.0', // '4.0' | 'percent' | 'egypt_grade'
+  gpaValue: 3.0,
+  gpa4Normalized: 3.0,
+  englishType: 'none', // 'none' | 'ielts' | 'toefl'
+  ieltsScore: null,
+  toeflScore: null,
+  hasMoi: false,
+  hasGre: false,
+  greQuant: null,
+  hasResearchOrPubs: false,
+  targetTrack: 'all',
+  targetRegion: 'usa_canada_uk',
+};
+
+function normalizeCVProfile(raw) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const validScales = new Set(['4.0', 'percent', 'egypt_grade']);
+  const validEnglish = new Set(['none', 'ielts', 'toefl']);
+  const validRegions = new Set(['usa_canada_uk', 'germany_europe', 'gulf_saudi_qatar', 'east_asia']);
+
+  return {
+    applicantName: typeof raw.applicantName === 'string' ? raw.applicantName : '',
+    cvText: typeof raw.cvText === 'string' ? raw.cvText : '',
+    fileName: typeof raw.fileName === 'string' ? raw.fileName : '',
+    lastAnalyzedAt: typeof raw.lastAnalyzedAt === 'string' ? raw.lastAnalyzedAt : null,
+    gpaScale: validScales.has(raw.gpaScale) ? raw.gpaScale : DEFAULT_CV_PROFILE.gpaScale,
+    gpaValue: raw.gpaValue !== undefined && raw.gpaValue !== null ? raw.gpaValue : DEFAULT_CV_PROFILE.gpaValue,
+    gpa4Normalized:
+      typeof raw.gpa4Normalized === 'number' && !Number.isNaN(raw.gpa4Normalized)
+        ? Math.max(0, Math.min(4, Math.round(raw.gpa4Normalized * 100) / 100))
+        : DEFAULT_CV_PROFILE.gpa4Normalized,
+    englishType: validEnglish.has(raw.englishType) ? raw.englishType : 'none',
+    ieltsScore:
+      typeof raw.ieltsScore === 'number' && !Number.isNaN(raw.ieltsScore) ? raw.ieltsScore : null,
+    toeflScore:
+      typeof raw.toeflScore === 'number' && !Number.isNaN(raw.toeflScore) ? raw.toeflScore : null,
+    hasMoi: Boolean(raw.hasMoi),
+    hasGre: Boolean(raw.hasGre),
+    greQuant: typeof raw.greQuant === 'number' && !Number.isNaN(raw.greQuant) ? raw.greQuant : null,
+    hasResearchOrPubs: Boolean(raw.hasResearchOrPubs),
+    targetTrack: typeof raw.targetTrack === 'string' && raw.targetTrack.trim() ? raw.targetTrack : 'all',
+    targetRegion: validRegions.has(raw.targetRegion) ? raw.targetRegion : 'usa_canada_uk',
+  };
+}
+
+export function getCVProfile() {
+  try {
+    const raw = localStorage.getItem(CV_PROFILE_KEY);
+    if (!raw) return null;
+    return normalizeCVProfile(JSON.parse(raw));
+  } catch {
+    return null;
+  }
+}
+
+export function saveCVProfile(profileObj) {
+  const existing = getCVProfile() || { ...DEFAULT_CV_PROFILE };
+  const merged = normalizeCVProfile({ ...existing, ...profileObj });
+  try {
+    localStorage.setItem(CV_PROFILE_KEY, JSON.stringify(merged));
+  } catch {
+    // Ignore storage quota or privacy-mode errors gracefully
+  }
+  return merged;
+}
+
+export function clearCVProfile() {
+  try {
+    localStorage.removeItem(CV_PROFILE_KEY);
+  } catch {
+    // Ignore storage errors gracefully
+  }
+}
+
+/* ---------- SOP Studio Multi-Draft Persistence (Phase 10) ---------- */
+
+function readSOPDraftsStore() {
+  try {
+    const raw = localStorage.getItem(SOP_DRAFTS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeSOPDraftsStore(store) {
+  try {
+    localStorage.setItem(SOP_DRAFTS_KEY, JSON.stringify(store));
+  } catch {
+    // Ignore storage quota errors gracefully
+  }
+}
+
+export function getSOPDrafts() {
+  return readSOPDraftsStore();
+}
+
+export function getSOPDraft(draftKey) {
+  if (!draftKey || typeof draftKey !== 'string') return null;
+  const store = readSOPDraftsStore();
+  return store[draftKey] || null;
+}
+
+export function saveSOPDraft(draftKey, draftObj) {
+  if (!draftKey || typeof draftKey !== 'string' || !draftObj || typeof draftObj !== 'object') {
+    return null;
+  }
+  const store = readSOPDraftsStore();
+  const normalized = {
+    draftKey,
+    scholarshipId: draftObj.scholarshipId || 'custom',
+    scholarshipTitle: typeof draftObj.scholarshipTitle === 'string' ? draftObj.scholarshipTitle : 'جامعة / برنامج مخصص',
+    docType: typeof draftObj.docType === 'string' ? draftObj.docType : 'sop',
+    degreeLevel: draftObj.degreeLevel === 'taught_msc' ? 'taught_msc' : 'research_phd',
+    wordLimit: typeof draftObj.wordLimit === 'number' && draftObj.wordLimit > 0 ? Math.round(draftObj.wordLimit) : 850,
+    inputs: draftObj.inputs && typeof draftObj.inputs === 'object' ? draftObj.inputs : {},
+    draftText: typeof draftObj.draftText === 'string' ? draftObj.draftText : '',
+    updatedAt: new Date().toISOString(),
+  };
+  store[draftKey] = normalized;
+  writeSOPDraftsStore(store);
+  return normalized;
+}
+
+export function deleteSOPDraft(draftKey) {
+  if (!draftKey || typeof draftKey !== 'string') return;
+  const store = readSOPDraftsStore();
+  if (draftKey in store) {
+    delete store[draftKey];
+    writeSOPDraftsStore(store);
+  }
+}
+
+/* ---------- BYOK Gemini API Config (Client-Side Only — Never Logged/Exported) ---------- */
+
+const ALLOWED_BYOK_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.5-pro']);
+
+export function getBYOKConfig() {
+  try {
+    const raw = localStorage.getItem(BYOK_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        return {
+          apiKey: typeof parsed.apiKey === 'string' ? parsed.apiKey : '',
+          model: ALLOWED_BYOK_MODELS.has(parsed.model) ? parsed.model : 'gemini-2.5-flash',
+          persist: true,
+        };
+      }
+    }
+  } catch {
+    // Ignore storage read errors
+  }
+  if (sessionByokConfig) {
+    return { ...sessionByokConfig };
+  }
+  return { apiKey: '', model: 'gemini-2.5-flash', persist: false };
+}
+
+export function saveBYOKConfig({ apiKey = '', model = 'gemini-2.5-flash', persist = false } = {}) {
+  const clean = {
+    apiKey: typeof apiKey === 'string' ? apiKey.trim() : '',
+    model: ALLOWED_BYOK_MODELS.has(model) ? model : 'gemini-2.5-flash',
+    persist: Boolean(persist),
+  };
+  sessionByokConfig = clean;
+  try {
+    if (clean.persist && clean.apiKey) {
+      localStorage.setItem(BYOK_KEY, JSON.stringify({ apiKey: clean.apiKey, model: clean.model }));
+    } else {
+      localStorage.removeItem(BYOK_KEY);
+    }
+  } catch {
+    // Ignore storage errors gracefully
+  }
+  return clean;
+}
+
+export function clearBYOKConfig() {
+  sessionByokConfig = null;
+  try {
+    localStorage.removeItem(BYOK_KEY);
+  } catch {
+    // Ignore storage errors gracefully
+  }
 }

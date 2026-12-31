@@ -1,0 +1,604 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-12-31",
+    "target_cycle": "2027-2028",
+    "notes_ar": "دليل عملي موثّق لخريجي هندسة الميكاترونيكس والروبوتات للتجهيز للمنح العالمية (دورة 2027–2028) — يشمل رسوم وروابط الحجز الرسمية في مصر وعالمياً، خطابات التوصية، مراسلة المشرفين، التوثيق، وخريطة 6 شهور."
+  },
+  "exams": [
+    {
+      "id": "ielts_academic",
+      "category": "english",
+      "stat_key": "ielts",
+      "short_code": "IELTS",
+      "name_ar": "آيلتس الأكاديمي (IELTS Academic)",
+      "name_en": "IELTS Academic — British Council & IDP Egypt",
+      "fee_ar": "~10,200 جنيه مصري (الاختبار المحوسب في مصر — راجع السعر المحدّث لحظة الحجز)",
+      "validity_ar": "سنتان من تاريخ الاختبار",
+      "target_score_ar": "الهدف الآمن للمنح: 6.5 (المدى: 5.5 – 7.0؛ وبحد أدنى 6.0 لكل مهارة)",
+      "format_ar": "محوسب (Computer-delivered — النتائج خلال 1–5 أيام) أو ورقي؛ متاح IELTS One Skill Retake لإعادة مهارة واحدة فقط",
+      "summary_ar": "الاختبار الأكثر قبولاً في أوروبا (ألمانيا، هولندا، سويسرا، المملكة المتحدة، إيطاليا، المجر)، الخليج (KAUST، KFUPM، HBKU)، أستراليا، وكندا.",
+      "engineering_tip_ar": "اختر النسخة المحوسبة (Computer-delivered) لأن نتائجها تصدر خلال 1–5 أيام وتسمح بالكتابة والتعديل السريع في قسم Writing، كما تتيح خيار One Skill Retake لو نقصت 0.5 في مهارة واحدة فقط.",
+      "steps_ar": [
+        "احجز قبل الموعد بـ 3–4 أسابيع عبر بوابة British Council Egypt (يشمل دخولاً مجانياً لمنصة IELTS Ready Premium بـ 40 اختباراً تدريبياً + 5 نسخ نتائج TRFs مجانية) أو عبر IDP IELTS Egypt (مراكز مصر الجديدة والجامعة الأمريكية بالتحرير).",
+        "ابدأ باختبار تشخيصي كامل من كتب Cambridge IELTS (الإصدارات 14–19) لمعرفة مستواك الحقيقي في Listening و Reading.",
+        "ركّز في Writing Task 1 على وصف الرسوم البيانية والعمليات الهندسية بوضوح، وفي Task 2 على بنية أكاديمية من 4 فقرات بدون حفظ قوالب مكررة.",
+        "تأكد أن جواز سفرك الساري هو نفس الوثيقة التي تحجز بها الاختبار (لأن معظم المنح تتطلب مطابقة رقم الجواز)."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "حجز British Council Egypt",
+          "url": "https://www.britishcouncil.org.eg/en/exam/ielts/book-test"
+        },
+        {
+          "label_ar": "حجز IDP IELTS Egypt (القاهرة)",
+          "url": "https://ielts.idp.com/egypt/test-dates/cairo"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "منصة British Council LearnEnglish (مجاني)",
+          "url": "https://learnenglish.britishcouncil.org/"
+        },
+        {
+          "label_ar": "مصادر IDP IELTS Prepare الرسمية",
+          "url": "https://ielts.idp.com/prepare"
+        },
+        {
+          "label_ar": "نماذج Cambridge IELTS التدريبية",
+          "url": "https://www.cambridgeenglish.org/exams-and-tests/ielts/preparation/"
+        }
+      ]
+    },
+    {
+      "id": "toefl_ibt",
+      "category": "english",
+      "stat_key": "toefl",
+      "short_code": "TOEFL iBT",
+      "name_ar": "توفل iBT الأكاديمي (TOEFL iBT)",
+      "name_en": "ETS TOEFL iBT (Test Center & Home Edition)",
+      "fee_ar": "~180 دولار أمريكي في مصر (يختلف حسب الدولة — تأكد من السعر النهائي في صفحة الدفع بـ ETS)",
+      "validity_ar": "سنتان من تاريخ الاختبار",
+      "target_score_ar": "الهدف الآمن: 85 – 100 (أغلب المنح تطلب 79 – 90، والجامعات النخبوية 100+)",
+      "format_ar": "اختبار محوسب بالكامل لمدة أقل من ساعتين (متاح في مراكز معتمدة أو من المنزل Home Edition) — يشمل إرسال 4 تقارير نتائج مجانية للجامعات",
+      "summary_ar": "الخيار القياسي الأول للجامعات الأمريكية والكندية واليابانية، ومطلوب بشكل إلزامي في الجامعات التركية الكبرى (Koç، Sabancı، METU، ITU) حيث لا تقبل بعض الجهات التركية اختبار IELTS.",
+      "engineering_tip_ar": "إذا كنت تستهدف تركيا (الجامعات البحثية مثل Koç أو Sabancı أو METU أو ITU) أو أمريكا، فاختبار TOEFL iBT يغطي لك كلا المسارين معاً؛ ولا تنسَ إدخال أكواد 4 جامعات قبل الاختبار للاستفادة من الإرسال المجاني.",
+      "steps_ar": [
+        "أنشئ حساباً على بوابة ETS الرسمية بنفس الاسم الإنجليزي المطابق تماماً لجواز سفرك.",
+        "اختر بين مركز اختبار معتمد في القاهرة/الإسكندرية أو Home Edition (تحقق أولاً أن الجامعة المستهدفة تقبل نسخة Home Edition).",
+        "أضف أكواد 4 جامعات مستهدفة قبل يوم الاختبار لإرسال الدرجات مجاناً فور ظهورها (توفيراً لـ 25 دولاراً لكل تقرير إضافي).",
+        "تدرّب على منصة ETS TOEFL TestReady الرسمية للتعود على واجهة المحادثة المسجّلة بالميكروفون."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "التسجيل الرسمي عبر ETS TOEFL",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/register.html"
+        },
+        {
+          "label_ar": "جدول الرسوم الرسمي (ETS Fees)",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "بوابة ETS TOEFL TestReady المجانية",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html"
+        },
+        {
+          "label_ar": "دورة ETS الرسمية على edX",
+          "url": "https://www.edx.org/learn/toefl"
+        }
+      ]
+    },
+    {
+      "id": "gre_general",
+      "category": "aptitude",
+      "stat_key": "gre",
+      "short_code": "GRE",
+      "name_ar": "اختبار القدرات العليا GRE General",
+      "name_en": "ETS GRE General Test (Shorter 1h 58m Format)",
+      "fee_ar": "249 دولار أمريكي عالمياً (التسعير الرسمي المحدّث من أغسطس 2026) — يشمل 4 تقارير جامعية مجانية",
+      "validity_ar": "5 سنوات من تاريخ الاختبار",
+      "target_score_ar": "لمهندسي الميكاترونيكس: Quantitative 160–167+ (الأهم) | Verbal 148–155+ | AWA 3.5+",
+      "format_ar": "ساعة و58 دقيقة (في مركز اختبار أو من المنزل At-Home) — يشمل وصولاً مجانياً لاختباري POWERPREP PLUS Online 1 & 2 وأداة ScoreItNow!",
+      "summary_ar": "مطلوب في عدد محدود من المنح الهندسية التنافسية (مثل ETH Zurich، RWTH Aachen، NTU، جامعة خليفة، وبعض الجامعات التركية والأمريكية البحثية)، بينما لا يشترطه نحو 89% من المنح المتابعة في المنصة.",
+      "engineering_tip_ar": "لا تضيع 3 شهور في التحضير لـ GRE إلا إذا كانت جامعاتك المستهدفة تشترطه صراحة أو إذا أردت تعويض معدل GPA متوسط بـ Quant قوي (163+). ركّز 70% من وقتك على قسم Quantitative Reasoning (السرعة والدقة تحت ضغط الوقت) بدلاً من حفظ آلاف الكلمات النادرة في Verbal.",
+      "steps_ar": [
+        "تحقق أولاً من صفحة «التحليلات» والجامعات التي تستهدفها: إذا لم يكن GRE إلزامياً، استثمر وقتك وميزانيتك في IELTS/TOEFL والمشاريع البحثية أولاً.",
+        "راجع أساسيات الرياضيات عبر Khan Academy (الجبر، الاحتمالات، الهندسة، تحليل البيانات) ثم احل اختبارات ETS POWERPREP الرسمية.",
+        "تدرّب على التوقيت الصارم للنسخة القصيرة (1h 58m) واحفظ أهم 500–800 كلمة شائعة في Verbal.",
+        "سجّل عبر بوابة ETS قبل الموعد بـ 4 أسابيع واستخدم الأكواد الأربعة المجانية لإرسال درجاتك مباشرة يوم الاختبار."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "بوابة ETS GRE الرسمية",
+          "url": "https://www.ets.org/gre.html"
+        },
+        {
+          "label_ar": "صفحة رسوم GRE الرسمية (ETS)",
+          "url": "https://www.ets.org/gre/test-takers/general-test/register/fees.html"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "اختبارات ETS POWERPREP الرسمية",
+          "url": "https://www.ets.org/gre/test-takers/general-test/prepare.html"
+        },
+        {
+          "label_ar": "مراجعة رياضيات GRE عبر Khan Academy",
+          "url": "https://www.khanacademy.org/math"
+        },
+        {
+          "label_ar": "قوائم مفردات وشروحات GregMat",
+          "url": "https://www.gregmat.com/"
+        }
+      ]
+    },
+    {
+      "id": "moi_waiver",
+      "category": "english",
+      "stat_key": "moi",
+      "short_code": "MOI",
+      "name_ar": "شهادة الدراسة باللغة الإنجليزية (MOI — إعفاء اللغة)",
+      "name_en": "Medium of Instruction (MOI) Certificate & Language Prep Waivers",
+      "fee_ar": "شبه مجانية (~50 – 250 جنيهاً مصرياً رسوم استخراج من شؤون الطلاب بالكلية)",
+      "validity_ar": "دائمة (ويُفضل إصدار نسخة حديثة خلال نفس عام التقديم)",
+      "target_score_ar": "إثبات رسمي أن كامل دراسة بكالوريوس الهندسة كانت باللغة الإنجليزية",
+      "format_ar": "خطاب رسمي باللغة الإنجليزية على ورق الكلية المروَّس ومختوم بختم النسر وتوقيع عميد/وكيل الكلية",
+      "summary_ar": "وثيقة ذكية تتيح لك التقديم المبكر على عدد من المنح الأوروبية والتركية والصينية والخليجية دون انتظار حجز IELTS، خاصة عندما تكون كلية الهندسة في مصر تُدرّس المقررات والامتحانات باللغة الإنجليزية.",
+      "engineering_tip_ar": "شهادة MOI أداة ممتازة كبداية سريعة لمنح مثل CSC الصينية وعدد من برامج المجر وتركيا وبعض جامعات الخليج وأوروبا، لكنها لا تغني عن IELTS/TOEFL في المنح عالية التنافسية (مثل KAUST، DAAD، ETH، TU Delft، وأمريكا). استخرجها فوراً بالتوازي مع التحضير لـ IELTS.",
+      "steps_ar": [
+        "توجه لشؤون الطلاب / مكتب الخريجين بكلية الهندسة واطلب «شهادة إثبات أن لغة الدراسة والامتحانات هي اللغة الإنجليزية — Certificate of Medium of Instruction».",
+        "تأكد أن الشهادة تتضمن: اسمك مطابقاً لجواز السفر، اسم الكلية والجامعة، التخصص (Mechatronics Engineering)، سنة التخرج، ونصاً صريحاً: «The medium of instruction and examination throughout the entire B.Sc. program was 100% English».",
+        "اختمها بختم الكلية وختم النسر، وصدّقها من مكتب وزارة الخارجية إذا طُلب توثيقها للسفارة.",
+        "تحقق دائماً من صفحة شروط اللغة لكل جامعة (هل تقبل MOI من خريجي مصر أم تشترط IELTS/TOEFL فقط)."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "دليل شروط اللغة في جامعات ألمانيا (DAAD)",
+          "url": "https://www.daad.de/en/studying-in-germany/requirements/language-skills/"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "تصفح منح الإعفاء اللغوي في صفحة التحليلات",
+          "url": "https://www.daad.de/en/studying-in-germany/requirements/"
+        }
+      ]
+    },
+    {
+      "id": "german_testdaf_goethe",
+      "category": "foreign_lang",
+      "stat_key": "germany",
+      "short_code": "TestDaF / Goethe",
+      "name_ar": "اختبارات اللغة الألمانية (TestDaF / Goethe-Zertifikat)",
+      "name_en": "German Language Proficiency — Goethe-Institut Cairo & TestDaF",
+      "fee_ar": "~155 يورو للنسخة الرقمية من TestDaF (أو ما يعادلها بالجنيه في معهد جوته القاهرة)",
+      "validity_ar": "غير محددة الصلاحية رسمياً (بعض الجامعات تفضل شهادة حديثة خلال آخر سنتين)",
+      "target_score_ar": "للبرامج الألمانية: TestDaF 4×4 أو Goethe C1 | للبرامج الإنجليزية: غير مطلوب (A1–B1 ميزة إضافية للحياة والتدريب)",
+      "format_ar": "اختبار رقمي (digitaler TestDaF) في معهد جوته بالقاهرة (الدقي) عبر 4 مهارات بمستوى B2–C1",
+      "summary_ar": "معظم برامج الماجستير الدولية في الميكاترونيكس والروبوتات بألمانيا (TUM، RWTH Aachen، KIT، Stuttgart، و EU4M) تُدرَّس بالكامل بالإنجليزية وتكتفي بـ IELTS/TOEFL؛ بينما يتطلب المسار الألماني TestDaF 4×4 أو Goethe C1.",
+      "engineering_tip_ar": "لا تؤجل التقديم على جامعات ألمانيا الإنجليزية بسبب اللغة الألمانية! قدّم الآن بـ IELTS 6.5، وابدأ تعلم أساسيات الألمانية (A1–B1 عبر Deutsche Welle مجاناً) لأنها تضاعف فرصك في الحصول على تدريب صناعي (Werkstudent) في Bosch و Siemens و KUKA.",
+      "steps_ar": [
+        "تحقق من لغة تدريس البرنامج على بوابة DAAD: إذا كانت الإنجليزية، ركّز على IELTS/TOEFL فقط للقبول.",
+        "إذا كنت تستهدف برنامجاً باللغة الألمانية أو ترغب في توثيق مستواك، راجع مواعيد التسجيل المبكر في معهد جوته القاهرة (المقاعد تمتلئ بسرعة).",
+        "استفد من دورة Nicos Weg المجانية بالكامل من Deutsche Welle للوصول من A1 إلى B1 بمرونة.",
+        "تدرّب على نماذج الاختبار الرقمي الرسمية في بوابة TestDaF قبل موعد الامتحان بشهر."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "حجز TestDaF في معهد جوته القاهرة",
+          "url": "https://www.goethe.de/ins/eg/ar/sta/kai/prf/testdaf.html"
+        },
+        {
+          "label_ar": "البوابة الرسمية لاختبار TestDaF",
+          "url": "https://www.testdaf.de/"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "كورس الألمانية المجاني DW Learn German",
+          "url": "https://learngerman.dw.com/en/overview"
+        },
+        {
+          "label_ar": "نماذج التحضير الرقمي من TestDaF",
+          "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/"
+        }
+      ]
+    },
+    {
+      "id": "jlpt",
+      "category": "foreign_lang",
+      "stat_key": "japan",
+      "short_code": "JLPT",
+      "name_ar": "اختبار الكفاءة في اللغة اليابانية (JLPT)",
+      "name_en": "Japanese-Language Proficiency Test (JLPT)",
+      "fee_ar": "رسوم رمزية تحددها مؤسسة اليابان بالقاهرة لكل دورة (يُعقد مرتين سنوياً: يوليو وديسمبر)",
+      "validity_ar": "مدى الحياة (لا تنتهي صلاحيتها)",
+      "target_score_ar": "غير إلزامي لمسار MEXT والبرامج الإنجليزية (N5–N4 ميزة إضافية رائعة)",
+      "format_ar": "5 مستويات (N5 للمبتدئ حتى N1 للمتقدم) — اختبار ورقي في يوليو وديسمبر بمصر",
+      "summary_ar": "منحة MEXT اليابانية وبرامج الهندسة الدولية في جامعات طوكيو و Science Tokyo و Tohoku لا تشترط JLPT للتقديم المبدئي، كما تمنح MEXT ستة أشهر تحضيرية مجانية لتعلم اليابانية بعد السفر.",
+      "engineering_tip_ar": "الأولوية القصوى لليابان هي صياغة Research Proposal قوي والتواصل مع أستاذ مشرف (Supervisor) بمختبر روبوتات، بينما يضيف حصولك على JLPT N5/N4 أو حتى إثبات جدية التعلم نقطة تميّز في مقابلة السفارة اليابانية بالقاهرة.",
+      "steps_ar": [
+        "راجع شروط مسار MEXT (السفارة أو الجامعي) — ركّز أولاً على المقترح البحثي وإثبات الإنجليزية.",
+        "تابع إعلان التسجيل لمواعيد يوليو أو ديسمبر عبر مؤسسة اليابان بالقاهرة قبل الموعد بـ 3–4 شهور.",
+        "ابدأ بأساسيات الهيراغانا والكاتاكانا وقواعد N5 عبر دروس NHK World المجانية."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "الموقع الرسمي لاختبار JLPT",
+          "url": "https://www.jlpt.jp/e/"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "نماذج أسئلة JLPT الرسمية",
+          "url": "https://www.jlpt.jp/e/samples/forlearners.html"
+        },
+        {
+          "label_ar": "دروس اليابانية المجانية من NHK World",
+          "url": "https://www.nhk.or.jp/lesson/en/"
+        }
+      ]
+    },
+    {
+      "id": "topik",
+      "category": "foreign_lang",
+      "stat_key": "south_korea",
+      "short_code": "TOPIK",
+      "name_ar": "اختبار الكفاءة في اللغة الكورية (TOPIK)",
+      "name_en": "Test of Proficiency in Korean (TOPIK)",
+      "fee_ar": "رسوم رمزية تُعلن محلياً عبر المركز الثقافي الكوري بالقاهرة (مرتان إلى 3 مرات سنوياً)",
+      "validity_ar": "سنتان من تاريخ إعلان النتيجة",
+      "target_score_ar": "غير إلزامي وقت التقديم لـ GKS (المستوى 3+ يمنح نقاطاً إضافية وإعفاءً من السنة التحضيرية)",
+      "format_ar": "TOPIK I (مستوى 1–2) و TOPIK II (مستوى 3–6)",
+      "summary_ar": "منحة الحكومة الكورية (GKS) توفر سنة كاملة مجانية لتعلم اللغة الكورية قبل بدء الماجستير، بينما تُدرّس جامعات KAIST و POSTECH ومعظم مختبرات الروبوتات في SNU باللغة الإنجليزية.",
+      "engineering_tip_ar": "في منحة GKS، وجود شهادة TOPIK Level 3 فأعلى يمنحك نقاطاً إضافية في التقييم، و TOPIK Level 5+ يعفيك من السنة التحضيرية ويمنحك مكافأة شهرية إضافية (100,000 وون كوري شهرياً).",
+      "steps_ar": [
+        "إذا كنت تستهدف KAIST أو POSTECH مباشرة، استثمر جهدك في IELTS/TOEFL ومراسلة مشرفي المختبرات أولاً.",
+        "إذا كنت تستهدف GKS، تابع مواعيد TOPIK في المركز الثقافي الكوري بالقاهرة؛ فحتى شهادة TOPIK مستوى 2–3 تعزز ملفك.",
+        "استخدم منصة معهد الملك سيجونغ (King Sejong Institute) المجانية لتعلم الحروف الكورية (Hangul) والقواعد الأساسية."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "البوابة الرسمية لاختبار TOPIK",
+          "url": "https://www.topik.go.kr/"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "منصة StudyTOPIK الرسمية للنماذج",
+          "url": "https://www.studytopik.go.kr/"
+        },
+        {
+          "label_ar": "معهد الملك سيجونغ المجاني (Nuri-Sejong)",
+          "url": "https://nuri.iksi.or.kr/"
+        }
+      ]
+    },
+    {
+      "id": "tys_turkish",
+      "category": "foreign_lang",
+      "stat_key": "turkey",
+      "short_code": "TYS",
+      "name_ar": "اختبار الكفاءة في اللغة التركية (TYS — يونس إمره)",
+      "name_en": "Türkçe Yeterlik Sınavı (Yunus Emre Institute)",
+      "fee_ar": "رسوم محلية معتدلة عبر معهد يونس إمره بالقاهرة (تُعقد 3 دورات سنوياً)",
+      "validity_ar": "سنتان من تاريخ الاختبار",
+      "target_score_ar": "غير إلزامي لـ Türkiye Bursları (تمنح سنة لغة تركية مجانية) | الجامعات الإنجليزية تتطلب TOEFL iBT",
+      "format_ar": "يقيس القراءة، الاستماع، الكتابة، والمحادثة لتحديد مستويات B2 و C1",
+      "summary_ar": "المنحة التركية الحكومية (Türkiye Bursları) لا تشترط إتقان التركية للتقديم وتوفر سنة تحضيرية مجانية بالكامل؛ أما برامج الماجستير الإنجليزية في Koç و Sabancı و METU و ITU فتعتمد على TOEFL iBT أو اختبار الجامعة.",
+      "engineering_tip_ar": "للمتقدمين لـ Koç أو Sabancı أو METU أو ITU باللغة الإنجليزية: انتبه أن معظم الجامعات التركية تشترط TOEFL iBT (ولا تعترف بـ IELTS رسمياً بقرار YÖK) أو توفر اختبار كفاءة لغة إنجليزية خاص بالجامعة.",
+      "steps_ar": [
+        "إذا كنت تقدم على Türkiye Bursları: لا تحتاج TYS مسبقاً — ستحصل على سنة لغة تركية مجانية بتمويل كامل.",
+        "إذا كنت تتقن التركية (C1) وتريد تخطي السنة التحضيرية مباشرة إلى الماجستير، احجز اختبار TYS في معهد يونس إمره بالقاهرة.",
+        "تأكد من شرط TOEFL iBT و GRE إذا كنت تقدم مباشرة على المنح الداخلية لجامعات Koç أو Sabancı أو Bilkent."
+      ],
+      "booking_links": [
+        {
+          "label_ar": "البوابة الرسمية لاختبار TYS",
+          "url": "https://tys.yee.org.tr/"
+        }
+      ],
+      "free_prep_links": [
+        {
+          "label_ar": "بوابة تعلم التركية المجانية (Yunus Emre)",
+          "url": "https://learnturkish.com/"
+        },
+        {
+          "label_ar": "معهد يونس إمره الرسمي",
+          "url": "https://www.yee.org.tr/en"
+        }
+      ]
+    }
+  ],
+  "recommendation_letters": {
+    "overview_ar": "خطاب التوصية القوي (LOR) هو «شهادة الطرف الثالث» التي تثبت للجنة القبول أنك مهندس قادر على البحث والعمل المعملي المستقل. خطاب تفصيلي من دكتور أشرف على مشروع تخرجك أقوى بـ 10 مرات من خطاب عام وقّعه عميد لا يعرف تفاصيل شغلك.",
+    "who_to_ask_ar": [
+      {
+        "role_ar": "مشرف مشروع التخرج (الأولوية رقم 1)",
+        "why_ar": "أكثر شخص قادر على الشهادة بقدرتك على تصميم نظام ميكاترونيكس متكامل، حل المشكلات الهندسية، والعمل الجماعي تحت الضغط."
+      },
+      {
+        "role_ar": "أستاذ مادة تخصصية تفوّقت فيها (Control / Robotics / Embedded / Biomechatronics)",
+        "why_ar": "يوثّق مستواك الأكاديمي المقارن بزملائك (مثلاً: Top 5% of class) وعمق فهمك للجانب النظري والعملي."
+      },
+      {
+        "role_ar": "مدير تدريب صناعي أو مشرف بحثي (في حال تطلب المنحة توصية ثالثة أو مهنية)",
+        "why_ar": "ممتاز لمنح مثل DAAD EPOS و Chevening والماجستير التطبيقي لإثبات الانضباط الهندسي والأثر العملي."
+      }
+    ],
+    "timing_ar": "اطلب التوصية قبل أقرب موعد إغلاق بـ 4 إلى 6 أسابيع على الأقل، وأرسل تذكيراً مهذباً قبل الموعد بـ 10 أيام، وتأكد من أن البروفيسور لديه بريد إلكتروني جامعي رسمي (.edu.eg) لأن البوابات ترفض عادةً Gmail الشخصي.",
+    "brag_sheet_items_ar": [
+      "نسخة محدّثة من سيرتك الذاتية الأكاديمية (CV PDF).",
+      "كشف الدرجات الرسمي (Transcript) مع إبراز درجتك في مادة البروفيسور ومشروع التخرج.",
+      "ملخص من 5 أسطر (Brag Sheet) يذكّر البروفيسور بالمشروع أو البحث الذي أنجزته معه وأبرز الأرقام والنتائج التي حققتها.",
+      "جدول بسيط يضم أسماء الجامعات/المنح (3–6 كحد أقصى في الدفعة)، اسم البرنامج، موعد الإغلاق، وطريقة الرفع (رابط بوابة أم PDF موقّع).",
+      "مسودة أولية لمخطط SOP الخاص بك لتتوافق نقاط التوصية مع قصتك الهندسية."
+    ],
+    "email_templates": [
+      {
+        "id": "lor_en",
+        "language": "en",
+        "title_ar": "نموذج طلب خطاب توصية باللغة الإنجليزية (رسمي واحترافي)",
+        "subject": "Request for Letter of Recommendation — [Your Full Name] (M.Sc. in Robotics/Mechatronics)",
+        "body": "Dear Prof. [Last Name],\n\nI hope you are doing well. I am writing to kindly ask if you would feel comfortable writing a strong letter of recommendation for my graduate scholarship applications for the Fall 2027 intake in Mechatronics and Robotics.\n\nWorking under your supervision on [Graduation Project / Course Name, e.g., our 5-DOF autonomous mobile manipulator] was a defining part of my undergraduate training, particularly when we [mention 1 concrete technical achievement, e.g., reduced trajectory error by 34% using ROS 2 EKF fusion]. Your perspective on my analytical rigor and hands-on engineering execution would add tremendous weight to my application.\n\nI am targeting [Number, e.g., 4] programs, with the earliest deadline on [Date, e.g., January 15, 2027]. To make the process as effortless as possible, I have attached my updated CV, unofficial transcript, and a short summary (Brag Sheet) of my work in your course along with the exact submission deadlines.\n\nPlease let me know if you are available to support my application, or if you need any additional information. Thank you very much for your time and mentorship.\n\nBest regards,\n[Your Full Name]\nB.Sc. in Mechatronics Engineering, [Your University] (Class of [Year])\n[Phone Number] | [LinkedIn or GitHub URL]"
+      },
+      {
+        "id": "lor_ar",
+        "language": "ar",
+        "title_ar": "نموذج طلب خطاب توصية باللغة العربية (للتواصل مع أساتذة الجامعات المصرية والعربية)",
+        "subject": "طلب خطاب توصية أكاديمي للتقديم على منح ماجستير الميكاترونيكس — [اسمك الكامل]",
+        "body": "الأستاذ الدكتور / [اسم الدكتور] حفظه الله،\nالسلام عليكم ورحمة الله وبركاته،\n\nأتمنى أن تكونوا بخير وصحة وعافية. أنا [اسمك الكامل]، خريج قسم هندسة الميكاترونيكس دفعة [السنة]، وقد تشرفت بالعمل تحت إشرافكم في [مشروع التخرج / مقرر أنظمة التحكم والروبوتات].\n\nأستعد حالياً للتقديم على عدد من منح الماجستير العالمية لدورة 2027 في تخصص [الميكاترونيكس / الروبوتات / الأتمتة]، ويشرفني جداً أن أطلب من سيادتكم كتابة خطاب توصية أكاديمي يدعم ملفي، نظراً لمعرفتكم المباشرة بمستواي الأكاديمي والعملي خلال المشروع.\n\nتيسيراً على وقت سيادتكم، أرفقت في هذا البريد السيرة الذاتية المحدَّثة، بيان الدرجات، وملخصاً مختصراً لأبرز النقاط التقنية التي عملنا عليها معاً بالإضافة إلى جدول المواعيد النهائية (أقرب موعد إغلاق هو [التاريخ]).\n\nأشكر لسيادتكم دعمكم الدائم وإرشادكم، وفي انتظار ردكم الكريم في الوقت المناسب لكم.\n\nمع خالص التقدير والاحترام،\n[اسمك الكامل]\nبكالوريوس هندسة الميكاترونيكس — [اسم الجامعة]\n[رقم الهاتف]"
+      }
+    ]
+  },
+  "supervisor_outreach": {
+    "overview_ar": "في برامج الماجستير البحثي والدكتوراه، البروفيسور (Principal Investigator — PI) هو غالباً صاحب القرار الحقيقي في قبولك وتمويلك من منحة مختبره. رسالة قصيرة مخصّصة ومبنية على قراءة ورقة بحثية حقيقية قد تختصر عليك شهوراً من الانتظار وتفتح لك قبولاً ممولاً بالكامل.",
+    "when_essential_ar": [
+      "اليابان: مسار MEXT University Recommendation (موافقة المشرف المسبقة خطوة شبه حاسمة).",
+      "الصين: منحة CSC Type B (خطاب Pre-Acceptance من أستاذ يضاعف فرص القبول بشكل كبير).",
+      "كندا وأستراليا: برامج MASc و MPhil / PhD البحثية (لا يُقبل الطالب بدون مشرف يلتزم بالتمويل).",
+      "كوريا الجنوبية وسنغافورة وأوروبا وأمريكا: مختبرات الروبوتات والبايو ميكاترونيكس ذات التمويل البحثي (RA Fellowships)."
+    ],
+    "workflow_steps_ar": [
+      {
+        "step_num": 1,
+        "title_ar": "حدّد 15–20 مختبراً متطابقاً بدقة",
+        "detail_ar": "ابحث في صفحات أقسام Mechanical / Robotics / ECE وعلى Google Scholar عن أساتذة نشروا أوراقاً خلال آخر 24 شهراً في مجال مشروعك (SLAM، Prosthetics، Control، Embedded AI)."
+      },
+      {
+        "step_num": 2,
+        "title_ar": "اقرأ ورقتين حديثتين للبروفيسور (15 دقيقة لكل ورقة)",
+        "detail_ar": "ركز على Abstract و Introduction و Limitations/Future Work لاستخراج نقطة تقنية محددة يمكنك التعليق عليها بوعي مهندس حقيقي."
+      },
+      {
+        "step_num": 3,
+        "title_ar": "اربط مهارتك العملية بمشكلة في مختبره",
+        "detail_ar": "أظهر فوراً ماذا تستطيع أن تبني في الأسبوع الأول داخل المختبر (ROS 2 / C++، STM32 Firmware، SolidWorks/FEA، PyTorch/OpenCV) مع رقم واحد مقاس من مشروع تخرجك."
+      },
+      {
+        "step_num": 4,
+        "title_ar": "أرسل بريداً لا يتجاوز 150–210 كلمات + CV PDF واحد",
+        "detail_ar": "أرسل من بريد مهني باسمك الحقيقي، صباح الثلاثاء أو الأربعاء بتوقيت جامعة البروفيسور، وأرفق CV بصيغة PDF فقط (باسم FirstName_LastName_CV.pdf) بدون ملفات ضخمة."
+      },
+      {
+        "step_num": 5,
+        "title_ar": "متابعة مهذبة واحدة بعد 10 أيام عمل",
+        "detail_ar": "الأساتذة يتلقون عشرات الرسائل يومياً؛ رد قصير من 3 أسطر في نفس سلسلة البريد بعد 10 أيام يرفع نسبة الرد بشكل ملحوظ، ثم انتقل لغيره باحترام إذا لم يرد."
+      }
+    ],
+    "golden_rules_ar": [
+      "الالتزام التام بسقف 150–220 كلمة (تُقرأ الرسالة في 40 ثانية على الهاتف).",
+      "عدم استخدام «Dear Sir/Madam» أو «I hope this email finds you well» أو إرسال نفس الرسالة بالنسخ واللصق لعشرات الأساتذة.",
+      "ذكر اسم المنحة الخارجية إن كنت تتقدم عبرها (مثل MEXT أو CSC أو DAAD أو Fulbright) لأنها تعني تمويلاً مجانياً لمختبر البروفيسور!",
+      "إرفاق CV PDF أحادي العمود (1–2 صفحة) مع رابط GitHub يحتوي على صور/فيديو لمشاريعك الهندسية."
+    ],
+    "cold_email_template": {
+      "title_ar": "نموذج Cold Email لمشرف مختبر روبوتات / ميكاترونيكس (متوافق مع معيار writing_standards)",
+      "subject": "Prospective M.Sc. Student (Fall 2027) — [ROS 2 / Biomechatronics] | [Your Name]",
+      "body": "Dear Prof. [Last Name],\n\nI am a Mechatronics Engineering graduate from [Your University] (GPA [X.XX/4.0]) applying for the Fall 2027 [M.Sc./MASc/MEXT/CSC] program in [Department Name], and I am reaching out to inquire whether you plan to recruit new graduate students to the [Lab Name].\n\nI recently read your [Year] paper on [Exact Short Topic/Title from their lab], and was particularly interested in how your team tackled [1 specific technical method or limitation from the paper]. In my capstone project, I designed and deployed [1 concrete quantified system, e.g., a 5-DOF myoelectric prosthetic hand on STM32H7 achieving 93.4% 6-grasp accuracy at 38 ms latency / a ROS 2 Nav2 LiDAR-IMU SLAM stack with 4.2 cm RMSE].\n\nGiven my hands-on experience in [Top 3 Matching Skills, e.g., C++/ROS 2, Embedded STM32, and Nonlinear Control], I would be excited to contribute to your lab's ongoing work on [Target Research Direction]. [Optional: I am also applying through the fully funded MEXT/CSC/Fulbright track.]\n\nI have attached my CV for your review. Would you be open to a brief 15-minute call or letting me know if your group has openings for Fall 2027?\n\nBest regards,\n[Your Full Name]\n[GitHub / Portfolio Link] | [LinkedIn Link]",
+      "followup_subject": "Re: Prospective M.Sc. Student (Fall 2027) — [ROS 2 / Biomechatronics] | [Your Name]",
+      "followup_body": "Dear Prof. [Last Name],\n\nI hope your week is going well. I am gently following up on my note below regarding potential Fall 2027 graduate openings in the [Lab Name].\n\nI remain very enthusiastic about your work on [Short Lab Topic] and have re-attached my CV for convenience. Thank you very much for your time, and I completely understand if your schedule or lab capacity does not permit new students this cycle.\n\nBest regards,\n[Your Full Name]"
+    }
+  },
+  "attestation_and_docs": [
+    {
+      "id": "egypt_transcript_mofa",
+      "icon": "🏛️",
+      "title_ar": "استخراج وتوثيق الشهادة وبيان الدرجات (مصر)",
+      "regions_ar": "مطلوب لجميع المنح العالمية (وتوثيق الخارجية إلزامي للخليج، الصين، كوريا، المجر، وبعض جامعات أوروبا)",
+      "processing_time_ar": "أسبوع إلى أسبوعين (ابدأ مبكراً لتفادي الزحام)",
+      "summary_ar": "إصدار نسخ إنجليزية رسمية معتمدة من شهادة التخرج وبيان الدرجات الكامل لسنوات الكلية الخمس، ثم ختمها من أمين عام الجامعة ومكاتب تصديق وزارة الخارجية المصرية.",
+      "checklist_ar": [
+        "استخرج 2–3 نسخ أصلية باللغة الإنجليزية من شهادة التخرج (Graduation Certificate) وبيان الدرجات التفصيلي (Academic Transcript) متضمناً نظام التقديرات (Grading Scale) في الخلف.",
+        "تأكد من تطابق تهجئة اسمك الرباعي بالإنجليزية في الشهادات مع جواز السفر حرفاً بحرف.",
+        "اختم الشهادات بختم النسر من الكلية ثم اعتمدها من إدارة الخريجين / أمين عام الجامعة قبل الذهاب لمكتب تصديق وزارة الخارجية المصرية.",
+        "احتفظ بنسخ PDF ممسوحة ضوئياً بجودة عالية (300 DPI، ملونة وواضحة) ومسمّاة بشكل احترافي (FirstName_Transcript.pdf)."
+      ],
+      "official_links": [
+        {
+          "label_ar": "خدمات التصديق — وزارة الخارجية المصرية",
+          "url": "https://www.mfa.gov.eg/"
+        }
+      ]
+    },
+    {
+      "id": "germany_uni_assist_vpd",
+      "icon": "🇩🇪",
+      "title_ar": "تقييم ومعادلة الشهادات لألمانيا (uni-assist & VPD)",
+      "regions_ar": "ألمانيا (مطلوب لعدد كبير من الجامعات مثل TUM و TU Berlin وعدد من برامج الماجستير)",
+      "processing_time_ar": "4 إلى 6 أسابيع (قد تمتد إلى 8 أسابيع في ذروة الموسم — قدّم قبل الموعد بشهرين!)",
+      "summary_ar": "بوابة uni-assist المركزية تقوم بفحص شهاداتك وتحويل معدلك التراكمي إلى النظام الألماني (Bavarian Formula — حيث 1.0 هو الأعلى و 4.0 حد النجاح) وإصدار وثيقة VPD المطلوبة لرفعها في بوابة الجامعة.",
+      "checklist_ar": [
+        "تحقق من موقع كل جامعة ألمانية: هل التقديم بالكامل عبر uni-assist أم يتطلب استخراج VPD فقط ثم التقديم في بوابة الجامعة (مثل TUM)؟",
+        "جهّز بيان الدرجات مع وصف المقررات (Module Description / Course Syllabus) لأن جامعات الهندسة الألمانية (مثل RWTH و TUM) تدقق في عدد الساعات المعتمدة (ECTS) في الرياضيات والتحكم والميكانيكا.",
+        "رسوم الفحص الأولى 75 يورو + 30 يورو لكل جامعة إضافية في نفس الفصل الدراسي.",
+        "ارفع المستندات قبل إغلاق الجامعة بـ 6–8 أسابيع لضمان صدور الـ VPD في الوقت المناسب."
+      ],
+      "official_links": [
+        {
+          "label_ar": "بوابة uni-assist الرسمية",
+          "url": "https://www.uni-assist.de/en/"
+        },
+        {
+          "label_ar": "قاعدة بيانات الاعتراف بالشهادات (Anabin)",
+          "url": "https://anabin.kmk.org/"
+        }
+      ]
+    },
+    {
+      "id": "usa_canada_wes",
+      "icon": "🇺🇸",
+      "title_ar": "تقييم الشهادات لأمريكا وكندا (WES Evaluation)",
+      "regions_ar": "بعض الجامعات الأمريكية والكندية عند طلب تقييم معتمد لدرجات خارج أمريكا الشمالية",
+      "processing_time_ar": "3 إلى 5 أسابيع بعد استلام WES للمظروف المختوم من جامعتك",
+      "summary_ar": "خدمة World Education Services (WES) تصدر تقييماً معتمداً Course-by-Course يحول سنوات هندسة مصر الـ 5 ودرجاتها إلى مقياس 4.0 الأمريكي المعترف به في بوابات القبول.",
+      "checklist_ar": [
+        "لا تدفع لـ WES إلا إذا طلبت الجامعة المستهدفة صراحةً تقييماً خارجياً (معظم الجامعات الأمريكية الكبرى مثل MIT و Stanford و UMich و Georgia Tech لا تشترط WES وقت التقديم الأولي وتكتفي بكشف الدرجات الإنجليزي).",
+        "عند الحاجة، اختر باقة WES ICAP Course-by-Course Evaluation.",
+        "اطلب من جامعتك إرسال كشف الدرجات مباشرة إلى WES إلكترونياً أو في مظروف جامعي مختوم وموقّع عبر البريد السريع."
+      ],
+      "official_links": [
+        {
+          "label_ar": "الموقع الرسمي لـ WES",
+          "url": "https://www.wes.org/"
+        }
+      ]
+    },
+    {
+      "id": "passport_criminal_medical",
+      "icon": "🛂",
+      "title_ar": "جواز السفر، الفيش الجنائي، والشهادات الطبية",
+      "regions_ar": "إلزامي لمنح الحكومات (ادرس في السعودية، CSC الصين، GKS كوريا، MEXT اليابان، والمجر)",
+      "processing_time_ar": "أسبوع إلى 3 أسابيع",
+      "summary_ar": "مجموعة الوثائق القانونية والصحية التي يغفل عنها الكثيرون حتى الأسبوع الأخير فتتسبب في استبعاد ملفات قوية تقنياً.",
+      "checklist_ar": [
+        "جواز السفر: تأكد من صلاحيته لمدة لا تقل عن 18–24 شهراً؛ لو تبقى أقل من سنة جدّده فوراً قبل حجز اختبارات اللغة.",
+        "الكشف الطبي الموحّد: منحة CSC الصينية تتطلب نموذج Foreigner Physical Examination Form مختوماً من مستشفى حكومي (صلاحيته 6 شهور)، وكذلك MEXT و GKS والمجر والسعودية لها نماذج طبية محددة.",
+        "صحيفة الحالة الجنائية (الفيش والتشبيه): مطلوبة باللغة الإنجليزية ومصدّقة من الخارجية لبعض المنح مثل CSC الصينية ومنصة ادرس في السعودية (صلاحيتها عادةً 3–6 شهور، فاستخرجها قبل التقديم مباشرة).",
+        "صور شخصية حديثة بخلفية بيضاء (نسخة رقمية عالية الدقة + مطبوعة 4×6 سم)."
+      ],
+      "official_links": [
+        {
+          "label_ar": "بوابة ادرس في السعودية (متطلبات الوثائق)",
+          "url": "https://studyinsaudi.moe.gov.sa/"
+        },
+        {
+          "label_ar": "بوابة منحة الحكومة الصينية CSC",
+          "url": "https://www.campuschina.org/"
+        }
+      ]
+    }
+  ],
+  "six_month_roadmap": [
+    {
+      "id": "m6_shortlist",
+      "order": 1,
+      "month_before": 6,
+      "month_label_ar": "قبل الإغلاق بـ 6 شهور",
+      "title_ar": "بناء القائمة المستهدفة (8–12 منحة متوازنة)",
+      "detail_ar": "استخدم صفحة «التحليلات» لاختيار 3 منح آمنة (مؤشر سهولة ≥ 75)، 4 منح متوسطة، و 3 منح طموحة (Top 50)، وسجّلها في «متابعة تقديمي» بمواعيدها الدقيقة.",
+      "deliverable_ar": "قائمة متابعة شخصية بجدول المواعيد النهائية"
+    },
+    {
+      "id": "m6_diagnostic",
+      "order": 2,
+      "month_before": 6,
+      "month_label_ar": "قبل الإغلاق بـ 6 شهور",
+      "title_ar": "اختبار تشخيصي للغة وتحديد الحاجة لـ GRE",
+      "detail_ar": "أجرِ اختباراً تجريبياً كاملاً لـ IELTS أو TOEFL لتحديد الفجوة في كل مهارة، وتأكد إن كانت أي جامعة في قائمتك تشترط GRE أو تكتفي بـ MOI.",
+      "deliverable_ar": "خطة مذاكرة واضحة + تاريخ مستهدف لحجز الاختبار"
+    },
+    {
+      "id": "m5_english_prep",
+      "order": 3,
+      "month_before": 5,
+      "month_label_ar": "قبل الإغلاق بـ 5 شهور",
+      "title_ar": "التحضير المكثّف لاختبار اللغة وحجز الموعد",
+      "detail_ar": "تدرّب يومياً 90 دقيقة على اختبارات Cambridge IELTS أو ETS TestReady، واحجز موعدك الرسمي في الشهر الرابع (قبل الإغلاق بوقت كافٍ لإعادة محاولة عند الحاجة).",
+      "deliverable_ar": "تأكيد حجز اختبار IELTS / TOEFL"
+    },
+    {
+      "id": "m5_cv_ats",
+      "order": 4,
+      "month_before": 5,
+      "month_label_ar": "قبل الإغلاق بـ 5 شهور",
+      "title_ar": "إعادة بناء الـ CV الأكاديمي بمعايير ATS و Google XYZ",
+      "detail_ar": "حوّل سيرتك الذاتية إلى قالب أحادي العمود (Overleaf / LaTeX)، أعد صياغة نقاط مشروع التخرج والمشاريع الهندسية بالأرقام، ونظّم مستودع GitHub بصور وفيديوهات لروبوتاتك.",
+      "deliverable_ar": "سيرة ذاتية PDF نظيفة + GitHub Portfolio جاهز"
+    },
+    {
+      "id": "m4_sit_exam",
+      "order": 5,
+      "month_before": 4,
+      "month_label_ar": "قبل الإغلاق بـ 4 شهور",
+      "title_ar": "أداء اختبار اللغة واستلام النتيجة الرسمية",
+      "detail_ar": "أدِّ اختبار IELTS/TOEFL (و GRE إن كان مطلوباً) وتأكد من تحقيق الدرجة المستهدفة في كل مهارة؛ واستخرج شهادة MOI الإنجليزية من الكلية كخيار مساند.",
+      "deliverable_ar": "شهادة لغة رسمية سارية + شهادة MOI مختومة"
+    },
+    {
+      "id": "m4_research_labs",
+      "order": 6,
+      "month_before": 4,
+      "month_label_ar": "قبل الإغلاق بـ 4 شهور",
+      "title_ar": "جرد المختبرات والمشرفين (15–20 بروفيسور)",
+      "detail_ar": "ابحث عن المختبرات المطابقة لمشروع تخرجك، دوّن اسم كل بروفيسور وورقتين حديثتين له، وحدد المقررات الدقيقة التي ستذكرها في SOP أو LOM.",
+      "deliverable_ar": "ملف جدول المشرفين والمختبرات المستهدفة"
+    },
+    {
+      "id": "m3_cold_emails",
+      "order": 7,
+      "month_before": 3,
+      "month_label_ar": "قبل الإغلاق بـ 3 شهور",
+      "title_ar": "إرسال رسائل التواصل مع المشرفين (Cold Emails)",
+      "detail_ar": "أرسل رسائل مخصّصة (150–210 كلمات) للمشرفين في اليابان وكندا والصين وأوروبا، وتابع برسالة واحدة مهذبة بعد 10 أيام للأساتذة الذين لم يردوا.",
+      "deliverable_ar": "15 رسالة مخصّصة + جدولة مكالمات تعارف"
+    },
+    {
+      "id": "m3_lor_docs",
+      "order": 8,
+      "month_before": 3,
+      "month_label_ar": "قبل الإغلاق بـ 3 شهور",
+      "title_ar": "طلب خطابات التوصية + استخراج وتوثيق الشهادات",
+      "detail_ar": "راسل 2–3 أساتذة مع ملف Brag Sheet واضح، واستخرج الشهادات الإنجليزية وبيان الدرجات ومطابقة uni-assist / VPD أو تصديق وزارة الخارجية.",
+      "deliverable_ar": "موافقة الأساتذة الموصين + مستندات موثقة ممسوحة PDF"
+    },
+    {
+      "id": "m2_draft_letters",
+      "order": 9,
+      "month_before": 2,
+      "month_label_ar": "قبل الإغلاق بشهرين",
+      "title_ar": "كتابة مسودات الخطابات المخصّصة (SOP / LOM / Proposal)",
+      "detail_ar": "اكتب خطاباً رئيسياً قوياً ثم خصّص فقرة الملاءمة (25%) لكل جامعة بمختبراتها ومقرراتها بدقة، وتأكد من احترام حدود الكلمات (مثل 750 لكاوست و 1 صفحة لألمانيا).",
+      "deliverable_ar": "مسودات مخصّصة لكل منحة في القائمة"
+    },
+    {
+      "id": "m2_peer_review",
+      "order": 10,
+      "month_before": 2,
+      "month_label_ar": "قبل الإغلاق بشهرين",
+      "title_ar": "مراجعة لغوية وتقنية وتدقيق الأخطاء القاتلة",
+      "detail_ar": "راجع خطاباتك ضد قائمة Red Flags (الكليشيهات، التملق العام، الأخطاء الإملائية)، واعرضها على مشرف مشروعك أو زميل مقبول مسبقاً لإزالة أي حشو.",
+      "deliverable_ar": "نسخ نهائية مصقولة ومُدقّقة لغوياً"
+    },
+    {
+      "id": "m1_portals_check",
+      "order": 11,
+      "month_before": 1,
+      "month_label_ar": "قبل الإغلاق بشهر",
+      "title_ar": "فتح حسابات البوابات ومراجعة الفحص الطبي والتوصيات",
+      "detail_ar": "أنشئ حساباتك في بوابات الجامعات والمنح، أدخل بيانات الأساتذة الموصين لإرسال روابط الرفع لهم مبكراً، وتأكد من جاهزية الفحص الطبي والفيش إن طُلبا.",
+      "deliverable_ar": "بوابات مكتملة بنسبة 90% + تأكيد وصول روابط التوصية"
+    },
+    {
+      "id": "m1_early_submit",
+      "order": 12,
+      "month_before": 1,
+      "month_label_ar": "قبل الإغلاق بـ 5–7 أيام",
+      "title_ar": "المراجعة النهائية والتسليم المبكر (قبل الضغط)",
+      "detail_ar": "افحص كل ملف PDF للتأكد أنه يفتح بسلاسة وضمن الحجم المسموح، قدّم طلبك قبل آخر موعد بـ 5–7 أيام لتفادي تعطل السيرفرات، وحدث حالتك إلى «✅ تم التقديم»!",
+      "deliverable_ar": "إيصالات تأكيد التقديم محفوظة لكل منحة"
+    }
+  ]
+}

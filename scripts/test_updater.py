@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-test_updater.py — Offline unittest suite for scripts/daily_updater.py.
+test_updater.py — Offline unittest suite for scripts/daily_updater.py & scripts/scoring_utils.py.
 
 Verifies all core safety & business rules using mocks and temporary directories
 with ZERO external API calls:
@@ -9,6 +9,9 @@ with ZERO external API calls:
   3. Invalid AI output is rejected cleanly by the validation gate without corrupting scholarships.json.
   4. Daily query rotation respects the 8-10/day Serper budget and prioritizes Tier 1 & 2 over Tiers 3-5.
   5. End-to-end --skip-network --dry-run executes cleanly with exit code 0 without touching live files.
+  6. compute_ease_score produces deterministic, bounded scores with matching ease_tier & ease_reasons_ar.
+  7. Newly discovered AI scholarships receive valid `structured` metadata and pass validate_data.py.
+  8. Status updates preserve existing `structured` metadata intact without wiping fields.
 """
 
 from __future__ import annotations
@@ -28,13 +31,21 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import daily_updater as updater  # noqa: E402
+from scoring_utils import (  # noqa: E402
+    build_global_ranking,
+    build_structured_for_scholarship,
+    compute_ease_score,
+    derive_ranking_tier,
+    tier_for_ease_score,
+)
+from validate_data import validate_dataset  # noqa: E402
 
 
 def make_minimal_dataset() -> dict:
-    return {
+    ds = {
         "metadata": {
             "last_updated": "2026-12-31",
-            "version": "1.1.0",
+            "version": "1.2.0",
         },
         "continents": [
             {"id": "asia", "name_ar": "آسيا", "order": 1},
@@ -115,6 +126,9 @@ def make_minimal_dataset() -> dict:
             },
         ],
     }
+    for s in ds["scholarships"]:
+        s["structured"] = build_structured_for_scholarship(s)
+    return ds
 
 
 def make_valid_discovery(**overrides) -> dict:
@@ -162,11 +176,8 @@ class TestDailyUpdater(unittest.TestCase):
 
         self.assertEqual(kaust["status"], "closed")
         self.assertEqual(kaust["last_checked"], "2027-01-15")
-        # Empty expected_opening must be populated with a recurring Arabic cycle note
         self.assertTrue(kaust["expected_opening"].strip())
         self.assertIn("2028", kaust["expected_opening"])
-
-        # Non-expired scholarship stays open
         self.assertEqual(daad["status"], "open")
 
     # ------------------------------------------------------------------
@@ -176,21 +187,16 @@ class TestDailyUpdater(unittest.TestCase):
         dataset = make_minimal_dataset()
         today = datetime.date(2027, 1, 5)
 
-        # Case A: Same apply_url differing only by www., trailing slash, and query params
         dup_url_candidate = make_valid_discovery(
             country_id="saudi_arabia",
             name_en="Completely Different Title",
             apply_url="https://www.admissions.kaust.edu.sa/?utm_source=linkedin&ref=post",
         )
-
-        # Case B: Different URL but near-duplicate university name in the same country
         dup_fuzzy_candidate = make_valid_discovery(
             country_id="saudi_arabia",
             name_en="KAUST King Abdullah University of Science & Technology",
             apply_url="https://kaust-robotics.edu.sa/fellowship-2027",
         )
-
-        # Case C: Genuinely new distinct scholarship
         genuinely_new = make_valid_discovery()
 
         stats = updater.merge_ai_extractions(
@@ -215,12 +221,10 @@ class TestDailyUpdater(unittest.TestCase):
             temp_path = tmp_root / "scholarships.tmp.json"
 
             original = make_minimal_dataset()
-            # Ensure original passes cleanly by giving KAUST a non-empty expected_opening
             original["scholarships"][0]["expected_opening"] = "سبتمبر - يناير سنوياً"
             original_text = json.dumps(original, ensure_ascii=False, indent=2) + "\n"
             live_path.write_text(original_text, encoding="utf-8", newline="\n")
 
-            # Inject invalid AI-corrupted entry (placeholder host, empty summary, invalid track)
             corrupted = copy.deepcopy(original)
             corrupted["scholarships"].append(
                 {
@@ -254,9 +258,7 @@ class TestDailyUpdater(unittest.TestCase):
 
             self.assertFalse(ok)
             self.assertGreater(len(errors), 0)
-            # Temp file must be cleaned up on rejection
             self.assertFalse(temp_path.exists())
-            # Live file on disk must be byte-for-byte unchanged
             self.assertEqual(live_path.read_text(encoding="utf-8"), original_text)
 
     # ------------------------------------------------------------------
@@ -265,7 +267,6 @@ class TestDailyUpdater(unittest.TestCase):
     def test_daily_query_rotation_budget_and_tier12_priority(self) -> None:
         config = updater.load_json_file(updater.CONFIG_PATH)
 
-        # Single-day budget check (8-10 requests/day)
         day_plan = updater.select_queries(config, mode="daily", today=datetime.date(2027, 1, 10))
         self.assertGreaterEqual(len(day_plan), 8)
         self.assertLessEqual(len(day_plan), 10)
@@ -276,7 +277,6 @@ class TestDailyUpdater(unittest.TestCase):
         self.assertIn(len(official_items), (6, 7))
         self.assertTrue(all(q.get("tbs") == "qdr:w" for q in linkedin_items))
 
-        # 14-day rotation frequency: Tier 1 & 2 queries must run significantly more often per query than Tier 3-5
         official_hits: Counter[str] = Counter()
         start_day = datetime.date(2027, 1, 1)
         for offset in range(14):
@@ -293,10 +293,8 @@ class TestDailyUpdater(unittest.TestCase):
         avg_t35 = sum(official_hits[q] for q in t35_queries) / len(t35_queries)
 
         self.assertGreater(avg_t12, avg_t35 * 2.0)
-        # Every single Tier 3-5 query should be visited at least once over 14 days
         self.assertTrue(all(official_hits[q] >= 1 for q in t35_queries))
 
-        # Full mode runs all official + all LinkedIn queries
         full_plan = updater.select_queries(config, mode="full", today=start_day)
         expected_full = len(all_official) + len(config["serper_queries"]["linkedin_public_posts"])
         self.assertEqual(len(full_plan), expected_full)
@@ -314,6 +312,207 @@ class TestDailyUpdater(unittest.TestCase):
         self.assertEqual(updater.DATA_PATH.read_bytes(), live_before)
         self.assertFalse(updater.TMP_DATA_PATH.exists())
         self.assertEqual(updater.REPORT_PATH.exists(), report_existed_before)
+
+    # ------------------------------------------------------------------
+    # Test 6 (Phase 6): Deterministic Ease Score, Bounds, Tiers & Reasons
+    # ------------------------------------------------------------------
+    def test_compute_ease_score_deterministic_bounds_and_tiers(self) -> None:
+        easy_entry = {
+            "funding_type": "full",
+            "type": "embassy",
+            "structured": {
+                "min_gpa_4": 2.5,
+                "ielts_min": None,
+                "toefl_ibt_min": None,
+                "english_waiver_possible": True,
+                "gre_requirement": "not_required",
+                "requires_research_proposal": False,
+                "requires_supervisor_contact": False,
+                "recommendation_letters_count": 1,
+            },
+        }
+        hard_entry = {
+            "funding_type": "partial",
+            "type": "university",
+            "structured": {
+                "min_gpa_4": 3.8,
+                "ielts_min": 7.5,
+                "toefl_ibt_min": 105,
+                "english_waiver_possible": False,
+                "gre_requirement": "required",
+                "requires_research_proposal": True,
+                "requires_supervisor_contact": True,
+                "recommendation_letters_count": 3,
+            },
+        }
+        toefl_only_entry = {
+            "funding_type": "full",
+            "type": "university",
+            "structured": {
+                "min_gpa_4": 3.0,
+                "ielts_min": None,
+                "toefl_ibt_min": 80,
+                "english_waiver_possible": False,
+                "gre_requirement": "required",
+                "requires_research_proposal": False,
+                "requires_supervisor_contact": False,
+                "recommendation_letters_count": 2,
+            },
+        }
+
+        s_easy, t_easy, r_easy = compute_ease_score(easy_entry)
+        s_easy_repeat, t_easy_repeat, r_easy_repeat = compute_ease_score(easy_entry)
+        self.assertEqual((s_easy, t_easy, r_easy), (s_easy_repeat, t_easy_repeat, r_easy_repeat))
+        self.assertGreaterEqual(s_easy, 70)
+        self.assertLessEqual(s_easy, 98)
+        self.assertEqual(t_easy, "accessible")
+        self.assertTrue(2 <= len(r_easy) <= 4)
+
+        s_hard, t_hard, r_hard = compute_ease_score(hard_entry)
+        self.assertGreaterEqual(s_hard, 10)
+        self.assertLess(s_hard, 45)
+        self.assertEqual(t_hard, "competitive")
+        self.assertTrue(2 <= len(r_hard) <= 4)
+
+        # TOEFL-only should NOT claim IELTS/TOEFL is non-mandatory
+        s_toefl, t_toefl, r_toefl = compute_ease_score(toefl_only_entry)
+        self.assertEqual(t_toefl, tier_for_ease_score(s_toefl))
+        self.assertFalse(any("غير إلزامية" in r for r in r_toefl))
+
+    # ------------------------------------------------------------------
+    # Test 7 (Phase 6): AI Discovery Gets Valid Structured Data & Passes Validator
+    # ------------------------------------------------------------------
+    def test_new_discovery_receives_valid_structured_and_passes_validator(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_root = Path(tmpdir)
+            live_path = tmp_root / "scholarships.json"
+            temp_path = tmp_root / "scholarships.tmp.json"
+
+            dataset = make_minimal_dataset()
+            dataset["scholarships"][0]["expected_opening"] = "سبتمبر - يناير سنوياً"
+
+            # Omit optional numeric fields inside `structured` to simulate partial Gemini output
+            ai_discovery = make_valid_discovery(
+                structured={
+                    "min_gpa_4": 3.2,
+                    "ielts_min": 6.5,
+                    "gre_requirement": "not_required",
+                    "primary_doc_type": "lom",
+                    "doc_word_limit": 600,
+                }
+            )
+
+            stats = updater.merge_ai_extractions(
+                dataset,
+                [{"status_updates": [], "new_discoveries": [ai_discovery]}],
+                today=datetime.date(2027, 1, 5),
+            )
+            self.assertEqual(len(stats["new_ids"]), 1)
+
+            added = dataset["scholarships"][-1]
+            self.assertIn("structured", added)
+            st = added["structured"]
+            self.assertEqual(st["primary_doc_type"], "lom")
+            self.assertEqual(st["doc_word_limit"], 600)
+            self.assertEqual(st["ease_tier"], tier_for_ease_score(st["ease_score"]))
+            self.assertGreaterEqual(len(st["preferred_skill_keywords"]), 4)
+            self.assertGreaterEqual(len(st["ease_reasons_ar"]), 2)
+
+            ok, errors = updater.validate_and_commit_atomic(
+                candidate_dataset=dataset,
+                data_path=live_path,
+                tmp_path=temp_path,
+                dry_run=False,
+            )
+            self.assertTrue(ok, f"Validation failed unexpectedly: {errors}")
+            val_errors, _, _ = validate_dataset(live_path)
+            self.assertEqual(val_errors, [])
+
+    # ------------------------------------------------------------------
+    # Test 8 (Phase 6): Status Updates Preserve Existing Structured Metadata
+    # ------------------------------------------------------------------
+    def test_status_update_preserves_existing_structured_data(self) -> None:
+        dataset = make_minimal_dataset()
+        kaust = dataset["scholarships"][0]
+        kaust["status"] = "upcoming"
+        kaust["structured"]["doc_word_limit"] = 750
+        kaust["structured"]["primary_doc_type"] = "sop"
+        original_keywords = list(kaust["structured"]["preferred_skill_keywords"])
+
+        stats = updater.merge_ai_extractions(
+            dataset,
+            [
+                {
+                    "status_updates": [
+                        {
+                            "id": "sa-kaust-ms-phd",
+                            "status": "open",
+                            "deadline": "2027-02-20",
+                            "evidence_note": "Verified official KAUST deadline extension",
+                        }
+                    ],
+                    "new_discoveries": [],
+                }
+            ],
+            today=datetime.date(2027, 1, 5),
+        )
+
+        self.assertEqual(stats["updated_ids"], ["sa-kaust-ms-phd"])
+        self.assertEqual(stats["newly_opened_ids"], ["sa-kaust-ms-phd"])
+        self.assertEqual(kaust["status"], "open")
+        self.assertEqual(kaust["deadline"], "2027-02-20")
+        # Existing `structured` object must stay intact
+        self.assertEqual(kaust["structured"]["doc_word_limit"], 750)
+        self.assertEqual(kaust["structured"]["primary_doc_type"], "sop")
+        self.assertEqual(kaust["structured"]["preferred_skill_keywords"], original_keywords)
+        self.assertIn("global_ranking", kaust["structured"])
+
+    # ------------------------------------------------------------------
+    # Test 9 (Phase 7): Global Ranking Tier Derivation, Safety & Preservation
+    # ------------------------------------------------------------------
+    def test_global_ranking_derivation_and_defaults(self) -> None:
+        self.assertEqual(derive_ranking_tier("university", 1), "top_10")
+        self.assertEqual(derive_ranking_tier("university", 10), "top_10")
+        self.assertEqual(derive_ranking_tier("university", 22), "top_50")
+        self.assertEqual(derive_ranking_tier("university", 67), "top_100")
+        self.assertEqual(derive_ranking_tier("university", 143), "top_250")
+        self.assertEqual(derive_ranking_tier("university", 323), "top_500")
+        self.assertEqual(derive_ranking_tier("university", 711), "ranked_500_plus")
+        self.assertEqual(derive_ranking_tier("embassy", 5), "multi_university")
+        self.assertEqual(
+            derive_ranking_tier("university", None, "specialized_research"),
+            "specialized_research",
+        )
+        self.assertEqual(derive_ranking_tier("university", None), "multi_university")
+
+        # Embassy ignores fabricated numeric rank
+        emb_rank = build_global_ranking(
+            {"type": "embassy"},
+            {"qs_world_rank_num": 5, "qs_world_rank_display": "#5"},
+        )
+        self.assertIsNone(emb_rank["qs_world_rank_num"])
+        self.assertEqual(emb_rank["ranking_tier"], "multi_university")
+
+        # Unranked AI university discovery defaults safely without fabricating numbers
+        ai_rank = build_global_ranking({"type": "university"}, None)
+        self.assertIsNone(ai_rank["qs_world_rank_num"])
+        self.assertIsNone(ai_rank["qs_world_rank_display"])
+        self.assertEqual(ai_rank["ranking_tier"], "multi_university")
+        self.assertTrue(ai_rank["ranking_source"])
+
+        # Verified ranked university preserves both World and Eng & Tech ranks
+        eth_rank = build_global_ranking(
+            {"type": "university"},
+            {
+                "qs_world_rank_num": 7,
+                "qs_world_rank_display": "#7",
+                "qs_eng_tech_rank_num": 3,
+                "qs_eng_tech_rank_display": "#3",
+            },
+        )
+        self.assertEqual(eth_rank["ranking_tier"], "top_10")
+        self.assertEqual(eth_rank["qs_world_rank_display"], "#7")
+        self.assertEqual(eth_rank["qs_eng_tech_rank_display"], "#3")
 
 
 if __name__ == "__main__":

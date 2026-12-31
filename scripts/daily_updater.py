@@ -34,6 +34,11 @@ ROOT_DIR = SCRIPT_DIR.parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from scoring_utils import (  # noqa: E402
+    build_structured_for_scholarship,
+    compute_ease_score,
+    load_valid_doc_types,
+)
 from validate_data import (  # noqa: E402
     ALLOWED_FUNDING,
     ALLOWED_SOURCE_TYPES,
@@ -173,6 +178,63 @@ if PYDANTIC_AVAILABLE:
             ..., description="Short factual note citing the verified snippet evidence."
         )
 
+    class GlobalRankingAI(BaseModel):
+        qs_world_rank_num: Optional[int] = Field(
+            None, description="Verified QS World University Rankings numeric lower bound, or null if unverified/embassy."
+        )
+        qs_world_rank_display: Optional[str] = Field(
+            None, description="Display string like '#15' or '#501-510', or null."
+        )
+        qs_eng_tech_rank_num: Optional[int] = Field(
+            None, description="Verified QS Subject Engineering & Technology numeric rank, or null."
+        )
+        qs_eng_tech_rank_display: Optional[str] = Field(
+            None, description="Display string like '#12', or null."
+        )
+        ranking_note_ar: Optional[str] = Field(
+            None, description="Optional short Arabic note if specialized research institute or multi-university."
+        )
+
+    class StructuredMetadataAI(BaseModel):
+        min_gpa_4: Optional[float] = Field(
+            None, description="Minimum GPA on 4.0 scale (0.0-4.0) or null if holistic/unpublished."
+        )
+        min_gpa_percent: Optional[int] = Field(
+            None, description="Equivalent minimum percentage (0-100) or null."
+        )
+        ielts_min: Optional[float] = Field(
+            None, description="Minimum IELTS Academic score (4.0-9.0) or null if optional/waived."
+        )
+        toefl_ibt_min: Optional[int] = Field(
+            None, description="Minimum TOEFL iBT score (40-120) or null."
+        )
+        english_waiver_possible: bool = Field(
+            False, description="True if English-taught MOI letter or prep year can waive IELTS/TOEFL."
+        )
+        gre_requirement: Literal["required", "optional", "not_required"] = "not_required"
+        recommendation_letters_count: int = Field(
+            2, description="Number of required recommendation letters (0-4)."
+        )
+        requires_research_proposal: bool = False
+        requires_supervisor_contact: bool = False
+        primary_doc_type: Literal[
+            "sop", "lom", "loi", "personal_statement", "research_proposal", "cold_email"
+        ] = "sop"
+        secondary_doc_types: list[
+            Literal["sop", "lom", "loi", "personal_statement", "research_proposal", "cold_email"]
+        ] = Field(default_factory=list)
+        doc_word_limit: Optional[int] = Field(
+            None, description="Word limit if published (e.g. 750, 600, 1000) or null."
+        )
+        preferred_skill_keywords: list[str] = Field(
+            default_factory=list,
+            description="4-8 high-signal Mechatronics/Robotics technical keywords.",
+        )
+        global_ranking: Optional[GlobalRankingAI] = Field(
+            None,
+            description="Verified QS rank only if explicitly confirmed; leave null rather than guessing.",
+        )
+
     class NewScholarshipDiscovery(BaseModel):
         country_id: str = Field(..., description="Valid country_id from the existing countries list.")
         type: Literal["university", "embassy"]
@@ -197,6 +259,9 @@ if PYDANTIC_AVAILABLE:
         source_url: Optional[str] = Field(None, description="Optional verified https:// source URL.")
         source_type: Literal["official", "linkedin"]
         requirements: ScholarshipRequirementsAI
+        structured: Optional[StructuredMetadataAI] = Field(
+            None, description="Normalized numeric requirements, doc type, and skill keywords."
+        )
         arabic_summary: str = Field(
             ..., description="Concise Arabic summary tailored for a Mechatronics graduate."
         )
@@ -456,6 +521,7 @@ INSTRUCTIONS — STRICT FACTUAL ACCURACY:
    - Set `source_type` to `"linkedin"` if discovered from a LinkedIn post, otherwise `"official"`.
    - Reject spam, expired opportunities, undergraduate-only grants, unrelated majors (business/medicine/arts), and regular commercial non-academic job postings.
    - Write natural, accurate Arabic for `name_ar`, `arabic_summary`, `funding_details`, `expected_opening`, and `requirements` while keeping technical English terms (IELTS, TOEFL, GRE, ROS 2, MATLAB, Embedded C/C++, CAD, KAUST, DAAD, etc.) clear.
+   - Populate `structured` with verified numeric thresholds (min_gpa_4, ielts_min, toefl_ibt_min, gre_requirement, primary_doc_type, preferred_skill_keywords) when stated in the search results; leave numeric bounds `null` rather than guessing.
    - If nothing verified changed or was newly discovered, return empty lists `[]`.
 """
 
@@ -673,11 +739,19 @@ def merge_ai_extractions(
                 changed = True
 
             new_funding = upd.get("funding_type")
+            funding_changed = False
             if new_funding in ALLOWED_FUNDING and new_funding != target.get("funding_type"):
                 target["funding_type"] = new_funding
                 changed = True
+                funding_changed = True
 
             if changed:
+                # Preserve existing `structured` metadata intact; only refresh ease score if funding changed
+                if funding_changed and isinstance(target.get("structured"), dict):
+                    ease_score, ease_tier, ease_reasons = compute_ease_score(target)
+                    target["structured"]["ease_score"] = ease_score
+                    target["structured"]["ease_tier"] = ease_tier
+                    target["structured"]["ease_reasons_ar"] = ease_reasons
                 target["last_checked"] = today_iso
                 if sid not in updated_ids:
                     updated_ids.append(sid)
@@ -764,6 +838,12 @@ def merge_ai_extractions(
                 "arabic_summary": str(raw.get("arabic_summary", "")).strip(),
                 "last_checked": today_iso,
             }
+            # Always attach normalized `structured` metadata & deterministic ease score
+            entry["structured"] = build_structured_for_scholarship(
+                entry=entry,
+                override=raw.get("structured") if isinstance(raw.get("structured"), dict) else None,
+                valid_doc_types=load_valid_doc_types(),
+            )
 
             scholarships.append(entry)
             by_id[new_id] = entry

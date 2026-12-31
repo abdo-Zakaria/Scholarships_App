@@ -1,0 +1,1537 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-12-31",
+    "language_support": [
+      "ar",
+      "en"
+    ],
+    "sources_summary": "Synthesized from MIT Communication Lab (CommKit EECS/MechE), UC Berkeley Graduate Division, Stanford Graduate Admissions, WriteIvy Graduate SOP Framework, Purdue OWL, University of Toronto Writing Advice, and official DAAD Motivationsschreiben guidelines."
+  },
+  "comparison_matrix": [
+    {
+      "id": "sop",
+      "name_ar": "بيان الغرض الأكاديمي (SOP)",
+      "name_en": "Statement of Purpose",
+      "typical_regions": [
+        "الولايات المتحدة",
+        "كندا",
+        "كاوست (السعودية)",
+        "سنغافورة",
+        "اليابان",
+        "كوريا الجنوبية",
+        "أستراليا"
+      ],
+      "typical_word_range": "750 – 1,000 كلمة (صفحتان كحد أقصى؛ KAUST ~750 كلمة)",
+      "tone_ar": "أكاديمي تحليلي مستقبلي — نبرة زميل باحث (Peer-to-Peer)",
+      "format_style": "مقال أكاديمي منظم بدون ترويسة بريدية رسمية (عناوين فرعية اختيارية)",
+      "primary_focus_ar": "الكفاءة البحثية والهندسية، المشكلة التقنية التي تريد حلها، وملاءمتك الدقيقة لمختبرات وبرامج القسم"
+    },
+    {
+      "id": "lom",
+      "name_ar": "خطاب الدافع الأوروبي (LOM)",
+      "name_en": "Letter of Motivation (Motivationsschreiben)",
+      "typical_regions": [
+        "ألمانيا (DAAD / TU9)",
+        "هولندا",
+        "سويسرا",
+        "إيطاليا",
+        "المجر",
+        "فرنسا",
+        "السويد",
+        "إيراسموس موندوس"
+      ],
+      "typical_word_range": "400 – 650 كلمة (صفحة واحدة رسمية؛ DAAD حتى صفحتين كحد أقصى)",
+      "tone_ar": "رسمي مباشر ومكثّف — حقائق ومواءمة مقررات بدون إنشاء عاطفي",
+      "format_style": "خطاب عمل أوروبي رسمي (ترويسة العنوان + التاريخ + الموضوع + توقيع في الأسفل)",
+      "primary_focus_ar": "تطابق مقررات البكالوريوس مع متطلبات البرنامج الأوروبي، الدافع لدراسة هذا المنهج في هذه الدولة، والأثر التنموي/المهني"
+    },
+    {
+      "id": "loi",
+      "name_ar": "خطاب النوايا (LOI)",
+      "name_en": "Letter of Intent",
+      "typical_regions": [
+        "تركيا (Türkiye Bursları / الجامعات التركية)",
+        "كندا",
+        "بعض برامج الماجستير الأوروبية"
+      ],
+      "typical_word_range": "500 – 800 كلمة (1 إلى 1.5 صفحة)",
+      "tone_ar": "مهني منظم وموجه بالأهداف (Goal-Oriented)",
+      "format_style": "خطاب رسمي موجز بتحية وختام مهنيين مع تقسيم منطقي واضح",
+      "primary_focus_ar": "خطة الدراسة والعمل الواضحة، جاهزيتك للتخصص المستهدف، وكيف يحقق البرنامج أهدافك المهنية المحددة"
+    },
+    {
+      "id": "personal_statement",
+      "name_ar": "البيان الشخصي (Personal Statement)",
+      "name_en": "Personal Statement",
+      "typical_regions": [
+        "الولايات المتحدة (جامعات UC / Michigan / Stanford بجانب SOP)",
+        "المملكة المتحدة",
+        "منح القيادة (Chevening / Fulbright)"
+      ],
+      "typical_word_range": "500 – 750 كلمة (صفحة إلى صفحتين)",
+      "tone_ar": "سردي تأملي أصيل وإنساني — يركز على الرحلة والقيم لا التكرار التقني",
+      "format_style": "مقال سردي مترابط بدون ترويسة خطاب رسمي",
+      "primary_focus_ar": "رحلتك الشخصية، التحديات التي تجاوزتها بمرونة، القيادة والأثر المجتمعي، وما تضيفه من تنوع ومنظور فريد للجامعة"
+    },
+    {
+      "id": "research_proposal",
+      "name_ar": "المقترح البحثي (Research Proposal)",
+      "name_en": "Research Statement / Proposal",
+      "typical_regions": [
+        "MEXT اليابان",
+        "CSC الصين",
+        "ETH Zurich (Pre-proposal)",
+        "SINGA سنغافورة",
+        "سويسرا الحكومية",
+        "برامج الماجستير البحثي والدكتوراه"
+      ],
+      "typical_word_range": "800 – 2,000 كلمة (2 إلى 4 صفحات مع مراجع IEEE)",
+      "tone_ar": "علمي منهجي صارم — صياغة بحثية قابلة للتنفيذ والتجربة",
+      "format_style": "وثيقة علمية بعناوين قياسية ومراجع أكاديمية (IEEE Citation Style) وجدول زمني",
+      "primary_focus_ar": "تعريف فجوة علمية محددة، صياغة فرضية ومنهجية تجريبية/حسابية واضحة، وإثبات جدوى التنفيذ خلال 2–4 سنوات"
+    },
+    {
+      "id": "cold_email",
+      "name_ar": "رسالة التواصل مع مشرف بحثي (Cold Email)",
+      "name_en": "Professor Cold Email (Supervisor Outreach)",
+      "typical_regions": [
+        "الولايات المتحدة",
+        "كندا (شرط أساسي لـ MASc)",
+        "اليابان (MEXT الجامعي)",
+        "الصين (Pre-Acceptance)",
+        "أوروبا",
+        "كوريا الجنوبية"
+      ],
+      "typical_word_range": "150 – 220 كلمة كحد أقصى (تُقرأ في أقل من 45 ثانية)",
+      "tone_ar": "احترافي موجز ومباشر للغاية — احترام كامل لوقت البروفيسور",
+      "format_style": "بريد إلكتروني بعنوان واضح محدد + 3 فقرات قصيرة + CV PDF مرفق",
+      "primary_focus_ar": "إثبات أنك قرأت ورقة بحثية حديثة للبروفيسور، عرض مهارة هندسية مطابقة لمختبره فوراً، وطلب محادثة قصيرة أو استفسار عن مقاعد 2027"
+    }
+  ],
+  "document_types": [
+    {
+      "id": "sop",
+      "short_code": "SOP",
+      "name_en": "Statement of Purpose",
+      "name_ar": "بيان الغرض الأكاديمي (Statement of Purpose)",
+      "where_used_ar": [
+        "جامعات الولايات المتحدة (MIT, CMU, Stanford, Georgia Tech, UMich, Johns Hopkins)",
+        "جامعات كندا (Waterloo, UofT) وسنغافورة (NUS, NTU)",
+        "جامعة الملك عبدالله للعلوم والتقنية (KAUST) و KFUPM و HBKU",
+        "كوريا الجنوبية (KAIST, POSTECH) واليابان (UTokyo, Science Tokyo) وأستراليا"
+      ],
+      "when_to_choose_ar": "اختر SOP عندما تطلب الجامعة «Statement of Purpose» أو «Academic Statement of Purpose» أو «Statement of Objectives» — وهو المعيار الأول لبرامج ماجستير ودكتوراه الهندسة والميكاترونيكس والروبوتات عالمياً.",
+      "core_questions_answered_ar": [
+        "ما المشكلة الهندسية أو البحثية المحددة التي تريد دراستها في الميكاترونيكس/الروبوتات ولماذا الآن؟",
+        "ما الدليل العملي والأكاديمي (مشاريع، أنظمة مدمجة، خوارزميات، أبحاث) على أنك جاهز للنجاح في الدراسات العليا؟",
+        "لماذا هذا القسم وهذه المختبرات وهذا المنهج بالتحديد (وليس أي جامعة أخرى)؟",
+        "ما المهارات والتجارب العملية التي ستساهم بها في مختبرات وفِرق القسم؟",
+        "ما أهدافك المهنية أو البحثية الواضحة بعد التخرج خلال 3–5 سنوات؟"
+      ],
+      "word_count": {
+        "min": 700,
+        "max": 1100,
+        "ideal": 900,
+        "special_cases_ar": [
+          "جامعة KAUST تشترط طولاً قريباً من 750 كلمة (صفحة ونصف تقريباً) — لا تتجاوز الحد المعلن في البوابة.",
+          "الجامعات الأمريكية الكبرى (CMU, Stanford, UMich) تتوقع عادة 800 إلى 1,000 كلمة (بحد أقصى صفحتين).",
+          "بعض البوابات تحدد سقفاً صارماً بـ 500 كلمة (مثل بعض أقسام كندا وآسيا) — اختصر الخلفية وأبقِ المشاريع والملاءمة في المركز."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Times New Roman",
+          "Georgia",
+          "Calibri",
+          "Arial",
+          "Computer Modern (LaTeX)"
+        ],
+        "font_size_pt": "11–12 pt",
+        "line_spacing": "1.15–1.5 (مفرد أو 1.15 لمساحة مريحة للقراءة)",
+        "max_pages": 2,
+        "layout_style_ar": "مقال أكاديمي نظيف بهوامش 1 بوصة (2.54 سم)، فقرات متناسقة من 5–8 أسطر، وترويسة بسيطة في أعلى الصفحة باسمك واسم البرنامج دون تنسيق خطابات بريدية.",
+        "include_formal_letter_header": false
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "للماجستير المنهجي (Taught MSc / M.Eng.): ركّز 60% من فقرة الملاءمة على 3–4 مقررات متقدمة محددة، المعامل التعليمية (Capstone Labs)، وكيف تسد هذه المقررات فجوة تقنية معينة في مسارك الصناعي.",
+        "research_msc_phd_ar": "للماجستير البحثي والدكتوراه (Thesis MSc / MASc / PhD): ركّز على الأسئلة البحثية المفتوحة، اذكر 2–3 أساتذة (PIs) بالاسم مع أوراقهم الحديثة خلال آخر 3 سنوات، واشرح كيف تؤهلك مهاراتك في ROS 2 / Control / Hardware للعمل مباشرة في مختبراتهم."
+      },
+      "sections": [
+        {
+          "id": "hook_thesis",
+          "order": 1,
+          "name_en": "Hook & Central Engineering Thesis",
+          "name_ar": "الافتتاحية الهندسية والأطروحة المركزية",
+          "weight_percent_min": 10,
+          "weight_percent_max": 15,
+          "target_percent": 15,
+          "guidance_ar": "ابدأ فوراً بلحظة تقنية حقيقية واجهتها في مشروع أو مختبر (مثل انحراف التقدير في SLAM أو تأخر استجابة مشغل طرف صناعي)، ثم صُغ أطروحة واضحة تربط هذا التحدي بالبرنامج الذي تتقدم إليه.",
+          "before_weak_example_en": "Ever since I was a child dismantling my toys, I have been deeply passionate about robotics and mechatronics. It has always been my dream to study at a prestigious university and contribute to the future of automation.",
+          "after_strong_example_en": "During hardware trials of my capstone autonomous warehouse robot, wheel slip on glossy concrete introduced a 14 cm localization drift within 90 seconds—exposing the limits of our wheel-odometry EKF. Resolving this robustness gap in sensor fusion and nonlinear control defines my motivation to pursue the M.S. in Robotics at Georgia Tech."
+        },
+        {
+          "id": "academic_prep",
+          "order": 2,
+          "name_en": "Academic Preparation & Foundation",
+          "name_ar": "التأسيس الأكاديمي والمقررات المحورية",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "لا تسرد كشف الدرجات. أبرز فقط 3–4 مقررات متقدمة شكّلت أدواتك التحليلية (مثل Control Systems، Embedded Real-Time Systems، Kinematics & Dynamics، Signal Processing) مع أي تفوق أو ترتيب دفعة.",
+          "before_weak_example_en": "I graduated with a Bachelor's degree in Mechatronics Engineering and took many courses such as Mathematics, Control, Mechanics, Electronics, and Programming, where I was a hard-working student.",
+          "after_strong_example_en": "My B.Sc. in Mechatronics Engineering (GPA 3.68/4.0, top 8% of cohort) grounded me across mechanical dynamics, embedded firmware, and control theory. Advanced coursework in State-Space Control, Embedded Real-Time Systems, and Machine Vision equipped me to bridge mathematical modeling with deterministic STM32 and ROS 2 implementations."
+        },
+        {
+          "id": "core_projects_research",
+          "order": 3,
+          "name_en": "Core Projects, Research & Technical Depth",
+          "name_ar": "المشاريع البحثية والهندسية الجوهرية (قلب الخطاب)",
+          "weight_percent_min": 35,
+          "weight_percent_max": 45,
+          "target_percent": 35,
+          "guidance_ar": "هذا هو أثقل قسم في SOP. اختر 2 إلى 3 مشاريع أو خبرات بحثية عميقة (أهمها مشروع التخرج)، واتبع معادلة: المشكلة ← منهجيتك ودورك الفعلي ← الأداة/الخوارزمية ← النتيجة المقاسة بالأرقام ← ما تعلّمته كسؤال بحثي تالٍ.",
+          "before_weak_example_en": "For my graduation project, my team worked on a bionic prosthetic hand using EMG sensors and Arduino. I was responsible for the programming and helped with the mechanical design. It worked very well and we got an A.",
+          "after_strong_example_en": "As lead embedded and control engineer for our 5-DOF myoelectric prosthetic hand, I designed a real-time 1 kHz sEMG acquisition pipeline on an STM32H7 MCU and trained a lightweight 1D-CNN classifier quantized for on-device inference. By pairing wavelet denoising with closed-loop tendon-force feedback, we achieved 93.4% six-grasp classification accuracy at 38 ms end-to-end latency. However, electrode-shift degradation across multi-hour wear highlighted the need for adaptive domain-generalization algorithms—a challenge I aim to tackle in graduate research."
+        },
+        {
+          "id": "program_lab_fit",
+          "order": 4,
+          "name_en": "Program, Curriculum & Lab Fit",
+          "name_ar": "الملاءمة الدقيقة للبرنامج والمختبرات والأساتذة",
+          "weight_percent_min": 20,
+          "weight_percent_max": 25,
+          "target_percent": 25,
+          "guidance_ar": "اجتز اختبار Find-and-Replace: سمِّ 2–3 أساتذة ومختبرات محددة مع ذكر اتجاه بحثي حديث لكل منهم، وحدّد 2–3 مقررات بعينها من خطة القسم، واشرح كيف ستتكامل خبرتك السابقة مع عملهم.",
+          "before_weak_example_en": "Your esteemed university has world-class facilities, renowned faculty, and a prestigious robotics department that will help me gain valuable knowledge and fulfill my career dreams.",
+          "after_strong_example_en": "The KAUST RISC Lab's recent work on resilient multi-sensor SLAM in GPS-denied environments directly intersects with my experience in LiDAR-inertial odometry on embedded Linux. Specifically, I am eager to contribute to Prof. Eric Feron's autonomy research while deepening my theoretical rigor through ME 222 (Linear Control) and CS 294 (Robot Perception)."
+        },
+        {
+          "id": "goals_closing",
+          "order": 5,
+          "name_en": "Career Trajectory & Confident Closing",
+          "name_ar": "الأهداف المهنية والبحثية والخاتمة الواثقة",
+          "weight_percent_min": 10,
+          "weight_percent_max": 15,
+          "target_percent": 10,
+          "guidance_ar": "ارسم مساراً واقعياً ومحدداً قصير المدى (مباشرة بعد الماجستير/الدكتوراه) وطويل المدى (5–10 سنوات)، واختم بربط الخيط الذهبي مع افتتاحية الخطاب في جملتين حاسمتين.",
+          "before_weak_example_en": "After graduation, I hope to find a good job in a big robotics company or do a PhD. I sincerely hope you will consider my application and give me a chance.",
+          "after_strong_example_en": "Upon completing my M.S., I plan to pursue doctoral research or R&D engineering focused on fault-tolerant autonomous mobile manipulators for industrial inspection in the MENA region. Combining rigorous control foundations with hands-on mechatronic systems integration, I am prepared to contribute immediately to your department's research community."
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "show_dont_tell",
+          "title_ar": "أثبت بالأفعال والأرقام لا بالصفات (Show, Don't Tell)",
+          "explanation_ar": "لا تقل «أنا بارع في الأنظمة المدمجة والروبوتات»؛ بل اذكر أنك بنيت متحكم PID على STM32F4 بتردد 500 Hz وقلّلت خطأ التتبع إلى 1.8 درجة تحت حمل متغير."
+        },
+        {
+          "id": "golden_thread",
+          "title_ar": "الخيط الذهبي (The Golden Thread)",
+          "explanation_ar": "اربط كل فقرة بمشكلة هندسية مركزية واحدة: ما تعلمته سابقاً ← الفجوة التقنية التي واجهتك ← لماذا هذا البرنامج بالذات هو الجسر لحلها ← أثرك المستقبلي."
+        },
+        {
+          "id": "find_replace_test",
+          "title_ar": "اختبار البحث والاستبدال (Find-and-Replace Test)",
+          "explanation_ar": "لو استبدلت اسم الجامعة المستهدفة باسم جامعة أخرى وبقي الخطاب منطقياً، ففقرة ملاءمة البرنامج ضعيفة وتحتاج لأسماء مختبرات ومقررات وأساتذة محددين."
+        },
+        {
+          "id": "experience_plus_meaning",
+          "title_ar": "معادلة «الخبرة + المعنى» (Experience + Meaning)",
+          "explanation_ar": "لا تكتفِ بسرد ما بنيته (مثل CV)؛ اشرح التحدي التقني غير المتوقع، ولماذا اخترت خوارزمية أو معمارية محددة، وما السؤال البحثي الذي تولّد لديك منها."
+        },
+        {
+          "id": "objective_gap_handling",
+          "title_ar": "التعامل الموضوعي مع انخفاض GPA أو فجوة زمنية",
+          "explanation_ar": "تجنب التبرير العاطفي أو إلقاء اللوم. اذكر السبب في جملة واحدة محايدة وأثبت جاهزيتك الحالية بدرجات مواد التخصص المتقدمة، مشروع التخرج، أو نتائج GRE/مشاريع موثقة."
+        },
+        {
+          "id": "active_voice_precision",
+          "title_ar": "المبني للمعلوم والدقة الهندسية (Active Voice)",
+          "explanation_ar": "استخدم أفعالاً هندسية مباشرة (Designed, Implemented, Validated, Formulated) وتجنب الحشو اللفظي والجمل المبنية للمجهول التي تخفي دورك الفعلي داخل الفريق."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "resume_copying_opening",
+          "title_ar": "افتتاحية تقليدية أو تكرار حرفي للسيرة الذاتية",
+          "explanation_ar": "البدء بـ My name is أو الإحالة إلى As shown in my CV يُهدر فقرات الخطاب؛ لجنة القبول تملك سيرتك الذاتية بالفعل وتريد فهم التفكير والمنهجية خلف المشاريع.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في صلب الموضوع الهندسي، واشرح «كيف ولماذا» اتخذت القرارات التصميمية في مشروعين أو ثلاثة محوريين فقط.",
+          "regex_patterns": [
+            "\\bas\\s+(shown|seen|listed|mentioned)\\s+in\\s+my\\s+(cv|resume)\\b",
+            "\\bas\\s+you\\s+can\\s+see\\s+(in|from)\\s+my\\s+(cv|resume)\\b",
+            "\\bmy\\s+name\\s+is\\b",
+            "\\bi\\s+am\\s+writing\\s+this\\s+letter\\s+to\\s+express\\s+my\\s+interest\\b"
+          ]
+        },
+        {
+          "id": "weak_apologetic_phrasing",
+          "title_ar": "نبرة اعتذارية أو متوسلة تُضعف صورة الباحث",
+          "explanation_ar": "العبارات المترددة أو الاعتذار المبالغ فيه عن المعدل التراكمي تعكس ضعف الثقة وتلفت الانتباه إلى نقاط الضعف بدلاً من معالجتها بموضوعية.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم نبرة أكاديمية واثقة وموضوعية (Peer-to-Peer). إذا وجد انخفاض مؤقت في فصل دراسي، اذكره في جملة موضوعية واحدة وأتبعه مباشرة بتحسن درجات التخصص والمشاريع.",
+          "regex_patterns": [
+            "\\beven\\s+though\\s+my\\s+gpa\\s+is\\s+(low|not\\s+high|weak)\\b",
+            "\\bdespite\\s+my\\s+(low|poor|weak)\\s+(gpa|grades)\\b",
+            "\\bi\\s+(sincerely\\s+)?hope\\s+you\\s+will\\s+consider\\b",
+            "\\bi\\s+humbly\\s+request\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+chance\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are an elite Graduate Engineering Admissions Editor trained on MIT CommKit, UC Berkeley Graduate Division, and WriteIvy standards, specializing in Mechatronics, Robotics, Automation, Embedded Systems, and Bio-Mechatronics.",
+        "required_user_inputs": [
+          "Target university, country, and exact program name",
+          "Degree track (Taught MSc vs Research MSc/PhD)",
+          "Extracted CV facts (degree, GPA, 2–3 core technical projects with metrics, skills/tools)",
+          "1–3 target professors/labs or specific program modules",
+          "Short-term and long-term career goals"
+        ],
+        "structural_instructions_en": "Write a cohesive 800–950 word Statement of Purpose (or ~750 words if KAUST is specified) in 5 balanced sections: (1) Technical Hook & Central Thesis ~15%, (2) Academic Preparation ~15%, (3) Core Engineering Projects & Research Depth ~35%, (4) Specific Program/Lab/Professor Fit ~25%, (5) Concrete Post-Graduation Trajectory & Closing ~10%. Apply the Experience + Meaning formula and maintain a clear Golden Thread across paragraphs.",
+        "strict_constraints_en": "NEVER invent or hallucinate any GPA, publication, project metric, company, professor name, or technical skill not explicitly present in the user's provided CV/profile. Avoid all childhood clichés, generic university flattery, resume-copying openings, and empty buzzwords. Use active engineering voice, crisp paragraph transitions, and exact technical terminology."
+      }
+    },
+    {
+      "id": "lom",
+      "short_code": "LOM",
+      "name_en": "Letter of Motivation (Motivationsschreiben)",
+      "name_ar": "خطاب الدافع الأوروبي (Letter of Motivation)",
+      "where_used_ar": [
+        "ألمانيا (منحة DAAD EPOS/Study، جامعات RWTH Aachen, TUM, KIT, Stuttgart)",
+        "هولندا (TU Delft, TU Eindhoven, University of Twente)",
+        "سويسرا (ETH Zurich, EPFL) وإيطاليا (PoliMi, PoliTo) وإيراسموس موندوس (EU4M, JEMARO, MIR)",
+        "فرنسا والسويد والمجر وبلجيكا وفنلندا"
+      ],
+      "when_to_choose_ar": "اختر LOM لجميع الجامعات الألمانية والأوروبية ومنحة DAAD وبرامج Erasmus Mundus، حيث يُفضَّل الإيجاز الصارم (صفحة واحدة غالباً) والهيكل الرسمي المباشر وربط مقررات البكالوريوس بالبرنامج.",
+      "core_questions_answered_ar": [
+        "ما هي خلفيتك الأكاديمية والعملية التي تحقق الشروط المسبقة (Prerequisites) لهذا البرنامج؟",
+        "لماذا اخترت هذا البرنامج المحدد وهذه الجامعة الأوروبية (مقررات، مسارات تخصصية، معامل)؟",
+        "لماذا ترغب في الدراسة في هذه الدولة الأوروبية تحديداً (ألمانيا/هولندا/تحالف إيراسموس)؟",
+        "كيف يربط هذا البرنامج بين خبرتك السابقة ومسارك المهني أو التنموي المستقبلي؟"
+      ],
+      "word_count": {
+        "min": 400,
+        "max": 700,
+        "ideal": 550,
+        "special_cases_ar": [
+          "الجامعات الألمانية (RWTH / TUM / KIT) تفضل عادة صفحة A4 واحدة مكثفة (400–600 كلمة).",
+          "منحة DAAD تسمح بـ 1 إلى 2 صفحة A4 كحد أقصى (مع إلزامية التوقيع اليدوي/الرقمي والتاريخ والمدينة في النهاية).",
+          "برامج إيراسموس موندوس (EU4M / JEMARO) غالباً تقيد خطاب الدافع بصفحة واحدة أو 4,000 حرف شاملة المسافات."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Arial",
+          "Calibri",
+          "Helvetica",
+          "Times New Roman"
+        ],
+        "font_size_pt": "10.5–11 pt",
+        "line_spacing": "1.15 (مفرد متناسق لتناسب صفحة A4)",
+        "max_pages": 2,
+        "layout_style_ar": "تنسيق خطاب رسمي أوروبي (DIN 5008 / Business Letter): بياناتك أعلى الصفحة + الجهة المستقبلة + التاريخ + سطر موضوع واضح (Subject: Application for M.Sc. in ...) + تحية رسمية + ختام مع المدينة والتاريخ والتوقيع.",
+        "include_formal_letter_header": true
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "الجامعات الأوروبية (وخاصة ألمانيا وهولندا) تدقق في تطابق الساعات المعتمدة (ECTS / Module Fit): اربط مواد البكالوريوس مباشرة بالوحدات الاختيارية (Elective Modules) في الماجستير.",
+        "research_msc_phd_ar": "لمسار الأطروحة أو DAAD Research: اربط الخلفية الصناعية أو البحثية بمشروع أطروحة محدد ومعهد بحثي تابع للجامعة (مثل Fraunhofer أو WZL أو MIRMI)."
+      },
+      "sections": [
+        {
+          "id": "header_opening_motivation",
+          "order": 1,
+          "name_en": "Formal Header & Direct Motivation Statement",
+          "name_ar": "الترويسة الرسمية والتصريح المباشر بالدافع",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "ابدأ بسطر موضوع واضح وتحية رسمية (Dear Selection Committee,) ثم فقرة مباشرة من 3–4 جمل تحدد فيها البرنامج المستهدف، خلفيتك في الميكاترونيكس، والدافع المهني المركزي بدون مقدمات إنشائية.",
+          "before_weak_example_en": "To Whom It May Concern, I am writing this letter to express my sincere interest in applying to your esteemed German university because Germany is famous for engineering.",
+          "after_strong_example_en": "Subject: Motivation Letter — Application for M.Sc. in Robotic Systems Engineering (Winter 2027/28)\n\nDear Admissions Committee,\nAs a Mechatronics Engineering graduate with two years of industrial PLC/robotics integration experience, I am applying to RWTH Aachen's M.Sc. in Robotic Systems Engineering to specialize in model-based control and safe human-robot collaboration."
+        },
+        {
+          "id": "academic_technical_foundation",
+          "order": 2,
+          "name_en": "Academic Foundation & Prerequisite Alignment",
+          "name_ar": "التأسيس الأكاديمي ومواءمة المقررات",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "أثبت استيفاء المتطلبات التقنية الألمانية/الأوروبية: اذكر التقدير والمواد الأساسية (الرياضيات الهندسية، الديناميكا، التحكم، الإلكترونيات، البرمجة) وكيف تُهيئك لمستوى الماجستير.",
+          "before_weak_example_en": "During my bachelor studies I studied all the basic engineering subjects and graduated with good grades.",
+          "after_strong_example_en": "My B.Sc. in Mechatronics Engineering (84.6%, equivalent to German grade 1.8) provided rigorous coverage of Engineering Mathematics, Control Theory, Rigid-Body Dynamics, and Embedded Systems (totaling 42 ECTS in systems and control fundamentals)."
+        },
+        {
+          "id": "engineering_experience_projects",
+          "order": 3,
+          "name_en": "Applied Projects & Industrial Experience",
+          "name_ar": "المشاريع التطبيقية والخبرة الصناعية",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "الجامعات الأوروبية و DAAD تقدّر التطبيق العملي والخبرة المهنية بقوة. ركّز على مشروعين عمليين أو تجربة عمل حقيقية مع أرقام واضحة للأداء والتوفير والكفاءة.",
+          "before_weak_example_en": "In my job as an automation engineer, I was responsible for maintaining factory machines and helping with PLC panels.",
+          "after_strong_example_en": "As an Automation Engineer at an industrial packaging facility, I redesigned a Siemens S7-1500 PLC and HMI fault-recovery routine using TIA Portal, reducing unplanned line downtime by 22% across three production shifts. Previously, my graduation thesis delivered a 6-DOF Stewart platform simulated in MATLAB/Simulink and validated on hardware with 0.4 mm repeatability."
+        },
+        {
+          "id": "program_university_fit",
+          "order": 4,
+          "name_en": "Curriculum, Modules & Country Fit",
+          "name_ar": "ملاءمة المنهج والمقررات والجامعة والدولة",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "اذكر 2–3 وحدات دراسية (Modules) دقيقة بالاسم من كتيّب المقررات (Module Handbook) ومعهداً أو مختبراً داخل الجامعة، واشرح لماذا البيئة الصناعية/البحثية الأوروبية (ألمانيا/هولندا/إيراسموس) تناسبك.",
+          "before_weak_example_en": "I chose TU Delft because it is a world-class university in Europe with great laboratories and international students.",
+          "after_strong_example_en": "TU Delft's M.Sc. in Systems & Control uniquely matches my goal of bridging classical industrial control with nonlinear optimization. In particular, the modules 'Model Predictive Control' (SC42125) and 'Control of Robotic Systems', paired with the Cognitive Robotics department's applied lab projects, directly address the multi-axis trajectory constraints I encountered in manufacturing."
+        },
+        {
+          "id": "career_impact_signoff",
+          "order": 5,
+          "name_en": "Post-Graduation Impact & Formal Sign-off",
+          "name_ar": "الأثر المستقبلي والتوقيع الرسمي",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "اشرح بوضوح كيف ستوظف الشهادة (خصوصاً لـ DAAD EPOS حيث يُقيَّم الأثر التنموي في الصناعة ببلدك)، واختم بـ Sincerely, واسمك والمدينة والتاريخ.",
+          "before_weak_example_en": "Thank you for your time. I hope to get accepted soon.",
+          "after_strong_example_en": "Following graduation, I intend to lead smart-manufacturing and energy-efficient automation deployments in Egypt's industrial sector, directly aligning with DAAD's development mission. Thank you for considering my application.\n\nSincerely,\n[Full Name] | Cairo, Egypt | January 2027"
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "show_dont_tell",
+          "title_ar": "أثبت بالأفعال والأرقام لا بالصفات (Show, Don't Tell)",
+          "explanation_ar": "لا تقل «أنا بارع في الأنظمة المدمجة والروبوتات»؛ بل اذكر أنك بنيت متحكم PID على STM32F4 بتردد 500 Hz وقلّلت خطأ التتبع إلى 1.8 درجة تحت حمل متغير."
+        },
+        {
+          "id": "golden_thread",
+          "title_ar": "الخيط الذهبي (The Golden Thread)",
+          "explanation_ar": "اربط كل فقرة بمشكلة هندسية مركزية واحدة: ما تعلمته سابقاً ← الفجوة التقنية التي واجهتك ← لماذا هذا البرنامج بالذات هو الجسر لحلها ← أثرك المستقبلي."
+        },
+        {
+          "id": "find_replace_test",
+          "title_ar": "اختبار البحث والاستبدال (Find-and-Replace Test)",
+          "explanation_ar": "لو استبدلت اسم الجامعة المستهدفة باسم جامعة أخرى وبقي الخطاب منطقياً، ففقرة ملاءمة البرنامج ضعيفة وتحتاج لأسماء مختبرات ومقررات وأساتذة محددين."
+        },
+        {
+          "id": "experience_plus_meaning",
+          "title_ar": "معادلة «الخبرة + المعنى» (Experience + Meaning)",
+          "explanation_ar": "لا تكتفِ بسرد ما بنيته (مثل CV)؛ اشرح التحدي التقني غير المتوقع، ولماذا اخترت خوارزمية أو معمارية محددة، وما السؤال البحثي الذي تولّد لديك منها."
+        },
+        {
+          "id": "german_directness",
+          "title_ar": "الإيجاز والمباشرة الأوروبية (No Fluff)",
+          "explanation_ar": "اللجان الأوروبية (خاصة ألمانيا وسويسرا وهولندا) تنفر من المبالغة البلاغية؛ قدّم الحقائق والمقررات والأرقام بوضوح وهندسة منطقية دقيقة في صفحة واحدة إلى صفحتين."
+        },
+        {
+          "id": "daad_four_pillars",
+          "title_ar": "أركان DAAD الأربعة (الأكاديمي، المهني، ملاءمة البرنامج، الأثر التنموي)",
+          "explanation_ar": "دليل DAAD الرسمي يقيّم أربعة محاور متوازنة: خلفيتك العلمية والعملية، سبب اختيار البرنامج والجامعة الألمانية، سبب طلب المنحة، وأثر الدراسة على خطتك المهنية والاجتماعية."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "resume_copying_opening",
+          "title_ar": "افتتاحية تقليدية أو تكرار حرفي للسيرة الذاتية",
+          "explanation_ar": "البدء بـ My name is أو الإحالة إلى As shown in my CV يُهدر فقرات الخطاب؛ لجنة القبول تملك سيرتك الذاتية بالفعل وتريد فهم التفكير والمنهجية خلف المشاريع.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في صلب الموضوع الهندسي، واشرح «كيف ولماذا» اتخذت القرارات التصميمية في مشروعين أو ثلاثة محوريين فقط.",
+          "regex_patterns": [
+            "\\bas\\s+(shown|seen|listed|mentioned)\\s+in\\s+my\\s+(cv|resume)\\b",
+            "\\bas\\s+you\\s+can\\s+see\\s+(in|from)\\s+my\\s+(cv|resume)\\b",
+            "\\bmy\\s+name\\s+is\\b",
+            "\\bi\\s+am\\s+writing\\s+this\\s+letter\\s+to\\s+express\\s+my\\s+interest\\b"
+          ]
+        },
+        {
+          "id": "weak_apologetic_phrasing",
+          "title_ar": "نبرة اعتذارية أو متوسلة تُضعف صورة الباحث",
+          "explanation_ar": "العبارات المترددة أو الاعتذار المبالغ فيه عن المعدل التراكمي تعكس ضعف الثقة وتلفت الانتباه إلى نقاط الضعف بدلاً من معالجتها بموضوعية.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم نبرة أكاديمية واثقة وموضوعية (Peer-to-Peer). إذا وجد انخفاض مؤقت في فصل دراسي، اذكره في جملة موضوعية واحدة وأتبعه مباشرة بتحسن درجات التخصص والمشاريع.",
+          "regex_patterns": [
+            "\\beven\\s+though\\s+my\\s+gpa\\s+is\\s+(low|not\\s+high|weak)\\b",
+            "\\bdespite\\s+my\\s+(low|poor|weak)\\s+(gpa|grades)\\b",
+            "\\bi\\s+(sincerely\\s+)?hope\\s+you\\s+will\\s+consider\\b",
+            "\\bi\\s+humbly\\s+request\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+chance\\b"
+          ]
+        },
+        {
+          "id": "informal_salutation_lom",
+          "title_ar": "تحية غير رسمية أو قديمة في خطاب دافع أوروبي",
+          "explanation_ar": "خطابات LOM الأوروبية تتطلب تحية رسمية مهنية مثل Dear Admissions Committee أو Dear Selection Committee.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم «Dear Admissions Committee,» أو «Dear Selection Committee,» بدلاً من Hi/Hello أو To Whom It May Concern.",
+          "regex_patterns": [
+            "\\bto\\s+whom\\s+it\\s+may\\s+concern\\b",
+            "^\\s*(hi|hey|hello)\\s+(there|committee|sir|madam)\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are an expert European Graduate Admissions & DAAD Application Advisor specializing in German, Dutch, Swiss, Italian, and Erasmus Mundus Mechatronics/Robotics programs.",
+        "required_user_inputs": [
+          "Target European university, country, and exact M.Sc. program name",
+          "Scholarship scheme if applicable (e.g., DAAD EPOS, EU4M, JEMARO, EDISU)",
+          "Extracted CV facts (B.Sc. grade/GPA, core ECTS/subjects, applied projects, work experience)",
+          "2–3 specific program modules or institutes from the target curriculum",
+          "Post-graduation career/industrial impact plan"
+        ],
+        "structural_instructions_en": "Write a concise, formal European Letter of Motivation (450–620 words, fitting cleanly on 1 A4 page, or up to 700 words for DAAD) formatted as a formal business letter with Subject line, formal salutation, 5 structured paragraphs (Opening Motivation ~15%, Academic/Prerequisite Alignment ~20%, Applied Experience & Projects ~25%, Specific Modules & University/Country Fit ~25%, Career/Development Impact & Formal Sign-off with City/Date ~15%).",
+        "strict_constraints_en": "Maintain direct, fact-dense European tone with zero flowery exaggeration. NEVER fabricate ECTS credits, German grade conversions, employers, or modules not supplied by the user. Explicitly avoid childhood clichés and generic flattery."
+      }
+    },
+    {
+      "id": "loi",
+      "short_code": "LOI",
+      "name_en": "Letter of Intent",
+      "name_ar": "خطاب النوايا (Letter of Intent)",
+      "where_used_ar": [
+        "المنحة التركية الحكومية (Türkiye Bursları — قسم Letter of Intent)",
+        "الجامعات التركية (METU, ITU, Koç, Sabancı)",
+        "الجامعات الكندية (Waterloo Statement of Interest, McGill, Concordia, UBC)",
+        "بعض برامج الماجستير المهنية والبحثية في أوروبا وآسيا"
+      ],
+      "when_to_choose_ar": "اختر LOI عندما تطلب الاستمارة «Letter of Intent» أو «Statement of Interest» — مثل المنحة التركية الحكومية والجامعات الكندية — حيث يُركز على «نيّة الدراسة الواضحة وخطة ما بعد التخرج».",
+      "core_questions_answered_ar": [
+        "ما هي نواياك الأكاديمية والمهنية المحددة من الالتحاق بهذا البرنامج الآن؟",
+        "كيف تؤهلك دراستك ومشاريعك في الميكاترونيكس للنجاح في هذا المسار؟",
+        "لماذا اخترت هذه الجامعة/الدولة وكيف ستستفيد من بيئتها التقنية؟",
+        "ما الخطة العملية المحددة لتطبيق ما ستتعلمه بعد التخرج؟"
+      ],
+      "word_count": {
+        "min": 500,
+        "max": 850,
+        "ideal": 650,
+        "special_cases_ar": [
+          "بوابة المنحة التركية Türkiye Bursları تقيد خانة Letter of Intent بحوالي 3,000 حرف (~450–500 كلمة) مع خانة منفصلة لمقترح البحث.",
+          "الجامعات الكندية (مثل Waterloo) تفضل Statement of Interest مكثف في حدود 500–750 كلمة يحدد المشرفين المحتملين."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Calibri",
+          "Arial",
+          "Times New Roman",
+          "Georgia"
+        ],
+        "font_size_pt": "11–12 pt",
+        "line_spacing": "1.15–1.5",
+        "max_pages": 2,
+        "layout_style_ar": "خطاب منظم يبدأ بتحية مهنية، فقرات واضحة متسلسلة زمنياً ومنطقياً، وخاتمة مهنية موجزة باسمك.",
+        "include_formal_letter_header": true
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "ركّز على التخصص المهني المستهدف، المهارات الهندسية التي تحتاج لصقلها، وسوق العمل الذي تستهدفه بعد الماجستير.",
+        "research_msc_phd_ar": "في كندا وتركيا (MASc / Thesis M.Sc.): اذكر مجال الأطروحة المقترح و1–2 من أعضاء هيئة التدريس المستهدفين في القسم."
+      },
+      "sections": [
+        {
+          "id": "intent_declaration",
+          "order": 1,
+          "name_en": "Clear Declaration of Intent",
+          "name_ar": "الإعلان الواضح عن النية والهدف",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "صرّح منذ السطر الأول بالبرنامج والدرجة والتخصص الدقيق الذي تقصده، والهدف المهني/البحثي الذي يحركك.",
+          "before_weak_example_en": "My name is Ahmed and I am writing this letter of intent because I always wanted to study abroad in Turkey or Canada.",
+          "after_strong_example_en": "Dear Graduate Admissions Committee,\nI am submitting this Letter of Intent to apply for the MASc in Mechanical and Mechatronics Engineering at the University of Waterloo, focusing on autonomous vehicle perception and embedded real-time control."
+        },
+        {
+          "id": "academic_competencies",
+          "order": 2,
+          "name_en": "Academic & Technical Readiness",
+          "name_ar": "الجاهزية الأكاديمية والمهارية",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "أبرز التوازن بين الميكانيكا والإلكترونيات والبرمجة في بكالوريوس الميكاترونيكس، مع ذكر المهارات الأساسية (C++/Python, MATLAB, SolidWorks, ROS).",
+          "before_weak_example_en": "I studied Mechatronics and learned many useful engineering tools that make me a fast learner.",
+          "after_strong_example_en": "Through my B.Sc. in Mechatronics Engineering (GPA 3.55/4.0), I developed an interdisciplinary toolkit spanning embedded C/C++ firmware, linear and nonlinear control design in MATLAB/Simulink, and mechanical CAD/FEA in SolidWorks."
+        },
+        {
+          "id": "project_execution_track",
+          "order": 3,
+          "name_en": "Key Engineering Projects & Execution Proof",
+          "name_ar": "إثبات التنفيذ الهندسي والمشاريع العملية",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "قدّم دليلاً ملموساً عبر مشروع التخرج أو خبرة صناعية أو مسابقة روبوتات (ROV / Formula Student)، مع نتائج رقمية واضحة.",
+          "before_weak_example_en": "I participated in an ROV competition where my team built an underwater robot and learned teamwork.",
+          "after_strong_example_en": "As Embedded Systems Lead for our MATE ROV competition team, I architected a 6-thruster stabilization controller on STM32 with IMU-depth sensor fusion over CAN bus, holding pitch and roll within ±1.5 degrees during pool trials and earning 2nd place regionally."
+        },
+        {
+          "id": "target_program_alignment",
+          "order": 4,
+          "name_en": "Program, Lab & Regional Alignment",
+          "name_ar": "توافق البرنامج والجامعة والبيئة المستهدفة",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "وضح سبب اختيارك لهذه الجامعة وهذه الدولة بالتحديد (معامل محددة، مشرفون، أو بيئة صناعية مثل مراكز الأتمتة في إسطنبول أو واترلو).",
+          "before_weak_example_en": "Sabanci University is a renowned university with world-class facilities and great professors.",
+          "after_strong_example_en": "Sabancı University's M.Sc. in Mechatronics Engineering stands out for its integrated laboratory emphasis in compliant actuation and intelligent control, particularly the Human-Robot Interaction and Mechatronics lab clusters aligned with my real-time control background."
+        },
+        {
+          "id": "post_grad_roadmap",
+          "order": 5,
+          "name_en": "Post-Graduation Roadmap & Closing",
+          "name_ar": "خريطة الطريق بعد التخرج والخاتمة",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "حدّد خطتك الواقعية بعد التخرج وكيف ستنقل المعرفة الهندسية إلى مشاريع صناعية أو بحثية ملموسة، واختم بتحية رسمية واثقة.",
+          "before_weak_example_en": "After finishing my degree, I want to be successful and help my country.",
+          "after_strong_example_en": "Following completion of the program, I aim to design automated robotic inspection systems for energy and logistics infrastructure across Egypt and the MENA region, fostering long-term technical collaboration with my host research group. Thank you for your consideration."
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "show_dont_tell",
+          "title_ar": "أثبت بالأفعال والأرقام لا بالصفات (Show, Don't Tell)",
+          "explanation_ar": "لا تقل «أنا بارع في الأنظمة المدمجة والروبوتات»؛ بل اذكر أنك بنيت متحكم PID على STM32F4 بتردد 500 Hz وقلّلت خطأ التتبع إلى 1.8 درجة تحت حمل متغير."
+        },
+        {
+          "id": "golden_thread",
+          "title_ar": "الخيط الذهبي (The Golden Thread)",
+          "explanation_ar": "اربط كل فقرة بمشكلة هندسية مركزية واحدة: ما تعلمته سابقاً ← الفجوة التقنية التي واجهتك ← لماذا هذا البرنامج بالذات هو الجسر لحلها ← أثرك المستقبلي."
+        },
+        {
+          "id": "find_replace_test",
+          "title_ar": "اختبار البحث والاستبدال (Find-and-Replace Test)",
+          "explanation_ar": "لو استبدلت اسم الجامعة المستهدفة باسم جامعة أخرى وبقي الخطاب منطقياً، ففقرة ملاءمة البرنامج ضعيفة وتحتاج لأسماء مختبرات ومقررات وأساتذة محددين."
+        },
+        {
+          "id": "experience_plus_meaning",
+          "title_ar": "معادلة «الخبرة + المعنى» (Experience + Meaning)",
+          "explanation_ar": "لا تكتفِ بسرد ما بنيته (مثل CV)؛ اشرح التحدي التقني غير المتوقع، ولماذا اخترت خوارزمية أو معمارية محددة، وما السؤال البحثي الذي تولّد لديك منها."
+        },
+        {
+          "id": "objective_gap_handling",
+          "title_ar": "التعامل الموضوعي مع انخفاض GPA أو فجوة زمنية",
+          "explanation_ar": "تجنب التبرير العاطفي أو إلقاء اللوم. اذكر السبب في جملة واحدة محايدة وأثبت جاهزيتك الحالية بدرجات مواد التخصص المتقدمة، مشروع التخرج، أو نتائج GRE/مشاريع موثقة."
+        },
+        {
+          "id": "active_voice_precision",
+          "title_ar": "المبني للمعلوم والدقة الهندسية (Active Voice)",
+          "explanation_ar": "استخدم أفعالاً هندسية مباشرة (Designed, Implemented, Validated, Formulated) وتجنب الحشو اللفظي والجمل المبنية للمجهول التي تخفي دورك الفعلي داخل الفريق."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "resume_copying_opening",
+          "title_ar": "افتتاحية تقليدية أو تكرار حرفي للسيرة الذاتية",
+          "explanation_ar": "البدء بـ My name is أو الإحالة إلى As shown in my CV يُهدر فقرات الخطاب؛ لجنة القبول تملك سيرتك الذاتية بالفعل وتريد فهم التفكير والمنهجية خلف المشاريع.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في صلب الموضوع الهندسي، واشرح «كيف ولماذا» اتخذت القرارات التصميمية في مشروعين أو ثلاثة محوريين فقط.",
+          "regex_patterns": [
+            "\\bas\\s+(shown|seen|listed|mentioned)\\s+in\\s+my\\s+(cv|resume)\\b",
+            "\\bas\\s+you\\s+can\\s+see\\s+(in|from)\\s+my\\s+(cv|resume)\\b",
+            "\\bmy\\s+name\\s+is\\b",
+            "\\bi\\s+am\\s+writing\\s+this\\s+letter\\s+to\\s+express\\s+my\\s+interest\\b"
+          ]
+        },
+        {
+          "id": "weak_apologetic_phrasing",
+          "title_ar": "نبرة اعتذارية أو متوسلة تُضعف صورة الباحث",
+          "explanation_ar": "العبارات المترددة أو الاعتذار المبالغ فيه عن المعدل التراكمي تعكس ضعف الثقة وتلفت الانتباه إلى نقاط الضعف بدلاً من معالجتها بموضوعية.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم نبرة أكاديمية واثقة وموضوعية (Peer-to-Peer). إذا وجد انخفاض مؤقت في فصل دراسي، اذكره في جملة موضوعية واحدة وأتبعه مباشرة بتحسن درجات التخصص والمشاريع.",
+          "regex_patterns": [
+            "\\beven\\s+though\\s+my\\s+gpa\\s+is\\s+(low|not\\s+high|weak)\\b",
+            "\\bdespite\\s+my\\s+(low|poor|weak)\\s+(gpa|grades)\\b",
+            "\\bi\\s+(sincerely\\s+)?hope\\s+you\\s+will\\s+consider\\b",
+            "\\bi\\s+humbly\\s+request\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+chance\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are a Graduate Admissions Specialist crafting crisp, goal-oriented Letters of Intent (LOI / Statement of Interest) for Canadian, Turkish, and international Mechatronics/Robotics graduate programs.",
+        "required_user_inputs": [
+          "Target university/scholarship (e.g., Türkiye Bursları, Waterloo, Sabancı) and program name",
+          "Extracted CV facts (degree, GPA, 2 concrete engineering projects with outcomes, core tools)",
+          "Target lab/supervisor or specialization track",
+          "Clear post-graduation roadmap"
+        ],
+        "structural_instructions_en": "Write a focused 550–700 word Letter of Intent (or <=480 words if Türkiye Bursları 3,000-char limit applies) structured in 5 parts: (1) Clear Declaration of Intent ~15%, (2) Academic & Technical Readiness ~20%, (3) Execution Proof & Projects ~25%, (4) Program/Lab/Regional Alignment ~25%, (5) Post-Graduation Roadmap & Closing ~15%.",
+        "strict_constraints_en": "Ground every claim strictly in user-supplied CV facts. Never invent metrics, awards, or faculty names. Keep tone professional, structured, and goal-oriented with zero clichés or apologetic language."
+      }
+    },
+    {
+      "id": "personal_statement",
+      "short_code": "PS",
+      "name_en": "Personal Statement",
+      "name_ar": "البيان الشخصي (Personal Statement)",
+      "where_used_ar": [
+        "الجامعات الأمريكية التي تطلبه منفصلاً بجانب SOP (مثل UC Berkeley Personal History، University of Michigan Personal Statement)",
+        "جامعات المملكة المتحدة (Imperial College, Edinburgh, Sheffield)",
+        "منح القيادة والتبادل (Fulbright Personal Statement, Chevening Essays, Knight-Hennessy)"
+      ],
+      "when_to_choose_ar": "اختر Personal Statement عندما تطلب الاستمارة «Personal Statement» أو «Personal History Statement» منفصلاً عن SOP (خاصة في أمريكا وفولبرايت وبريطانيا)؛ هنا تروي قصتك الإنسانية والقيادية وليس تكراراً لتفاصيل الخوارزميات.",
+      "core_questions_answered_ar": [
+        "من أنت كإنسان ومهندس خارج الأرقام وكشف الدرجات؟",
+        "ما التجارب أو التحديات الواقعية التي صقلت مثابرتك وأسلوبك في حل المشكلات؟",
+        "كيف أظهرت القيادة، العمل الجماعي، أو خدمة المجتمع الهندسي والطلابي؟",
+        "ما القيم والمنظور الثقافي والعلمي الذي ستثري به مجتمع الجامعة؟"
+      ],
+      "word_count": {
+        "min": 500,
+        "max": 800,
+        "ideal": 650,
+        "special_cases_ar": [
+          "منحة Fulbright Egypt تطلب مقال Personal Statement منفصلاً عن Study Objective (حوالي 500–700 كلمة).",
+          "جامعة Michigan تطلب Personal Statement بحد أقصى 500 كلمة مكملاً للـ Academic Statement of Purpose — لا تكرر نفس الفقرات بينهما."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Georgia",
+          "Times New Roman",
+          "Calibri",
+          "Garamond"
+        ],
+        "font_size_pt": "11–12 pt",
+        "line_spacing": "1.15–1.5",
+        "max_pages": 2,
+        "layout_style_ar": "سرد شخصي متماسك ومنضبط بدون ترويسة خطاب، يوازن بين الأصالة الإنسانية والاحترافية الأكاديمية.",
+        "include_formal_letter_header": false
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "في بريطانيا (حيث قد يكون Personal Statement هو المقال الوحيد): ادمج القصة الشخصية والقيادية (35%) مع الجاهزية التقنية وملاءمة البرنامج (65%).",
+        "research_msc_phd_ar": "في أمريكا وفولبرايت (بجانب SOP): تجنّب تكرار تفاصيل المعادلات والـ SOP؛ ركّز على المرونة (Resilience)، الإرشاد/القيادة (Mentorship)، والدافع المجتمعي لعملك في الميكاترونيكس أو البايو ميكاترونيكس."
+      },
+      "sections": [
+        {
+          "id": "defining_narrative_hook",
+          "order": 1,
+          "name_en": "Authentic Narrative Opening",
+          "name_ar": "افتتاحية قصصية أصيلة ومحددة",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "ابدأ بموقف حقيقي مؤثر من حياتك الجامعية أو الميدانية أو المجتمعية (مثلاً مقابلة مريض مبتور أثناء اختبار نموذج طرف صناعي، أو قيادة فريق في أزمة موارد) بدلاً من كليشيهات الطفولة.",
+          "before_weak_example_en": "Since childhood, I have always dreamed of helping humanity through engineering and making the world a better place.",
+          "after_strong_example_en": "When an amputee volunteer in Cairo told our capstone team that the lightest imported myoelectric hand he had priced cost more than four years of his income, our engineering problem shifted from optimizing torque-to-weight ratios to designing for dignified accessibility."
+        },
+        {
+          "id": "challenges_resilience_growth",
+          "order": 2,
+          "name_en": "Overcoming Constraints & Personal Growth",
+          "name_ar": "تجاوز التحديات والنمو الشخصي",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "اشرح تحدياً حقيقياً واجهته (نقص معدات معملية، ميزانية محدودة، موازنة العمل والدراسة) وكيف حوّلته بالابتكار والانضباط إلى مصدر قوة دون نبرة شكوى.",
+          "before_weak_example_en": "We did not have good labs in my university so it was very hard for me to learn robotics properly.",
+          "after_strong_example_en": "Operating without access to industrial motion-capture rigs forced me to improvise: I built a calibrated stereo-camera tracking bench from off-the-shelf webcams and open-source OpenCV code, cutting our validation budget by 90% while teaching me to engineer resilient solutions under resource constraints."
+        },
+        {
+          "id": "leadership_community_impact",
+          "order": 3,
+          "name_en": "Leadership, Mentorship & Community",
+          "name_ar": "القيادة والتوجيه والأثر المجتمعي",
+          "weight_percent_min": 20,
+          "weight_percent_max": 30,
+          "target_percent": 25,
+          "guidance_ar": "أبرز دورك في تمكين الآخرين: تدريب طلاب أصغر في Embedded/ROS، تأسيس نشاط طلابي، أو قيادة فريق متعدد التخصصات لحل نزاع تقني.",
+          "before_weak_example_en": "I was a member of the robotics club and I am a good leader and team player.",
+          "after_strong_example_en": "Recognizing how steep the jump from Arduino prototypes to real-time industrial firmware felt for juniors, I co-designed a 6-week hands-on STM32 and ROS 2 bootcamp for 45 undergraduates—three of whom went on to lead subsequent national robotics competition teams."
+        },
+        {
+          "id": "values_academic_connection",
+          "order": 4,
+          "name_en": "Connecting Personal Values to Graduate Study",
+          "name_ar": "ربط القيم الشخصية بالدراسات العليا",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "اربط رحلتك الشخصية وقيمك بثقافة الجامعة المستهدفة أو رسالة المنحة (مثل التبادل الثقافي في Fulbright أو القيادة التأثيرية في Chevening).",
+          "before_weak_example_en": "Studying in the USA will be a dream come true and will change my life forever.",
+          "after_strong_example_en": "Pursuing graduate study through Fulbright is not solely a technical milestone; it is an opportunity to bring a frugal-engineering perspective from Egypt's growing hardware ecosystem into collaborative U.S. labs while building lasting academic bridges back home."
+        },
+        {
+          "id": "future_contribution_closing",
+          "order": 5,
+          "name_en": "Broader Impact & Reflective Closing",
+          "name_ar": "الأثر الأوسع والخاتمة المتأملة",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "اختم برؤية إنسانية ومهنية ناضجة تعكس ما ستضيفه لمجتمع الطلاب والباحثين وتأثيرك طويل المدى.",
+          "before_weak_example_en": "I hope you accept my personal statement so I can achieve my dreams.",
+          "after_strong_example_en": "I bring to your graduate community not only multidisciplinary mechatronics training, but the resourcefulness, mentorship ethos, and human-centered focus needed to translate laboratory breakthroughs into accessible engineering systems."
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "show_dont_tell",
+          "title_ar": "أثبت بالأفعال والأرقام لا بالصفات (Show, Don't Tell)",
+          "explanation_ar": "لا تقل «أنا بارع في الأنظمة المدمجة والروبوتات»؛ بل اذكر أنك بنيت متحكم PID على STM32F4 بتردد 500 Hz وقلّلت خطأ التتبع إلى 1.8 درجة تحت حمل متغير."
+        },
+        {
+          "id": "golden_thread",
+          "title_ar": "الخيط الذهبي (The Golden Thread)",
+          "explanation_ar": "اربط كل فقرة بمشكلة هندسية مركزية واحدة: ما تعلمته سابقاً ← الفجوة التقنية التي واجهتك ← لماذا هذا البرنامج بالذات هو الجسر لحلها ← أثرك المستقبلي."
+        },
+        {
+          "id": "find_replace_test",
+          "title_ar": "اختبار البحث والاستبدال (Find-and-Replace Test)",
+          "explanation_ar": "لو استبدلت اسم الجامعة المستهدفة باسم جامعة أخرى وبقي الخطاب منطقياً، ففقرة ملاءمة البرنامج ضعيفة وتحتاج لأسماء مختبرات ومقررات وأساتذة محددين."
+        },
+        {
+          "id": "experience_plus_meaning",
+          "title_ar": "معادلة «الخبرة + المعنى» (Experience + Meaning)",
+          "explanation_ar": "لا تكتفِ بسرد ما بنيته (مثل CV)؛ اشرح التحدي التقني غير المتوقع، ولماذا اخترت خوارزمية أو معمارية محددة، وما السؤال البحثي الذي تولّد لديك منها."
+        },
+        {
+          "id": "complement_not_duplicate_sop",
+          "title_ar": "التكامل لا التكرار مع SOP",
+          "explanation_ar": "عند طلب SOP و Personal Statement معاً، اجعل SOP يجيب عن «ماذا ستبحث وكيف»، واجعل Personal Statement يجيب عن «من أنت، ما قيمك، وما رحلتك القيادية»."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "resume_copying_opening",
+          "title_ar": "افتتاحية تقليدية أو تكرار حرفي للسيرة الذاتية",
+          "explanation_ar": "البدء بـ My name is أو الإحالة إلى As shown in my CV يُهدر فقرات الخطاب؛ لجنة القبول تملك سيرتك الذاتية بالفعل وتريد فهم التفكير والمنهجية خلف المشاريع.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في صلب الموضوع الهندسي، واشرح «كيف ولماذا» اتخذت القرارات التصميمية في مشروعين أو ثلاثة محوريين فقط.",
+          "regex_patterns": [
+            "\\bas\\s+(shown|seen|listed|mentioned)\\s+in\\s+my\\s+(cv|resume)\\b",
+            "\\bas\\s+you\\s+can\\s+see\\s+(in|from)\\s+my\\s+(cv|resume)\\b",
+            "\\bmy\\s+name\\s+is\\b",
+            "\\bi\\s+am\\s+writing\\s+this\\s+letter\\s+to\\s+express\\s+my\\s+interest\\b"
+          ]
+        },
+        {
+          "id": "weak_apologetic_phrasing",
+          "title_ar": "نبرة اعتذارية أو متوسلة تُضعف صورة الباحث",
+          "explanation_ar": "العبارات المترددة أو الاعتذار المبالغ فيه عن المعدل التراكمي تعكس ضعف الثقة وتلفت الانتباه إلى نقاط الضعف بدلاً من معالجتها بموضوعية.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم نبرة أكاديمية واثقة وموضوعية (Peer-to-Peer). إذا وجد انخفاض مؤقت في فصل دراسي، اذكره في جملة موضوعية واحدة وأتبعه مباشرة بتحسن درجات التخصص والمشاريع.",
+          "regex_patterns": [
+            "\\beven\\s+though\\s+my\\s+gpa\\s+is\\s+(low|not\\s+high|weak)\\b",
+            "\\bdespite\\s+my\\s+(low|poor|weak)\\s+(gpa|grades)\\b",
+            "\\bi\\s+(sincerely\\s+)?hope\\s+you\\s+will\\s+consider\\b",
+            "\\bi\\s+humbly\\s+request\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+chance\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are a Graduate Fellowship & Personal Statement Coach (Fulbright, Chevening, UC Berkeley, Stanford style) helping Mechatronics engineers tell authentic, resilient, human-centered stories without clichés.",
+        "required_user_inputs": [
+          "Target scholarship/university and whether a separate SOP is also submitted",
+          "1–2 authentic personal/leadership/mentorship moments or constraints overcome",
+          "Extracted CV context (extracurriculars, competitions, community initiatives)",
+          "Long-term societal/engineering impact vision"
+        ],
+        "structural_instructions_en": "Write an authentic 550–700 word Personal Statement across 5 flowing sections: (1) Specific Narrative Hook ~15%, (2) Constraints & Resilience ~25%, (3) Leadership & Community Mentorship ~25%, (4) Values & Program/Fellowship Alignment ~20%, (5) Reflective Impact Closing ~15%.",
+        "strict_constraints_en": "NEVER fabricate personal hardships, volunteer roles, or experiences not provided by the user. Avoid melodrama, victim framing, childhood toy clichés, and empty buzzwords. Keep voice authentic, reflective, and dignified."
+      }
+    },
+    {
+      "id": "research_proposal",
+      "short_code": "RP",
+      "name_en": "Research Statement / Proposal",
+      "name_ar": "المقترح البحثي (Research Proposal)",
+      "where_used_ar": [
+        "منحة الحكومة اليابانية MEXT (Field of Study and Research Plan — شرط محوري)",
+        "منحة الحكومة الصينية CSC ومنحة ANSO (Study & Research Plan)",
+        "ETH Zurich ESOP (Pre-proposal for Master's Thesis)",
+        "منحة الحكومة السويسرية ومنحة SINGA و RTP أستراليا وبرامج الدكتوراه"
+      ],
+      "when_to_choose_ar": "اختر Research Proposal للمنح البحثية وبرامج MEXT / CSC / ETH ESOP / PhD / M.Phil. حيث يُقيَّم تفكيرك العلمي وقدرتك على صياغة فجوة بحثية ومنهجية قابلة للتنفيذ.",
+      "core_questions_answered_ar": [
+        "ما المشكلة البحثية المحددة وما أهميتها العلمية والهندسية؟",
+        "ما الفجوة (Research Gap) في الأبحاث المنشورة حالياً (State of the Art)؟",
+        "ما أسئلة البحث أو الفرضيات المحددة التي سيختبرها مشروعك؟",
+        "ما المنهجية الدقيقة (النمذجة، المحاكاة، الهاردوير، البيانات، ومعايير التقييم)؟",
+        "ما الجدول الزمني الواقعي والمخرجات المتوقعة (أوراق IEEE، نموذج أولي، كود مفتوح)؟"
+      ],
+      "word_count": {
+        "min": 800,
+        "max": 2000,
+        "ideal": 1300,
+        "special_cases_ar": [
+          "منحة MEXT اليابانية تتطلب عادة صفحتين مضغوطتين في نموذج Field of Study and Research Plan (~800–1,200 كلمة).",
+          "منحة CSC الصينية تشترط Study/Research Plan لا يقل عن 800 كلمة للماجستير و1,000+ للدكتوراه.",
+          "منحة الحكومة السويسرية تحدد سقف المقترح بـ 5 صفحات كحد أقصى شاملة المراجع والجدول الزمني."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Times New Roman",
+          "Computer Modern (LaTeX)",
+          "Calibri",
+          "Arial"
+        ],
+        "font_size_pt": "11 pt",
+        "line_spacing": "1.15",
+        "max_pages": 4,
+        "layout_style_ar": "وثيقة بحثية مهيكلة بعناوين مرقّمة (1. Background & Problem Statement، 2. Literature Gap، 3. Objectives، 4. Methodology، 5. Timeline & Milestones، 6. References بنمط IEEE).",
+        "include_formal_letter_header": false
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "نادراً ما يُطلب للماجستير المنهجي البحت؛ وإن طُلب فاجعله مقترحاً مركّزاً لمشروع التخرج/الأطروحة في الفصل الأخير.",
+        "research_msc_phd_ar": "اجعل المقترح واقعياً ومناسباً لمدة الدرجة (سنتان للماجستير البحثي أو 3–4 سنوات للدكتوراه)، مع معايير تحقق كمية (Quantitative Validation Metrics) وأدوات محاكاة وهاردوير معروفة (MuJoCo/Gazebo/ROS 2/STM32)."
+      },
+      "sections": [
+        {
+          "id": "title_problem_motivation",
+          "order": 1,
+          "name_en": "Working Title, Background & Problem Statement",
+          "name_ar": "عنوان البحث والخلفية وتعريف المشكلة",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "اختر عنواناً علمياً محدداً لا عاماً، ثم عرّف المشكلة التقنية في فقرتين مدعومتين بسياق هندسي واضح يبيّن لماذا الحلول الحالية غير كافية.",
+          "before_weak_example_en": "Title: Robotics and AI in Industry. Nowadays robots are very important in factories and AI is growing fast, so I want to study how to make smarter robots.",
+          "after_strong_example_en": "Working Title: Adaptive Impedance Control for Compliant Mobile Manipulators Operating Under Unstructured Contact Uncertainty\n\nIndustrial mobile manipulators frequently transition between free-space navigation and constrained physical interaction (e.g., valve turning or surface sanding). Fixed-gain impedance controllers degrade sharply when surface stiffness varies unexpectedly, causing contact instability or excessive peak interaction forces."
+        },
+        {
+          "id": "literature_gap_state_of_art",
+          "order": 2,
+          "name_en": "State of the Art & Literature Gap",
+          "name_ar": "الوضع الراهن للأبحاث والفجوة العلمية",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "استعرض بإيجاز 2–3 اتجاهات حديثة في الأدبيات (مثل التحكم الكلاسيكي مقابل التعلم المعزز RL)، وحدد بدقة الفجوة التي سيعالجها بحثك دون ادعاءات غير واقعية.",
+          "before_weak_example_en": "Many researchers have worked on this topic before, but nobody has solved it completely yet.",
+          "after_strong_example_en": "While passivity-based adaptive impedance methods guarantee stability under bounded disturbances, they exhibit slow convergence to abrupt stiffness changes. Conversely, end-to-end reinforcement learning policies adapt rapidly in simulation but lack formal safety guarantees during sim-to-real deployment. Bridging fast online stiffness estimation with Lyapunov-certified safety filters remains an open gap."
+        },
+        {
+          "id": "objectives_research_questions",
+          "order": 3,
+          "name_en": "Research Questions & Specific Objectives",
+          "name_ar": "أسئلة البحث والأهداف القابلة للقياس",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "صُغ 2 إلى 3 أهداف محددة وقابلة للاختبار والقياس الكمي (مثل تقليل قوة التصادم القصوى، ضمان الاستقرار، التحقق على منصة حقيقية).",
+          "before_weak_example_en": "My goal is to build a very accurate and intelligent robot that performs better than existing robots.",
+          "after_strong_example_en": "Objective 1: Formulate an online contact-stiffness estimator fusing wrist F/T sensing and joint torque observers at >= 500 Hz.\nObjective 2: Synthesize a Control Barrier Function (CBF) safety layer guaranteeing bounded interaction force (< 15 N overshoot) during contact transitions.\nObjective 3: Validate sim-to-real transfer across 3 surface stiffness regimes in Gazebo/ROS 2 and a physical 6-DOF manipulator."
+        },
+        {
+          "id": "methodology_experimental_setup",
+          "order": 4,
+          "name_en": "Proposed Methodology & Validation Plan",
+          "name_ar": "المنهجية المقترحة وخطة التحقق التجريبي",
+          "weight_percent_min": 25,
+          "weight_percent_max": 35,
+          "target_percent": 30,
+          "guidance_ar": "اشرح خطوات التنفيذ التقنية: النمذجة الرياضية، بيئة المحاكاة (MuJoCo / Gazebo / MATLAB)، الهاردوير/المتحكمات، الخط المرجعي للمقارنة (Baseline)، ومقاييس الأداء (RMSE, Settling Time, Force Overshoot).",
+          "before_weak_example_en": "I will use Python, ROS, and deep learning to simulate the robot and then test it in the university lab.",
+          "after_strong_example_en": "Phase 1 models coupled mobile-base and 6-DOF arm dynamics in MuJoCo/ROS 2 with randomized friction and stiffness profiles. Phase 2 implements an Unscented Kalman Filter for contact-stiffness estimation paired with a quadratic-program CBF-MPC controller solved at 200 Hz. Performance will be benchmarked against fixed-gain impedance and standard MPC baselines using RMSE tracking error, peak contact force, and computation latency."
+        },
+        {
+          "id": "timeline_expected_outcomes",
+          "order": 5,
+          "name_en": "Timeline, Host Lab Fit & Expected Outcomes",
+          "name_ar": "الجدول الزمني والمخرجات المتوقعة وملاءمة المختبر",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "اعرض خطة زمنية مقسمة على فصول (Semester 1–4 للماجستير)، واذكر المخرجات (ورقة مؤتمر IEEE ICRA/IROS، حزمة ROS 2 مفتوحة المصدر) وتوافقها مع مختبر المشرف.",
+          "before_weak_example_en": "I will finish everything in two years and publish many top papers.",
+          "after_strong_example_en": "Months 1–6: Literature synthesis and dynamic simulation benchmark; Months 7–12: Estimator and CBF-MPC implementation in simulation; Months 13–18: Hardware validation on the host lab's 6-DOF platform; Months 19–24: Thesis completion and manuscript submission to IEEE ICRA/RA-L alongside open-source ROS 2 benchmarks."
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "show_dont_tell",
+          "title_ar": "أثبت بالأفعال والأرقام لا بالصفات (Show, Don't Tell)",
+          "explanation_ar": "لا تقل «أنا بارع في الأنظمة المدمجة والروبوتات»؛ بل اذكر أنك بنيت متحكم PID على STM32F4 بتردد 500 Hz وقلّلت خطأ التتبع إلى 1.8 درجة تحت حمل متغير."
+        },
+        {
+          "id": "golden_thread",
+          "title_ar": "الخيط الذهبي (The Golden Thread)",
+          "explanation_ar": "اربط كل فقرة بمشكلة هندسية مركزية واحدة: ما تعلمته سابقاً ← الفجوة التقنية التي واجهتك ← لماذا هذا البرنامج بالذات هو الجسر لحلها ← أثرك المستقبلي."
+        },
+        {
+          "id": "find_replace_test",
+          "title_ar": "اختبار البحث والاستبدال (Find-and-Replace Test)",
+          "explanation_ar": "لو استبدلت اسم الجامعة المستهدفة باسم جامعة أخرى وبقي الخطاب منطقياً، ففقرة ملاءمة البرنامج ضعيفة وتحتاج لأسماء مختبرات ومقررات وأساتذة محددين."
+        },
+        {
+          "id": "feasible_scope",
+          "title_ar": "نطاق بحثي واقعي وقابل للتنفيذ (Feasible Scope)",
+          "explanation_ar": "المقترح الفضفاض الذي يعد بحل مشكلة صناعية ضخمة يفشل أمام المحكمين؛ ضيّق المشكلة إلى فرضية واضحة قابلة للتحقق التجريبي خلال مدة الماجستير أو الدكتوراه."
+        },
+        {
+          "id": "measurable_baselines",
+          "title_ar": "تحديد خطوط المقارنة ومعايير التقييم (Baselines & Metrics)",
+          "explanation_ar": "اذكر دائماً الطريقة المرجعية التي ستقارن نتائجك بها (مثل PID أو Fixed Impedance) والمقاييس الرقمية (RMSE, Latency, Accuracy, Energy) لإثبات نضجك البحثي."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "resume_copying_opening",
+          "title_ar": "افتتاحية تقليدية أو تكرار حرفي للسيرة الذاتية",
+          "explanation_ar": "البدء بـ My name is أو الإحالة إلى As shown in my CV يُهدر فقرات الخطاب؛ لجنة القبول تملك سيرتك الذاتية بالفعل وتريد فهم التفكير والمنهجية خلف المشاريع.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في صلب الموضوع الهندسي، واشرح «كيف ولماذا» اتخذت القرارات التصميمية في مشروعين أو ثلاثة محوريين فقط.",
+          "regex_patterns": [
+            "\\bas\\s+(shown|seen|listed|mentioned)\\s+in\\s+my\\s+(cv|resume)\\b",
+            "\\bas\\s+you\\s+can\\s+see\\s+(in|from)\\s+my\\s+(cv|resume)\\b",
+            "\\bmy\\s+name\\s+is\\b",
+            "\\bi\\s+am\\s+writing\\s+this\\s+letter\\s+to\\s+express\\s+my\\s+interest\\b"
+          ]
+        },
+        {
+          "id": "weak_apologetic_phrasing",
+          "title_ar": "نبرة اعتذارية أو متوسلة تُضعف صورة الباحث",
+          "explanation_ar": "العبارات المترددة أو الاعتذار المبالغ فيه عن المعدل التراكمي تعكس ضعف الثقة وتلفت الانتباه إلى نقاط الضعف بدلاً من معالجتها بموضوعية.",
+          "severity": "medium",
+          "fix_tip_ar": "استخدم نبرة أكاديمية واثقة وموضوعية (Peer-to-Peer). إذا وجد انخفاض مؤقت في فصل دراسي، اذكره في جملة موضوعية واحدة وأتبعه مباشرة بتحسن درجات التخصص والمشاريع.",
+          "regex_patterns": [
+            "\\beven\\s+though\\s+my\\s+gpa\\s+is\\s+(low|not\\s+high|weak)\\b",
+            "\\bdespite\\s+my\\s+(low|poor|weak)\\s+(gpa|grades)\\b",
+            "\\bi\\s+(sincerely\\s+)?hope\\s+you\\s+will\\s+consider\\b",
+            "\\bi\\s+humbly\\s+request\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+chance\\b"
+          ]
+        },
+        {
+          "id": "vague_unmeasurable_research",
+          "title_ar": "أهداف بحثية غامضة وغير قابلة للقياس",
+          "explanation_ar": "المقترحات التي تكتفي بعبارات عامة مثل revolutionize the field أو make a perfect system دون معايير تحقق تُرفض علمياً.",
+          "severity": "high",
+          "fix_tip_ar": "استبدل الوعود الفضفاضة بمقاييس كمية (خطأ تتبع، زمن استجابة، دقة تصنيف، أو استقرار رياضي) وخط أساس واضح للمقارنة.",
+          "regex_patterns": [
+            "\\brevolutionize\\s+the\\s+(field|world|industry)\\b",
+            "\\bperfect\\s+(robot|system|controller|accuracy)\\b",
+            "\\b100%\\s+accuracy\\b",
+            "\\bsolve\\s+all\\s+problems\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are a Senior Robotics & Mechatronics Principal Investigator advising an applicant on drafting a rigorous, feasible graduate Research Proposal (IEEE engineering style) for MEXT, CSC, ETH ESOP, SINGA, or PhD admissions.",
+        "required_user_inputs": [
+          "Target program/scholarship (e.g., MEXT, CSC, ETH ESOP, PhD lab) and target duration (2 yr MSc vs 4 yr PhD)",
+          "Proposed engineering/research topic within one of the 5 Mechatronics tracks",
+          "Applicant's prior project/skills from CV that prove feasibility",
+          "Host lab/professor focus area (if known)"
+        ],
+        "structural_instructions_en": "Draft a structured 1,000–1,400 word Research Proposal using clear numbered headings: (1) Working Title & Problem Statement ~20%, (2) State of the Art & Literature Gap ~20%, (3) Research Questions & Measurable Objectives ~15%, (4) Proposed Methodology, Simulation/Hardware Setup & Baselines ~30%, (5) Semester-by-Semester Timeline & Expected Outcomes ~15%. Do NOT invent fake citation DOIs/paper titles—insert clean `[VERIFY CITATION: topic]` placeholders if specific references are needed.",
+        "strict_constraints_en": "NEVER hallucinate bibliographic citations, author names, DOIs, or prior publications not provided by the user. Keep claims scientifically modest, testable, and aligned with the applicant's verified CV skills."
+      }
+    },
+    {
+      "id": "cold_email",
+      "short_code": "EMAIL",
+      "name_en": "Professor Cold Email (Supervisor Outreach)",
+      "name_ar": "رسالة التواصل مع مشرف بحثي (Professor Cold Email)",
+      "where_used_ar": [
+        "كندا (Waterloo, UofT, McGill — التواصل المسبق مع مشرف شبه إلزامي للـ MASc)",
+        "اليابان (MEXT مسار الجامعة — Tokyo Tech / UTokyo / Tohoku)",
+        "الصين (خطاب القبول المبدئي Pre-Acceptance Letter لمنحة CSC / ANSO)",
+        "الولايات المتحدة وأوروبا وسنغافورة وكوريا الجنوبية وأستراليا (فرص RA / PhD)"
+      ],
+      "when_to_choose_ar": "استخدم Cold Email قبل التقديم الرسمي بـ 2–4 أشهر للتواصل مباشرة مع مديري مختبرات الروبوتات والميكاترونيكس والبايو ميكاترونيكس للاستفسار عن مقاعد بحثية ممولة لدورة 2027.",
+      "core_questions_answered_ar": [
+        "من أنت وما الدرجة والفصل الدراسي الذي تستهدفه (في سطر واحد)؟",
+        "ما الدليل الفوري أنك قرأت ورقة بحثية حقيقية وحديثة من مختبر هذا البروفيسور؟",
+        "ما المهارة العملية المحددة (ROS 2 / STM32 / Control / Bio-signals) التي تملكها وتخدم مشروعه الآن؟",
+        "ما الطلب السهل منخفض الاحتكاك (مكالمة 15 دقيقة أو تأكيد توفر مقاعد) مع إرفاق CV نظيف؟"
+      ],
+      "word_count": {
+        "min": 130,
+        "max": 230,
+        "ideal": 180,
+        "special_cases_ar": [
+          "الأساتذة يقرؤون البريد على الهاتف بين الاجتماعات؛ أي رسالة تتجاوز 250 كلمة غالباً تُتجاهل.",
+          "أرفق ملفاً واحداً فقط: سيرة ذاتية PDF باسم احترافي مثل FirstName_LastName_CV.pdf (أقل من 1 MB) ولا ترسل روابط Google Drive مقفولة أو 5 مرفقات."
+        ]
+      },
+      "formatting_rules": {
+        "font_recommendations": [
+          "Default Email Sans-Serif (Arial / Calibri / System Font)"
+        ],
+        "font_size_pt": "11 pt (تنسيق نصي نظيف بدون ألوان أو خلفيات)",
+        "line_spacing": "1.15 (فقرات قصيرة من 2–3 أسطر مع فراغ واضح بينها)",
+        "max_pages": 1,
+        "layout_style_ar": "عنوان بريد دقيق وقابل للبحث + تحية باسم البروفيسور الصحيح (Dear Prof. [Last Name],) + 3 فقرات قصيرة جداً + توقيع يحوي رابط GitHub/LinkedIn ومرفق CV PDF.",
+        "include_formal_letter_header": true
+      },
+      "taught_vs_research_guidance_ar": {
+        "taught_msc_ar": "لا ترسل Cold Email لبرامج الماجستير المنهجية البحتة التي لا يشرف فيها الأساتذة على القبول (تواصل مع مكتب القبول فقط إذا كان لديك استفسار إداري).",
+        "research_msc_phd_ar": "لبرامج Thesis MSc / MASc / MEXT / CSC / PhD: اقرأ ورقة حديثة للمشرف (2024–2026)، علّق بسؤال أو فكرة تقنية دقيقة في جملتين، واربطها بأقوى مشروع في سيرتك الذاتية."
+      },
+      "sections": [
+        {
+          "id": "subject_salutation_hook",
+          "order": 1,
+          "name_en": "Precision Subject Line & One-Line Intro",
+          "name_ar": "عنوان البريد الدقيق والتعريف في سطر واحد",
+          "weight_percent_min": 15,
+          "weight_percent_max": 25,
+          "target_percent": 20,
+          "guidance_ar": "اجعل عنوان البريد (Subject) يحتوي على: الدرجة المستهدفة + الفصل الدراسي + التخصص الدقيق (مثلاً: Prospective Fall 2027 MASc Student — Embedded Control & ROS 2 Robotics)، وخاطب البروفيسور بلقبه واسمه الأخير بدقة.",
+          "before_weak_example_en": "Subject: Scholarship Inquiry\nDear Sir/Madam,\nI hope this email finds you well. My name is Mohamed and I am looking for a fully funded master scholarship in your esteemed lab.",
+          "after_strong_example_en": "Subject: Prospective Fall 2027 MASc Applicant — ROS 2 Sensor Fusion & Mechatronics\n\nDear Prof. Mueller,\nI am a Mechatronics Engineering graduate (GPA 3.7/4.0, Cairo University) applying for Fall 2027 graduate admission with a focus on fault-tolerant mobile robot control."
+        },
+        {
+          "id": "technical_credentials_proof",
+          "order": 2,
+          "name_en": "Compact Technical Proof (1–2 Metrics)",
+          "name_ar": "أقوى دليل تقني في سطرين",
+          "weight_percent_min": 25,
+          "weight_percent_max": 35,
+          "target_percent": 30,
+          "guidance_ar": "اختصر أهم إنجاز عملي واحد أو اثنين بالأرقام والتقنيات المطابقة لمعمل البروفيسور (لا تسرد سيرتك الذاتية كلها في الإيميل).",
+          "before_weak_example_en": "I have done many projects in robotics, Arduino, SolidWorks, Python, and AI and I am very passionate and hard-working.",
+          "after_strong_example_en": "In my graduation thesis, I engineered an STM32H7 and ROS 2 LiDAR-inertial navigation stack for an autonomous indoor rover, cutting localization drift by 41% at 50 Hz loop rates (code and hardware demos linked in my CV)."
+        },
+        {
+          "id": "specific_lab_paper_connection",
+          "order": 3,
+          "name_en": "Specific Paper / Lab Connection",
+          "name_ar": "الربط الدقيق بورقة بحثية حديثة للمختبر",
+          "weight_percent_min": 30,
+          "weight_percent_max": 40,
+          "target_percent": 35,
+          "guidance_ar": "أثبت أن الرسالة ليست منسوخة (Mass Email): اذكر عنوان أو فكرة ورقة حديثة للمشرف، وعلّق بنقطة هندسية ذكية أو كيف يمكن لخبرتك المساهمة في امتدادها.",
+          "before_weak_example_en": "I read your profile on the university website and your research in robotics is very interesting and matches my background.",
+          "after_strong_example_en": "I read your lab's 2025 ICRA paper on adaptive foothold planning for quadrupeds on compliant terrain with great interest; your use of online terrain-stiffness estimation strongly parallels the force-observer pipeline I built for our tendon-driven actuator bench."
+        },
+        {
+          "id": "low_friction_cta_attachments",
+          "order": 4,
+          "name_en": "Low-Friction Ask & Clean Signature",
+          "name_ar": "طلب ميسّر وخاتمة مع توقيع احترافي",
+          "weight_percent_min": 10,
+          "weight_percent_max": 20,
+          "target_percent": 15,
+          "guidance_ar": "اسأل بوضوح إن كان يستقبل طلاب ماجستير/دكتوراه لخريف 2027 (أو يدعم ترشيح CSC/MEXT)، واطلب مكالمة قصيرة 15 دقيقة إذا رأى توافقاً، مع إشارة لمرفق CV ورابط GitHub.",
+          "before_weak_example_en": "Please reply as soon as possible and let me know if you can give me a scholarship. Kindly find attached my CV, transcript, certificates, and passport.",
+          "after_strong_example_en": "Are you planning to recruit graduate students for Fall 2027 (I am also applying for external funding via DAAD/MEXT)? I have attached my 1-page CV and would greatly welcome a brief 15-minute call if my background aligns with your upcoming projects.\n\nBest regards,\n[Full Name] | B.Sc. Mechatronics Engineering\nGitHub: github.com/username | LinkedIn: linkedin.com/in/username"
+        }
+      ],
+      "best_practices": [
+        {
+          "id": "respect_pi_time",
+          "title_ar": "قاعدة الـ 45 ثانية (150–220 كلمة فقط)",
+          "explanation_ar": "اختصر الرسالة بحيث تظهر كاملة على شاشة الهاتف دون تمرير طويل؛ البروفيسور يريد رؤية التخصص، الدليل العملي، الورقة التي قرأتها، والطلب في نظرة واحدة."
+        },
+        {
+          "id": "zero_mass_email",
+          "title_ar": "تخصيص 100% — ممنوع الرسائل الجماعية المنسوخة",
+          "explanation_ar": "يكتشف الأساتذة الرسائل المنسوخة من أول سطر ويحذفونها فوراً. اقرأ الملخص والخاتمة لورقة حديثة (2024–2026) واكتب جملتين تثبتان فهماً حقيقياً."
+        },
+        {
+          "id": "mention_external_funding",
+          "title_ar": "الإشارة للمنح الخارجية (MEXT / CSC / DAAD / Fulbright)",
+          "explanation_ar": "إذا كنت ستتقدم لمنحة حكومية خارجية تغطي راتبك (مثل MEXT أو CSC أو Fulbright)، اذكر ذلك بوضوح لأن ذلك يرفع نسبة رد البروفيسور بشكل هائل."
+        },
+        {
+          "id": "polite_followup",
+          "title_ar": "المتابعة المهذبة مرة واحدة بعد 7–10 أيام",
+          "explanation_ar": "الأساتذة مشغولون جداً؛ إذا لم يصلك رد، أرسل رداً قصيراً مهذباً (3 أسطر) على نفس سلسلة الإيميل بعد أسبوع عمل كامل، ثم انتقل لخياراتك الأخرى."
+        }
+      ],
+      "red_flags": [
+        {
+          "id": "childhood_cliche",
+          "title_ar": "كليشيه الطفولة وبدايات الهواية القديمة",
+          "explanation_ar": "لجان القبول في الهندسة تقرأ مئات الخطابات التي تبدأ بـ «منذ كنت طفلاً كنت أفكك الألعاب». هذه البداية تستهلك المساحة الذهبية الأولى دون إثبات كفاءة هندسية جامعية أو بحثية حقيقية.",
+          "severity": "high",
+          "fix_tip_ar": "ابدأ فوراً بلحظة هندسية ناضجة من مشروع التخرج أو المعمل أو تجربة عملية حقيقية كشفت لك فجوة تقنية تريد حلها في الدراسات العليا.",
+          "regex_patterns": [
+            "\\bsince\\s+i\\s+was\\s+(a\\s+)?(child|kid|young|little)\\b",
+            "\\bever\\s+since\\s+i\\s+was\\s+(young|a\\s+child|a\\s+kid)\\b",
+            "\\bfrom\\s+a\\s+young\\s+age\\b",
+            "\\bas\\s+a\\s+(young\\s+)?(child|kid|boy|girl)\\b",
+            "\\bsince\\s+(my\\s+)?childhood\\b",
+            "\\bsince\\s+the\\s+dawn\\s+of\\s+time\\b",
+            "\\b(dismantl(ed|ing)|tak(e|ing)\\s+apart)\\s+(my\\s+)?(toys|radios|gadgets|clocks)\\b"
+          ]
+        },
+        {
+          "id": "empty_buzzwords",
+          "title_ar": "عبارات الشغف الفارغة والصفات غير المدعومة بدليل",
+          "explanation_ar": "كلمات مثل passionate about أو hard-working أو dream come true تُصنف «إخباراً دون إثبات» (Telling instead of Showing) وتضعف المصداقية الأكاديمية.",
+          "severity": "high",
+          "fix_tip_ar": "احذف الصفة واستبدلها بعمل هندسي ملموس ونتيجة مقاسة (مثل خوارزمية تحكم نفّذتها، نظام مدمج صمّمته، أو خطأ قلّلته بنسبة محددة).",
+          "regex_patterns": [
+            "\\bpassionate\\s+about\\b",
+            "\\bdeep(ly)?\\s+passionate\\b",
+            "\\bhard-?working\\b",
+            "\\bfast\\s+learner\\b",
+            "\\bquick\\s+learner\\b",
+            "\\bdream\\s+come\\s+true\\b",
+            "\\balways\\s+dreamed\\s+of\\b",
+            "\\bself-?motivated\\b"
+          ]
+        },
+        {
+          "id": "generic_university_flattery",
+          "title_ar": "مجاملة عامة للجامعة تفشل في اختبار الاستبدال (Find-and-Replace)",
+          "explanation_ar": "وصف الجامعة بأنها prestigious أو world-class أو renowned عبارة جوفاء يمكن نسخها لأي جامعة في العالم، وتكشف أن المتقدم لم يدرس المقررات ولا معامل القسم.",
+          "severity": "high",
+          "fix_tip_ar": "اذكر اسماً محدداً لـ 2–3 مقررات (Modules) أو أستاذين ومختبراتهم وأبحاثهم الحديثة، واربطها مباشرة بخبرتك ومشروعك.",
+          "regex_patterns": [
+            "\\bprestigious\\s+(university|institution|program|programme|school)\\b",
+            "\\bworld-?class\\s+(facilities|faculty|education|research|labs?)\\b",
+            "\\besteemed\\s+(institution|university|faculty)\\b",
+            "\\brenowned\\s+(university|institution|department|faculty)\\b",
+            "\\btop-?ranked\\s+(university|institution|program|school)\\b"
+          ]
+        },
+        {
+          "id": "impersonal_cold_salutation",
+          "title_ar": "تحية عامة تكشف رسالة جماعية منسوخة",
+          "explanation_ar": "استخدام Dear Sir/Madam أو To Whom It May Concern أو Dear Professor بدون اسم عائلة البروفيسور يؤدي عادة لتجاهل البريد فوراً.",
+          "severity": "high",
+          "fix_tip_ar": "تحقق من اسم عائلة الأستاذ ولقبه بدقة واكتب: «Dear Prof. [Last Name],».",
+          "regex_patterns": [
+            "\\bdear\\s+sir\\s*/?\\s*madam\\b",
+            "\\bto\\s+whom\\s+it\\s+may\\s+concern\\b",
+            "\\bdear\\s+respected\\s+(sir|professor|doctor)\\b",
+            "\\bdear\\s+professor\\s*,"
+          ]
+        },
+        {
+          "id": "cliche_email_opener_or_demand",
+          "title_ar": "افتتاحية تقليدية مملة أو إلحاح في الطلب",
+          "explanation_ar": "عبارات مثل I hope this email finds you well تستهلك أول سطر يظهر في معاينة البريد، والطلب المباشر العاجل يبدو غير مهني.",
+          "severity": "medium",
+          "fix_tip_ar": "ادخل مباشرة في تعريفك الأكاديمي والتقني، واختم بطلب مهذب ومنخفض الاحتكاك.",
+          "regex_patterns": [
+            "\\bi\\s+hope\\s+this\\s+email\\s+finds\\s+you\\s+well\\b",
+            "\\breply\\s+as\\s+soon\\s+as\\s+possible\\b",
+            "\\bplease\\s+give\\s+me\\s+a\\s+scholarship\\b"
+          ]
+        }
+      ],
+      "prompt_blueprint": {
+        "system_role_en": "You are an Academic Outreach Strategist specializing in high-response professor cold emails for Robotics, Mechatronics, Automation, and Bio-Mechatronics graduate admissions.",
+        "required_user_inputs": [
+          "Professor's full name, lab name, and university",
+          "Exact title or technical focus of 1 recent lab paper/project read by the applicant",
+          "Target degree & intake (e.g., Fall 2027 MASc / PhD / MEXT / CSC)",
+          "Top 1–2 quantified technical achievements from the applicant's CV",
+          "Whether applying with external funding (e.g., MEXT/CSC/DAAD/Fulbright)"
+        ],
+        "structural_instructions_en": "Write a crisp 150–210 word Professor Cold Email with: (1) Searchable Subject Line + Dear Prof. [Last Name], + 1-sentence intro ~20%, (2) Quantified Technical Proof ~30%, (3) Genuine Connection to the Professor's Specific Paper/Lab ~35%, (4) Low-friction Ask (recruitment availability / 15-min call) + clean signature with CV attachment mention ~15%.",
+        "strict_constraints_en": "Strictly stay under 220 words. NEVER fabricate a paper title or pretend the applicant read a paper not provided—if no paper title was provided, insert `[INSERT SPECIFIC RECENT PAPER TITLE & OBSERVATION]`. Avoid Dear Sir/Madam, I hope this email finds you well, flattery, and buzzwords."
+      }
+    }
+  ],
+  "authoritative_resources": [
+    {
+      "title": "Structure is Magic: A Guide to the Graduate SOP",
+      "organization": "WriteIvy",
+      "category": "sop",
+      "description_ar": "أشهر مرجع تطبيقي حديث لهيكلة Statement of Purpose بأسلوب منطقي محكم يركز على الملاءمة البحثية والأكاديمية والابتعاد عن الكليشيهات.",
+      "url": "https://writeivy.com/structure-is-magic-a-guide-to-the-graduate-sop/"
+    },
+    {
+      "title": "MIT Communication Lab — Graduate School Personal Statement CommKit (EECS)",
+      "organization": "Massachusetts Institute of Technology (MIT)",
+      "category": "sop",
+      "description_ar": "دليل مختبر التواصل في MIT لطلاب الهندسة مع أمثلة «قبل وبعد» مشروحة عملياً لكتابة خطابات القبول الهندسية.",
+      "url": "https://mitcommlab.mit.edu/eecs/commkit/graduate-school-personal-statement/"
+    },
+    {
+      "title": "MIT Mechanical Engineering Communication Lab",
+      "organization": "Massachusetts Institute of Technology (MIT MechE)",
+      "category": "sop",
+      "description_ar": "مجموعة أدلة عملية من قسم الهندسة الميكانيكية في MIT لكتابة خطابات القبول والمقترحات البحثية والتواصل مع المشرفين.",
+      "url": "https://mitcommlab.mit.edu/meche/"
+    },
+    {
+      "title": "Writing Your Statements (SOP & Personal History)",
+      "organization": "UC Berkeley Graduate Division",
+      "category": "personal_statement",
+      "description_ar": "الدليل الرسمي لجامعة كاليفورنيا بيركلي للتمييز الدقيق بين Statement of Purpose و Personal History Statement وما تبحث عنه لجان التقييم.",
+      "url": "https://grad.berkeley.edu/admissions/steps-to-apply/write-your-statement/"
+    },
+    {
+      "title": "Graduate Admissions — Statements of Purpose Guidelines",
+      "organization": "Stanford University",
+      "category": "sop",
+      "description_ar": "الإرشادات الرسمية لجامعة ستانفورد حول صياغة بيان الغرض الأكاديمي وتحديد الأهداف البحثية بدقة وإيجاز.",
+      "url": "https://gradadmissions.stanford.edu/applying/starting-your-application/statements-purpose"
+    },
+    {
+      "title": "Writing the Personal Statement",
+      "organization": "Purdue Online Writing Lab (Purdue OWL)",
+      "category": "personal_statement",
+      "description_ar": "مرجع أكاديمي معتمد من جامعة بيردو لأسس السرد المقنع والأخطاء الشائعة في كتابة البيانات الشخصية والأكاديمية.",
+      "url": "https://owl.purdue.edu/owl/job_search_writing/preparing_an_application/writing_the_personal_statement/index.html"
+    },
+    {
+      "title": "Effective Admission Letters",
+      "organization": "University of Toronto — Writing Advice",
+      "category": "loi",
+      "description_ar": "دليل جامعة تورونتو لكتابة خطابات النوايا والقبول الكندية (LOI / Statement of Interest) بتركيز عالٍ على الملاءمة الأكاديمية.",
+      "url": "https://advice.writing.utoronto.ca/career-services/admission-letters/"
+    },
+    {
+      "title": "DAAD Official Guidelines for the Letter of Motivation (Motivationsschreiben)",
+      "organization": "DAAD — German Academic Exchange Service",
+      "category": "lom",
+      "description_ar": "النشرة الإرشادية الرسمية من هيئة DAAD الألمانية حول محاور وتنسيق خطاب الدافع المطلوب في المنح والجامعات الألمانية.",
+      "url": "https://static.daad.de/media/daad_de/pdfs_und_aktionen/bewerbung_und_auswahl/hinweise_motivationsschreiben_en.pdf"
+    },
+    {
+      "title": "Resources for Statements of Purpose (Curated STEM & Professor Advice)",
+      "organization": "GitHub Open Community (ArsalanShakil/Resources-for-SoPs)",
+      "category": "sop",
+      "description_ar": "مستودع GitHub مفتوح يجمع مقالات أساتذة جامعات كبرى (مثل CMU) ونصائح ونماذج عملية لخطابات الدراسات العليا في الهندسة والحاسب.",
+      "url": "https://github.com/ArsalanShakil/Resources-for-SoPs"
+    },
+    {
+      "title": "r/StatementOfPurpose Graduate Peer-Review Community",
+      "organization": "Reddit Academic Community",
+      "category": "sop",
+      "description_ar": "مجتمع أكاديمي نشط لمراجعة مسودات SOP و LOM وتبادل الملاحظات البناءة مع طلاب مقبولين ومراجعين في التخصصات الهندسية.",
+      "url": "https://www.reddit.com/r/StatementOfPurpose/"
+    }
+  ]
+}

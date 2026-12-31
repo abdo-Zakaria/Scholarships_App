@@ -55,6 +55,7 @@ jobs:
       - name: Explicit CI Data Integrity Validation Gate
         run: |
           python scripts/validate_data.py
+          python scripts/validate_standards.py
 
       - name: Commit and push updated data if changed
         run: |

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-31",
-    "version": "1.1.0"
+    "version": "1.3.0"
   },
   "continents": [
     {
@@ -273,7 +273,54 @@
         ]
       },
       "arabic_summary": "البوابة الرسمية الموحدة لوزارة التعليم السعودية للتقديم على المنح الحكومية الممولة بالكامل في أكثر من 25 جامعة حكومية سعودية، تشمل برامج الماجستير في الهندسة الميكانيكية والكهربائية والميكاترونيكس والذكاء الاصطناعي.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 70,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "C++",
+          "Embedded Systems",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 80,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "منحة حكومية/سفارة بتمويل كامل"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "sa-kaust-ms-phd",
@@ -321,7 +368,58 @@
         ]
       },
       "arabic_summary": "أقوى منحة هندسية في الشرق الأوسط وأكثرها سخاءً؛ تضم مختبرات عالمية في الروبوتات (RISC Lab) والتحكم الذكي والبايو هندسة والأجهزة القابلة للارتداء، وكل طالب مقبول يحصل تلقائياً على التمويل الكامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 750,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "portfolio_or_projects",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Exoskeletons",
+          "Biomechatronics",
+          "Mechatronics"
+        ],
+        "ease_score": 49,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "اختبار GRE اختياري وليس إلزامياً",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب 3 خطابات توصية أكاديمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": 78,
+          "qs_eng_tech_rank_display": "#78",
+          "ranking_tier": "specialized_research",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "جامعة أبحاث ودراسات عليا متخصصة (مصنفة #78 عالمياً في الهندسة والتكنولوجيا بـ QS Subject 2026)"
+        }
+      }
     },
     {
       "id": "sa-kfupm-grad",
@@ -369,7 +467,55 @@
         ]
       },
       "arabic_summary": "الجامعة الهندسية الأولى عربياً وذات تصنيف عالمي متقدم جداً؛ توفر برامج ماجستير بحثية ممولة بالكامل في هندسة النظم والتحكم والروبوتات والميكاترونيكس مع ارتباط صناعي قوي بشركة أرامكو وسابك.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 70,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Python",
+          "MATLAB/Simulink",
+          "PLC/SCADA",
+          "Control Theory",
+          "Autonomous Systems",
+          "Mechatronics"
+        ],
+        "ease_score": 73,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "يتطلب 3 خطابات توصية أكاديمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 67,
+          "qs_world_rank_display": "#67",
+          "qs_eng_tech_rank_num": 70,
+          "qs_eng_tech_rank_display": "#70",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الأعلى تصنيفاً عربياً وفي الشرق الأوسط ضمن تصنيف QS العالمي 2026"
+        }
+      }
     },
     {
       "id": "sa-ksu-grad",
@@ -414,7 +560,55 @@
         ]
       },
       "arabic_summary": "أعرق جامعة في المملكة العربية السعودية وتضم كلية هندسة متقدمة ومعامل حديثة للتصنيع المتقدم والميكاترونيكس والطاقة، وتستقبل طلاب المنح الخارجية بتمويل حكومي كامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.25,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 68,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 750,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "MATLAB/Simulink",
+          "SolidWorks/CAD",
+          "ANSYS/FEA",
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems"
+        ],
+        "ease_score": 72,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.25 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 143,
+          "qs_world_rank_display": "#143",
+          "qs_eng_tech_rank_num": 117,
+          "qs_eng_tech_rank_display": "#117",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "sa-kau-grad",
@@ -460,7 +654,54 @@
         ]
       },
       "arabic_summary": "جامعة الملك عبدالعزيز في جدة من أعلى الجامعات العربية تصنيفاً دولياً وتتميز ببرامج قوية في الهندسة الميكانيكية والكهربائية والطبية الحيوية مع تمويل كامل سخي للمنح الدولية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 5.5,
+        "toefl_ibt_min": 61,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 750,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "MATLAB/Simulink",
+          "Surgical & Medical Robotics",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "SolidWorks",
+          "Control Theory"
+        ],
+        "ease_score": 77,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 5.5)",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 163,
+          "qs_world_rank_display": "#163",
+          "qs_eng_tech_rank_num": 112,
+          "qs_eng_tech_rank_display": "#112",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "qa-hbku-cse",
@@ -507,7 +748,59 @@
         ]
       },
       "arabic_summary": "جامعة بحثية عالمية داخل المدينة التعليمية في الدوحة بجوار جامعات أمريكية مرموقة، وتقدم منحاً كاملة سخية في الذكاء الاصطناعي والروبوتات والأنظمة المدمجة والهندسة الحيوية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement",
+          "cold_email"
+        ],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Python",
+          "C++",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "ROS 2"
+        ],
+        "ease_score": 74,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "specialized_research",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "جامعة أبحاث ودراسات عليا متخصصة تابعة لمؤسسة قطر (قوة بحثية متقدمة في الذكاء الاصطناعي والهندسة)"
+        }
+      }
     },
     {
       "id": "qa-qu-grad",
@@ -554,7 +847,55 @@
         ]
       },
       "arabic_summary": "الجامعة الوطنية الأولى في قطر وتوفر برامج ماجستير قوية في الهندسة الميكانيكية والكهربائية والتحكم الآلي مع وظائف مساعد باحث ممولة بالكامل وبيئة بحثية مرتبطة بـ QNRF.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.8,
+        "min_gpa_percent": 72,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 68,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 750,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "portfolio_or_projects"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks/CAD",
+          "ANSYS/FEA",
+          "Control Theory",
+          "Mechatronics",
+          "STM32"
+        ],
+        "ease_score": 87,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "معدل GPA المطلوب مرن (≤ 2.8 / 4.0)",
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 112,
+          "qs_world_rank_display": "#112",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "tr-turkiye-burslari",
@@ -603,7 +944,58 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الأشهر والأشمل في تركيا، تغطي الجامعات التقنية النخبوية مثل METU و ITU و Yıldız Technical و Sabancı وتُعد ركيزة أساسية في الأولوية الثانية لخريجي الميكاترونيكس.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": null,
+        "toefl_ibt_min": null,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "loi",
+        "secondary_doc_types": [
+          "research_proposal"
+        ],
+        "doc_word_limit": 500,
+        "required_tags": [
+          "sop_or_lom",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Marine Robotics (ROV/AUV)",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory"
+        ],
+        "ease_score": 86,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "شهادة IELTS/TOEFL غير إلزامية للتقديم المبدئي",
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "tr-koc-grad",
@@ -650,7 +1042,56 @@
         ]
       },
       "arabic_summary": "الجامعة البحثية الأولى في تركيا وتضم مختبرات عالمية في الروبوتات اللمسية (Haptics) والبايو ميكاترونيكس والروبوتات الطبية، وتدرس بالكامل بالإنجليزية مع تمويل كامل سخي للمقبولين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": null,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 850,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Surgical & Medical Robotics",
+          "Haptics",
+          "Biomechatronics",
+          "ROS 2"
+        ],
+        "ease_score": 55,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يشترط نتيجة اختبار GRE رسمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 323,
+          "qs_world_rank_display": "#323",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "tr-sabanci-mechatronics",
@@ -697,7 +1138,55 @@
         ]
       },
       "arabic_summary": "من أفضل وأشهر برامج الماجستير المتخصصة مباشرة في «هندسة الميكاترونيكس» باللغة الإنجليزية في المنطقة، مع تمويل كامل يشمل الرسوم والراتب الشهري والسكن الجامعي في إسطنبول.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": null,
+        "toefl_ibt_min": 78,
+        "english_waiver_possible": true,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++"
+        ],
+        "ease_score": 65,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "شرط اللغة ميسّر (TOEFL iBT 78)",
+          "يشترط نتيجة اختبار GRE رسمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 404,
+          "qs_world_rank_display": "#404",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "tr-metu-grad",
@@ -743,7 +1232,57 @@
         ]
       },
       "arabic_summary": "الجامعة التقنية الحكومية الأولى في تركيا وتدرس جميع برامجها الهندسية بالإنجليزية منذ تأسيسها، وتضم مركز ROMER الشهير لأبحاث الروبوتات والذكاء الاصطناعي.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.75,
+        "min_gpa_percent": 70,
+        "ielts_min": null,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": true,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "loi",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++"
+        ],
+        "ease_score": 67,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "معدل GPA المطلوب مرن (≤ 2.75 / 4.0)",
+          "يشترط نتيجة اختبار GRE رسمية",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 269,
+          "qs_world_rank_display": "#269",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "أعلى جامعة تركية في التصنيف العام QS 2026"
+        }
+      }
     },
     {
       "id": "tr-itu-mechatronics",
@@ -788,7 +1327,58 @@
         ]
       },
       "arabic_summary": "أعرق جامعة تقنية وهندسية في تركيا وتقدم برنامجي ماجستير متخصصين بالكامل في «هندسة الميكاترونيكس» و«التحكم والأتمتة» بالإنجليزية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.75,
+        "min_gpa_percent": 70,
+        "ielts_min": null,
+        "toefl_ibt_min": 72,
+        "english_waiver_possible": true,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "loi",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "PLC/SCADA",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter"
+        ],
+        "ease_score": 71,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "معدل GPA المطلوب مرن (≤ 2.75 / 4.0)",
+          "شرط اللغة ميسّر (TOEFL iBT 72)",
+          "يشترط نتيجة اختبار GRE رسمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 298,
+          "qs_world_rank_display": "#298",
+          "qs_eng_tech_rank_num": 91,
+          "qs_eng_tech_rank_display": "#91",
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الأولى في تركيا في تصنيف الهندسة والتكنولوجيا QS Subject 2026 (#91 عالمياً)"
+        }
+      }
     },
     {
       "id": "tr-bilkent-grad",
@@ -834,7 +1424,57 @@
         ]
       },
       "arabic_summary": "جامعة بيلكنت الخاصة غير الربحية في أنقرة تُعد من نخبة الجامعات البحثية في تركيا، وتمنح معظم المقبولين في الماجستير الهندسي بالإنجليزية زمالة كاملة شاملة السكن والراتب.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 87,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 850,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Precision Mechatronics",
+          "C++",
+          "Embedded Systems",
+          "SolidWorks"
+        ],
+        "ease_score": 51,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يشترط نتيجة اختبار GRE رسمية",
+          "يتطلب 3 خطابات توصية أكاديمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 415,
+          "qs_world_rank_display": "#415",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "de-daad-epos",
@@ -882,7 +1522,54 @@
         ]
       },
       "arabic_summary": "أهم منحة حكومية ألمانية لخريجي الهندسة، تفتح الباب لأقوى برامج الماجستير الألمانية في الأتمتة والميكاترونيكس والروبوتات مع راتب شهري كامل وكورس ألماني مجاني وفرص عمل ممتازة في الصناعة الألمانية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 88,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 71,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "de-erasmus-eu4m",
@@ -928,7 +1615,55 @@
         ]
       },
       "arabic_summary": "البرنامج الأوروبي الأشهر المخصص بالكامل لهندسة الميكاترونيكس ضمن منح إيراسموس موندوس (بقيادة ألمانيا وإسبانيا وفرنسا)، ويوفر تمويلاً أوروبياً كاملاً بقيمة 1,400 يورو شهرياً.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 87,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "SolidWorks/CAD",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter"
+        ],
+        "ease_score": 71,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "برنامج ماجستير أوروبي مشترك (Erasmus Mundus) يضم عدة جامعات هندسية أوروبية رائدة"
+        }
+      }
     },
     {
       "id": "de-rwth-aachen",
@@ -974,7 +1709,55 @@
         ]
       },
       "arabic_summary": "واحدة من أعظم الجامعات الهندسية في أوروبا في الميكانيكا والأتمتة والروبوتات الصناعية، وترتبط بشكل مباشر بشركات Bosch و Siemens و KUKA.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 550,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Control Theory",
+          "Kinematics & Dynamics",
+          "Industrial Robotics",
+          "PLC",
+          "TIA Portal",
+          "SCADA"
+        ],
+        "ease_score": 53,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "يشترط نتيجة اختبار GRE رسمية",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 105,
+          "qs_world_rank_display": "#105",
+          "qs_eng_tech_rank_num": 53,
+          "qs_eng_tech_rank_display": "#53",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "de-tum-rci",
@@ -1020,7 +1803,53 @@
         ]
       },
       "arabic_summary": "الجامعة المصنفة رقم 1 في ألمانيا وأحد أقوى مراكز الروبوتات والذكاء الاصطناعي في أوروبا (MIRMI — Munich Institute of Robotics and Machine Intelligence)، وتوفر مسارات إعفاء رسوم للطلاب الدوليين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 88,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "Control Theory",
+          "Biomechatronics",
+          "SLAM",
+          "C++",
+          "Kinematics"
+        ],
+        "ease_score": 66,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 22,
+          "qs_world_rank_display": "#22",
+          "qs_eng_tech_rank_num": 16,
+          "qs_eng_tech_rank_display": "#16",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الجامعة الأولى في ألمانيا والاتحاد الأوروبي في الهندسة والتكنولوجيا"
+        }
+      }
     },
     {
       "id": "de-kit-mechatronics",
@@ -1065,7 +1894,54 @@
         ]
       },
       "arabic_summary": "معهد كارلسروه (KIT) من أعرق جامعات النخبة الألمانية (TU9) ويتميز ببرامج متخصصة في الميكاترونيكس وتقنية المعلومات والروبوتات البشرية مع ارتباط صناعي قوي في جنوب ألمانيا.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 550,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Signal Processing",
+          "Mechatronics",
+          "STM32"
+        ],
+        "ease_score": 71,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 98,
+          "qs_world_rank_display": "#98",
+          "qs_eng_tech_rank_num": 42,
+          "qs_eng_tech_rank_display": "#42",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "de-stuttgart-commas",
@@ -1109,7 +1985,53 @@
         ]
       },
       "arabic_summary": "جامعة شتوتغارت عضو مجموعة TU9 وتقع في عاصمة صناعة السيارات والأتمتة الألمانية، مما يمنح طلاب الميكاترونيكس والأوتوميشن فرص تدريب وبحث استثنائية مع Bosch و Fraunhofer IPA.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 550,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "ANSYS/FEA",
+          "Control Theory",
+          "PLC",
+          "TIA Portal",
+          "SCADA"
+        ],
+        "ease_score": 69,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 310,
+          "qs_world_rank_display": "#310",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "nl-scholarship-gov",
@@ -1155,7 +2077,54 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الرسمية لوزارة التعليم الهولندية للطلاب من خارج أوروبا، وتُقدَّم مباشرة عبر الجامعات الهولندية البحثية الكبرى في الهندسة والروبوتات.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 72,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "nl-tudelft-vaneffen",
@@ -1201,7 +2170,55 @@
         ]
       },
       "arabic_summary": "TU Delft من أفضل 10 جامعات هندسية عالمياً وتقدم برامج استثنائية في Robotics و Systems & Control و BioMechanical Design؛ منحتها الكاملة تغلق في 1 ديسمبر سنوياً.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 80,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "Control Theory",
+          "Biomechatronics",
+          "SLAM",
+          "C++",
+          "Kinematics"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 47,
+          "qs_world_rank_display": "#47",
+          "qs_eng_tech_rank_num": 13,
+          "qs_eng_tech_rank_display": "#13",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "من نخبة جامعات الهندسة عالمياً (#13 في الهندسة والتكنولوجيا بـ QS Subject 2026)"
+        }
+      }
     },
     {
       "id": "nl-tue-amandus",
@@ -1246,7 +2263,53 @@
         ]
       },
       "arabic_summary": "جامعة TU/e في قلب وادي التكنولوجيا الأوروبي (Brainport Eindhoven — مقر شركة ASML) وتشتهر عالمياً في التحكم الآلي والميكاترونيكس الدقيقة والروبوتات الصناعية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Precision Mechatronics",
+          "PLC",
+          "TIA Portal",
+          "SCADA"
+        ],
+        "ease_score": 60,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 140,
+          "qs_world_rank_display": "#140",
+          "qs_eng_tech_rank_num": 91,
+          "qs_eng_tech_rank_display": "#91",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "nl-utwente-uts",
@@ -1290,7 +2353,54 @@
         ]
       },
       "arabic_summary": "جامعة توينتي من أبرز الجامعات الأوروبية المتخصصة في الروبوتات والبايو ميكاترونيكس عبر مركز TechMed العالمي، وتقدم برنامج ماجستير مستقل تماماً في Robotics.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "Control Theory",
+          "Exoskeletons",
+          "Surgical & Medical Robotics",
+          "Rehabilitation Robotics",
+          "Biomechatronics"
+        ],
+        "ease_score": 64,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.4 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 203,
+          "qs_world_rank_display": "#203",
+          "qs_eng_tech_rank_num": 204,
+          "qs_eng_tech_rank_display": "#204",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "ch-swiss-gov-excellence",
@@ -1337,7 +2447,59 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الفيدرالية السويسرية المخصصة للباحثين وطلاب الدراسات العليا المتفوقين؛ تغطي المعيشة بالكامل في سويسرا وتتيح البحث داخل أعظم المعامل الأوروبية في ETH و EPFL.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "lom",
+          "cold_email"
+        ],
+        "doc_word_limit": 1800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "Biomechatronics",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks"
+        ],
+        "ease_score": 45,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "ch-eth-zurich-esop",
@@ -1383,7 +2545,58 @@
         ]
       },
       "arabic_summary": "برنامج Robotics, Systems and Control في ETH Zurich هو الأعلى مكانة في أوروبا لمهندسي الميكاترونيكس والروبوتات، وتغطي منحة ESOP كامل الدراسة والمعيشة في زيورخ للأوائل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.7,
+        "min_gpa_percent": 90,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "lom"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "Surgical & Medical Robotics",
+          "Rehabilitation Robotics",
+          "ROS 2",
+          "SLAM",
+          "C++",
+          "Python"
+        ],
+        "ease_score": 28,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.7 / 4.0)",
+          "يشترط نتيجة اختبار GRE رسمية",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "تمويل كامل يغطي الرسوم والمعيشة"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 7,
+          "qs_world_rank_display": "#7",
+          "qs_eng_tech_rank_num": 3,
+          "qs_eng_tech_rank_display": "#3",
+          "ranking_tier": "top_10",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الجامعة الأولى في قارة أوروبا (#7 عالمياً و#3 في الهندسة والتكنولوجيا)"
+        }
+      }
     },
     {
       "id": "ch-epfl-excellence",
@@ -1428,7 +2641,56 @@
         ]
       },
       "arabic_summary": "EPFL في لوزان أحد أهم مراكز العالم في الروبوتات الحيوية والهندسة الدقيقة (Microengineering) والأطراف التعويضية الذكية، ويوفر زمالة تميز تغطي المعيشة في سويسرا.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.6,
+        "min_gpa_percent": 88,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 95,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 700,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "SolidWorks/CAD",
+          "Exoskeletons",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 50,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.6 / 4.0)",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 22,
+          "qs_world_rank_display": "#22",
+          "qs_eng_tech_rank_num": 12,
+          "qs_eng_tech_rank_display": "#12",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "hu-stipendium-hungaricum",
@@ -1476,7 +2738,54 @@
         ]
       },
       "arabic_summary": "من أنجح المنح الأوروبية الممولة بالكامل للمصريين والعرب بنسب قبول عالية جداً، وتغطي الدراسة بالكامل بالإنجليزية في تخصصات الميكاترونيكس والأتمتة والروبوتات.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.5,
+        "min_gpa_percent": 65,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 72,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 98,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "معدل GPA المطلوب مرن (≤ 2.5 / 4.0)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "hu-bme-mechatronics",
@@ -1521,7 +2830,54 @@
         ]
       },
       "arabic_summary": "أقوى جامعة هندسية في المجر وتقدم برنامجي ماجستير رائعين بالإنجليزية في «هندسة الميكاترونيكس» و«التحكم في المركبات ذاتية القيادة»، مع ارتباط مباشر بمراكز R&D لشركة Bosch في بودابست.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 72,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Autonomous Systems",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++"
+        ],
+        "ease_score": 85,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 711,
+          "qs_world_rank_display": "#711-720",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "ranked_500_plus",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "hu-debrecen-mechatronics",
@@ -1564,7 +2920,54 @@
         ]
       },
       "arabic_summary": "خيار ممتاز ومضمون نسبياً ضمن Stipendium Hungaricum لخريجي الميكاترونيكس؛ تقدم برنامجاً عملياً في الأتمتة والتصميم الكهروميكانيكي بمدينة ديبريسين الصناعية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.5,
+        "min_gpa_percent": 65,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": null,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 550,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "SolidWorks/CAD",
+          "PLC/SCADA",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter"
+        ],
+        "ease_score": 95,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "معدل GPA المطلوب مرن (≤ 2.5 / 4.0)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 563,
+          "qs_world_rank_display": "#563",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "ranked_500_plus",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "it-maeci-gov",
@@ -1611,7 +3014,53 @@
         ]
       },
       "arabic_summary": "المنحة الرسمية لوزارة الخارجية الإيطالية وتفتح أبواباً ممتازة مع جامعات بوليتكنيكو ميلانو وتورينو براتب شهري 1,000 يورو وإعفاء كامل من الرسوم.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 78,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 82,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "it-polimi-dsu",
@@ -1656,7 +3105,54 @@
         ]
       },
       "arabic_summary": "الجامعة الهندسية الأولى في إيطاليا وتقدم برامج إنجليزية قوية جداً في Automation & Control والميكاترونيكس؛ وتُعد منحة DSU الإقليمية من أضمن المنح الأوروبية الممولة بالكامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 78,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 1,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "PLC",
+          "TIA Portal",
+          "SCADA",
+          "PID Control",
+          "State-Space",
+          "MATLAB/Simulink"
+        ],
+        "ease_score": 79,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 98,
+          "qs_world_rank_display": "#98",
+          "qs_eng_tech_rank_num": 20,
+          "qs_eng_tech_rank_display": "#20",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الأولى في إيطاليا (#20 عالمياً في الهندسة والتكنولوجيا بـ QS Subject 2026)"
+        }
+      }
     },
     {
       "id": "it-polito-mechatronics",
@@ -1700,7 +3196,53 @@
         ]
       },
       "arabic_summary": "أحد أشهر برامج «ماجستير هندسة الميكاترونيكس» باللغة الإنجليزية في أوروبا وأكثرها إقبالاً من المهندسين المصريين والعرب، مع تمويل كامل شبه مضمون عبر منحة EDISU Piemonte.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 5.5,
+        "toefl_ibt_min": 72,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter",
+          "CAN Bus"
+        ],
+        "ease_score": 79,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 5.5)",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 242,
+          "qs_world_rank_display": "#242",
+          "qs_eng_tech_rank_num": 53,
+          "qs_eng_tech_rank_display": "#53",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "it-santanna-biorobotics",
@@ -1744,7 +3286,59 @@
         ]
       },
       "arabic_summary": "القبلة الأوروبية الأولى لتخصص «بايو ميكاترونيكس» (Bio-Mechatronics) والـ Bionics Engineering؛ معهد BioRobotics في سانت آنا (بيزا) مشهور عالمياً بتطوير الأيدي الصناعية الحسية والروبوتات الطبية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [
+          "research_proposal"
+        ],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "portfolio_or_projects",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Exoskeletons",
+          "Prosthetics",
+          "Surgical & Medical Robotics",
+          "EMG & Neural Interfaces",
+          "Biomechatronics",
+          "Signal Processing"
+        ],
+        "ease_score": 72,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "specialized_research",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "مؤسسة أبحاث ودراسات عليا إيطالية نخبوية متخصصة (رائدة عالمياً في البايو روبوتيكس والأبحاث)"
+        }
+      }
     },
     {
       "id": "uk-chevening-gov",
@@ -1791,7 +3385,56 @@
         ]
       },
       "arabic_summary": "أرقى منحة حكومية بريطانية للماجستير الممول بالكامل لمدة عام واحد؛ تتيح لخريج الميكاترونيكس ذي الخبرة العملية الدراسة في Imperial أو Edinburgh أو Sheffield مجاناً بالكامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "personal_statement",
+        "secondary_doc_types": [
+          "sop"
+        ],
+        "doc_word_limit": 500,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 76,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "uk-great-commonwealth",
@@ -1836,7 +3479,53 @@
         ]
       },
       "arabic_summary": "مبادرة حكومية بريطانية مشتركة مع المجلس الثقافي البريطاني تقدم منحاً بقيمة 10,000 جنيه إسترليني للطلاب المصريين والدوليين في برامج الماجستير البريطانية لمدة سنة واحدة.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 88,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "personal_statement",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 72,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "uk-imperial-robotics",
@@ -1880,7 +3569,55 @@
         ]
       },
       "arabic_summary": "واحدة من أفضل 5 جامعات هندسية عالمياً؛ برنامج Human and Biological Robotics فيها فريد من نوعه ومصمم خصيصاً لخريجي الميكاترونيكس المهتمين بالبايو ميكاترونيكس والروبوتات البشرية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 92,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "personal_statement",
+        "secondary_doc_types": [
+          "sop"
+        ],
+        "doc_word_limit": 750,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Python",
+          "MATLAB/Simulink",
+          "Biomechatronics",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 56,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 2,
+          "qs_world_rank_display": "#2",
+          "qs_eng_tech_rank_num": 7,
+          "qs_eng_tech_rank_display": "#7",
+          "ranking_tier": "top_10",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الثانية عالمياً في QS 2026 والأولى في المملكة المتحدة للهندسة والروبوتات"
+        }
+      }
     },
     {
       "id": "uk-edinburgh-robotics",
@@ -1924,7 +3661,58 @@
         ]
       },
       "arabic_summary": "جامعة إدنبرة موطن الـ National Robotarium البريطاني وتُعد من أقوى مراكز الروبوتات والذكاء الاصطناعي في أوروبا، وتوفر منحاً بحثية دولية ممولة بالكامل لخريجي الهندسة المتفوقين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 92,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "personal_statement",
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "Autonomous Systems",
+          "SLAM",
+          "C++",
+          "Kinematics",
+          "Path Planning"
+        ],
+        "ease_score": 42,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 34,
+          "qs_world_rank_display": "#34",
+          "qs_eng_tech_rank_num": 60,
+          "qs_eng_tech_rank_display": "#60",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "fr-eiffel-gov",
@@ -1971,7 +3759,54 @@
         ]
       },
       "arabic_summary": "أرقى منحة حكومية فرنسية للماجستير الهندسي الممول بالكامل، تفتح الباب لأعرق مدارس الهندسة الفرنسية (Grandes Écoles) مثل CentraleSupélec و PSL و ISAE-SUPAERO.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 85,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 63,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "fr-erasmus-jemaro",
@@ -2016,7 +3851,55 @@
         ]
       },
       "arabic_summary": "برنامج إيراسموس موندوس استثنائي يجمع بين أوروبا واليابان في الروبوتات المتقدمة (تنسقه Centrale Nantes الفرنسية مع جنوة الإيطالية وجامعة Keio اليابانية) بتمويل كامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 87,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "Control Theory",
+          "Kinematics & Dynamics",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 71,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "برنامج ماجستير أوروبي-ياباني مشترك (Erasmus Mundus) في الروبوتات المتقدمة بين عدة جامعات"
+        }
+      }
     },
     {
       "id": "fr-erasmus-mir",
@@ -2061,7 +3944,54 @@
         ]
       },
       "arabic_summary": "فرصة ذهبية لخريجي الميكاترونيكس خاصة المشاركين في مسابقات ROV؛ يجمع بين جامعة تولون الفرنسية و NTNU النرويجية و UJI الإسبانية بتمويل كامل من الاتحاد الأوروبي.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 87,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Embedded Systems",
+          "Python",
+          "Control Theory",
+          "Marine Robotics (ROV/AUV)",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 76,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "برنامج ماجستير أوروبي مشترك (Erasmus Mundus) في الروبوتات البحرية الذكية عبر عدة جامعات"
+        }
+      }
     },
     {
       "id": "fr-centralesupelec-psl",
@@ -2106,7 +4036,53 @@
         ]
       },
       "arabic_summary": "جامعة باريس-ساكليه (التي تضم مدرسة CentraleSupélec العريقة) مصنفة ضمن أفضل 20 جامعة عالمياً وتقدم منحة IDEX سخية بقيمة 10,000 يورو سنوياً للماجستير في الروبوتات والتحكم.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 85,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Autonomous Systems",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 64,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 70,
+          "qs_world_rank_display": "#70",
+          "qs_eng_tech_rank_num": 51,
+          "qs_eng_tech_rank_display": "#51",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "مصنفة ضمن تحالف Université Paris-Saclay (#70 عالمياً)"
+        }
+      }
     },
     {
       "id": "se-si-scholarship",
@@ -2153,7 +4129,56 @@
         ]
       },
       "arabic_summary": "واحدة من أسخى المنح الحكومية الأوروبية الممولة بالكامل والمتاحة للمصريين، وتغطي الدراسة في أعظم الجامعات التقنية السويدية مثل KTH و Chalmers.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 600,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 76,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "se-kth-robotics",
@@ -2198,7 +4223,53 @@
         ]
       },
       "arabic_summary": "KTH في ستوكهولم هو المعهد الهندسي الأول في الدول الإسكندنافية، ويقدم برنامج M.Sc. in Systems, Control and Robotics عالمي المستوى مع إعفاء كامل للرسوم للطلاب المتميزين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 500,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "ROS 2",
+          "SLAM",
+          "C++",
+          "Python"
+        ],
+        "ease_score": 64,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.4 / 4.0)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 78,
+          "qs_world_rank_display": "#78",
+          "qs_eng_tech_rank_num": 33,
+          "qs_eng_tech_rank_display": "#33",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "be-kuleuven-mastermind",
@@ -2243,7 +4314,56 @@
         ]
       },
       "arabic_summary": "KU Leuven مصنفة كأكثر جامعة أوروبية ابتكاراً وتتميز بمعامل قوية جداً في الميكاترونيكس والروبوتات الطبية بالتعاون مع مركز Flanders Make، وتوفر تمويلاً ممتازاً عبر منحة Master Mind.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 94,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 650,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "SolidWorks/CAD",
+          "Control Theory",
+          "Surgical & Medical Robotics",
+          "Rehabilitation Robotics",
+          "Mechatronics"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 60,
+          "qs_world_rank_display": "#60",
+          "qs_eng_tech_rank_num": 60,
+          "qs_eng_tech_rank_display": "#60",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "fi-aalto-scholarship",
@@ -2288,7 +4408,55 @@
         ]
       },
       "arabic_summary": "الجامعة التقنية الأولى في فنلندا؛ برنامج Control, Robotics and Autonomous Systems في Aalto مصمم بدقة لمهندسي الميكاترونيكس والأوتوميشن، وتُفتح نافذة تقديمه في ديسمبر - يناير سنوياً.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 92,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "lom",
+        "secondary_doc_types": [],
+        "doc_word_limit": 550,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "passport",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Control Theory",
+          "Autonomous Systems",
+          "PLC",
+          "TIA Portal",
+          "SCADA",
+          "PID Control"
+        ],
+        "ease_score": 70,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.4 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 114,
+          "qs_world_rank_display": "#114",
+          "qs_eng_tech_rank_num": 194,
+          "qs_eng_tech_rank_display": "#194",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "us-fulbright-egypt",
@@ -2336,7 +4504,58 @@
         ]
       },
       "arabic_summary": "أعرق منحة أمريكية حكومية ممولة بالكامل للمصريين؛ تتولى هيئة فولبرايت التقديم والترشيح لأقوى الجامعات الأمريكية في الهندسة والروبوتات مع تغطية شاملة لكل التكاليف.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 78,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "يتطلب 3 خطابات توصية أكاديمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "us-mit-biomechatronics",
@@ -2381,7 +4600,59 @@
         ]
       },
       "arabic_summary": "الجامعة الهندسية الأولى عالمياً وموطن مجموعة MIT Biomechatronics الشهيرة ومعمل CSAIL للروبوتات؛ الغالبية العظمى من طلاب الدراسات العليا البحثية يُمولون بالكامل عبر RA/TA.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.7,
+        "min_gpa_percent": 90,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance",
+          "portfolio_or_projects",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Embedded Systems",
+          "Surgical & Medical Robotics",
+          "Biomechatronics",
+          "EMG",
+          "Prosthetics",
+          "Signal Processing",
+          "Rehabilitation Robotics"
+        ],
+        "ease_score": 40,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.7 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 1,
+          "qs_world_rank_display": "#1",
+          "qs_eng_tech_rank_num": 1,
+          "qs_eng_tech_rank_display": "#1",
+          "ranking_tier": "top_10",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الجامعة الأولى عالمياً في التصنيف العام والهندسة والتكنولوجيا"
+        }
+      }
     },
     {
       "id": "us-cmu-robotics",
@@ -2427,7 +4698,58 @@
         ]
       },
       "arabic_summary": "معهد الروبوتات في CMU هو المرجع الأول عالمياً في الروبوتات والذكاء الاصطناعي المتجسد (Embodied AI)، وبرنامج MSR البحثي يفتح الطريق نحو قمة البحث العلمي والشركات العالمية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.6,
+        "min_gpa_percent": 88,
+        "ielts_min": 7.5,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "portfolio_or_projects",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "SLAM",
+          "Path Planning",
+          "Computer Vision",
+          "Python",
+          "C++",
+          "Kinematics"
+        ],
+        "ease_score": 43,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.6 / 4.0)",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7.5)",
+          "يتطلب 3 خطابات توصية أكاديمية",
+          "اختبار GRE اختياري وليس إلزامياً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 52,
+          "qs_world_rank_display": "#52",
+          "qs_eng_tech_rank_num": 19,
+          "qs_eng_tech_rank_display": "#19",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "أشهر معهد روبوتات في العالم (Robotics Institute — #19 في الهندسة والتكنولوجيا)"
+        }
+      }
     },
     {
       "id": "us-stanford-knight-hennessy",
@@ -2472,7 +4794,56 @@
         ]
       },
       "arabic_summary": "زمالة Knight-Hennessy في جامعة ستانفورد من أشهر المنح الممولة بالكامل في العالم، وتجمع بين التميز الهندسي في معامل الروبوتات والبايو ميكاترونيكس والقيادة في وادي السيليكون.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.7,
+        "min_gpa_percent": 90,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "Biomechatronics",
+          "ROS 2",
+          "SLAM",
+          "C++",
+          "Python",
+          "Kinematics",
+          "Path Planning"
+        ],
+        "ease_score": 43,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.7 / 4.0)",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "يتطلب 3 خطابات توصية أكاديمية",
+          "اختبار GRE اختياري وليس إلزامياً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 3,
+          "qs_world_rank_display": "#3",
+          "qs_eng_tech_rank_num": 2,
+          "qs_eng_tech_rank_display": "#2",
+          "ranking_tier": "top_10",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "us-gatech-robotics",
@@ -2517,7 +4888,58 @@
         ]
       },
       "arabic_summary": "Georgia Tech من أقوى 5 معاهد هندسية في أمريكا ويمتلك واحداً من أكبر برامج الدراسات العليا متعددة التخصصات في الروبوتات والأتمتة عبر معهد IRIM.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance",
+          "portfolio_or_projects"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Embedded Systems",
+          "Control Theory",
+          "SLAM",
+          "C++",
+          "Python",
+          "Kinematics"
+        ],
+        "ease_score": 41,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)",
+          "اختبار GRE اختياري وليس إلزامياً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 123,
+          "qs_world_rank_display": "#123",
+          "qs_eng_tech_rank_num": 15,
+          "qs_eng_tech_rank_display": "#15",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "قوة هندسية استثنائية (#15 عالمياً في الهندسة والتكنولوجيا)"
+        }
+      }
     },
     {
       "id": "us-umich-robotics",
@@ -2562,7 +4984,56 @@
         ]
       },
       "arabic_summary": "جامعة ميشيغان هي أول جامعة أمريكية كبرى تنشئ «قسماً أكاديمياً مستقلاً بالكامل للروبوتات»، وتتفوق عالمياً في الروبوتات المتحركة والمركبات الذاتية والبايو ميكاترونيكس (Neurobionics Lab).",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 84,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "Control Theory",
+          "EMG & Neural Interfaces",
+          "Biomechatronics",
+          "Autonomous Systems",
+          "Humanoid & Legged Robotics"
+        ],
+        "ease_score": 56,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب 3 خطابات توصية أكاديمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 33,
+          "qs_world_rank_display": "#33",
+          "qs_eng_tech_rank_num": 26,
+          "qs_eng_tech_rank_display": "#26",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "us-jhu-lcsr",
@@ -2606,7 +5077,58 @@
         ]
       },
       "arabic_summary": "جامعة جونز هوبكنز هي الأولى عالمياً في الهندسة الطبية والروبوتات الجراحية؛ معمل LCSR هو الوجهة المثالية لمهندس الميكاترونيكس الراغب في تخصص «بايو ميكاترونيكس» وروبوتات الطب.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 100,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "SolidWorks/CAD",
+          "Surgical & Medical Robotics",
+          "Biomechatronics",
+          "EMG",
+          "Prosthetics"
+        ],
+        "ease_score": 33,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "اختبار GRE اختياري وليس إلزامياً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 24,
+          "qs_world_rank_display": "#24",
+          "qs_eng_tech_rank_num": 51,
+          "qs_eng_tech_rank_display": "#51",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "cn-csc-gov",
@@ -2654,7 +5176,58 @@
         ]
       },
       "arabic_summary": "أضخم منحة حكومية هندسية في آسيا؛ تفتح الأبواب أمام أقوى معامل الروبوتات والأتمتة والتصنيع الذكي في العالم داخل جامعات النخبة الصينية باللغة الإنجليزية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 68,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "cn-anso-scholarship",
@@ -2701,7 +5274,59 @@
         ]
       },
       "arabic_summary": "منحة ANSO المشتركة مع أكاديمية العلوم الصينية (USTC / UCAS) من أسخى المنح البحثية في الصين، وتتيح البحث داخل أضخم معاهد الروبوتات والأتمتة الآسيوية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "Control Theory",
+          "C++",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks"
+        ],
+        "ease_score": 63,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة بحثية دولية تغطي جامعتي USTC و UCAS التابعتين للأكاديمية الصينية للعلوم"
+        }
+      }
     },
     {
       "id": "cn-tsinghua-me",
@@ -2746,7 +5371,58 @@
         ]
       },
       "arabic_summary": "الجامعة المصنفة رقم 1 في آسيا في الهندسة والتكنولوجيا؛ تقدم برامج ماجستير بالإنجليزية في الأتمتة والميكاترونيكس والروبوتات بفرص تمويل كاملة عبر CSC ومنحة بكين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 84,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 85,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "research_proposal"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "SolidWorks/CAD",
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++"
+        ],
+        "ease_score": 60,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.4 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 17,
+          "qs_world_rank_display": "#17",
+          "qs_eng_tech_rank_num": 11,
+          "qs_eng_tech_rank_display": "#11",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "cn-sjtu-robotics",
@@ -2791,7 +5467,58 @@
         ]
       },
       "arabic_summary": "جامعة SJTU في شنغهاي من أقوى 3 جامعات هندسية في الصين وتمتلك معامل رائدة عالمياً في الروبوتات التأهيلية والبايو ميكاترونيكس والروبوتات الصناعية بتمويل كامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "MATLAB/Simulink",
+          "Rehabilitation Robotics",
+          "Biomechatronics",
+          "ROS 2",
+          "SLAM"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 47,
+          "qs_world_rank_display": "#47",
+          "qs_eng_tech_rank_num": 23,
+          "qs_eng_tech_rank_display": "#23",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "cn-zju-control",
@@ -2835,7 +5562,60 @@
         ]
       },
       "arabic_summary": "كلية Control Science & Engineering في جامعة تشجيانغ تُصنف الأولى في الصين في الأتمتة والتحكم والروبوتات، وتقع في قلب منظومة الروبوتات الصينية في هانغتشو.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "sop",
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "MATLAB/Simulink",
+          "PLC/SCADA",
+          "Control Theory",
+          "Autonomous Systems",
+          "PLC",
+          "TIA Portal"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 49,
+          "qs_world_rank_display": "#49",
+          "qs_eng_tech_rank_num": 31,
+          "qs_eng_tech_rank_display": "#31",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "cn-hit-robotics",
@@ -2879,7 +5659,59 @@
         ]
       },
       "arabic_summary": "معهد هاربين (HIT) هو أحد أشهر مراكز «هندسة الميكاترونيكس والروبوتات» على مستوى العالم (المسؤول عن أذرع الروبوتات الفضائية الصينية)، وتُدرس برامجه البحثية بالإنجليزية بتمويل كامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks/CAD",
+          "ANSYS/FEA",
+          "Control Theory",
+          "ROS 2"
+        ],
+        "ease_score": 65,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 256,
+          "qs_world_rank_display": "#256",
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "top_500",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "من أعرق جامعات الصين في هندسة الميكاترونيكس والروبوتات الصناعية والفضائية"
+        }
+      }
     },
     {
       "id": "sg-singa-nus",
@@ -2925,7 +5757,58 @@
         ]
       },
       "arabic_summary": "من أفضل وأبسط المنح العالمية في خطوات التقديم؛ تتيح لخريج بكالوريوس الميكاترونيكس المتفوق التقديم المباشر للدكتوراه الممولة بالكامل في NUS و NTU (ضمن أفضل 15 جامعة عالمياً).",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": null,
+        "toefl_ibt_min": null,
+        "english_waiver_possible": true,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "research_proposal"
+        ],
+        "doc_word_limit": 850,
+        "required_tags": [
+          "sop_or_lom",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport",
+          "english_waiver_or_prep",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "Biomechatronics",
+          "ROS 2",
+          "SLAM",
+          "C++",
+          "Python",
+          "Kinematics",
+          "Path Planning"
+        ],
+        "ease_score": 74,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "شهادة IELTS/TOEFL غير إلزامية للتقديم المبدئي",
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة بحثية وطنية سنغافورية تغطي جامعات NUS و NTU و SUTD و SMU ومراكز A*STAR"
+        }
+      }
     },
     {
       "id": "sg-nus-robotics",
@@ -2970,7 +5853,58 @@
         ]
       },
       "arabic_summary": "جامعة NUS هي المصنفة رقم 1 في آسيا وتضم مركز Advanced Robotics Centre ومعامل عالمية للروبوتات الطبية واللينة بتمويل بحثي كامل للماجستير البحثي (M.Eng.) والدكتوراه.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 85,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email",
+          "research_proposal"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Surgical & Medical Robotics",
+          "Soft Robotics",
+          "Biomechatronics"
+        ],
+        "ease_score": 47,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "شرط اللغة ميسّر (IELTS 6)",
+          "اختبار GRE اختياري وليس إلزامياً",
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 8,
+          "qs_world_rank_display": "#8",
+          "qs_eng_tech_rank_num": 8,
+          "qs_eng_tech_rank_display": "#8",
+          "ranking_tier": "top_10",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "الأولى في قارة آسيا (#8 عالمياً في التصنيف العام والهندسة والتكنولوجيا)"
+        }
+      }
     },
     {
       "id": "sg-ntu-automation",
@@ -3015,7 +5949,60 @@
         ]
       },
       "arabic_summary": "جامعة NTU من أفضل جامعات التكنولوجيا والهندسة في العالم (ضمن أفضل 15 عالمياً) وتتميز في الروبوتات والتحكم والأتمتة الذكية بتمويل كامل للباحثين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 83,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 85,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "research_proposal",
+          "cold_email"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Computer Vision",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 32,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "يشترط نتيجة اختبار GRE رسمية",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "تمويل كامل يغطي الرسوم والمعيشة"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 12,
+          "qs_world_rank_display": "#12",
+          "qs_eng_tech_rank_num": 10,
+          "qs_eng_tech_rank_display": "#10",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "kr-gks-gov",
@@ -3062,7 +6049,55 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الأضخم في كوريا الجنوبية بتمويل كامل 100% ومقاعد مخصصة للمصريين والعرب، وتفتح الباب لأقوى جامعات الروبوتات والإلكترونيات في العالم.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 2.64,
+        "min_gpa_percent": 80,
+        "ielts_min": null,
+        "toefl_ibt_min": null,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 1,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 98,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "شهادة IELTS/TOEFL غير إلزامية للتقديم المبدئي",
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "معدل GPA المطلوب مرن (≤ 2.64 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "kr-kaist-grad",
@@ -3107,7 +6142,58 @@
         ]
       },
       "arabic_summary": "KAIST هو معهد الروبوتات والهندسة الأول في كوريا الجنوبية (موطن روبوت HUBO وقسم Bio & Brain Engineering)، ويُدرّس بالكامل بالإنجليزية مع منحة كاملة تلقائية لغالبية المقبولين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 83,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Exoskeletons",
+          "Humanoid & Legged Robotics",
+          "Mechatronics",
+          "STM32"
+        ],
+        "ease_score": 58,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "specialized_research",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "معهد أبحاث وتكنولوجيا عالمي رائد (خارج نسخة QS 2026 العامة مؤقتاً؛ مصنف تقليدياً ضمن Top 60 عالمياً وTop 25 في الهندسة)"
+        }
+      }
     },
     {
       "id": "kr-postech-grad",
@@ -3152,7 +6238,58 @@
         ]
       },
       "arabic_summary": "جامعة بحثية نخبوية صغيرة عالية التركيز في كوريا (تُلقب بـ Caltech كوريا) وتوفر تمويلاً كاملاً مضموناً وسكناً جامعياً لطلاب الهندسة والروبوتات الدوليين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 850,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "Python",
+          "MATLAB/Simulink",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter",
+          "CAN Bus"
+        ],
+        "ease_score": 62,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 102,
+          "qs_world_rank_display": "#102",
+          "qs_eng_tech_rank_num": 67,
+          "qs_eng_tech_rank_display": "#67",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "kr-snu-robotics",
@@ -3197,7 +6334,57 @@
         ]
       },
       "arabic_summary": "جامعة سيول الوطنية (SNU) هي الجامعة الأولى في كوريا وتضم معامل رائدة عالمياً في البايو روبوتات والميكاترونيكس، وتخصص منحة GSFS للطلاب المتميزين من الدول النامية ومنها مصر.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "personal_statement"
+        ],
+        "doc_word_limit": 850,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "SolidWorks/CAD",
+          "Control Theory",
+          "Biomechatronics",
+          "ROS 2",
+          "SLAM"
+        ],
+        "ease_score": 72,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 38,
+          "qs_world_rank_display": "#38",
+          "qs_eng_tech_rank_num": 24,
+          "qs_eng_tech_rank_display": "#24",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "jp-mext-gov",
@@ -3245,7 +6432,57 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الأشهر في اليابان (موطن الروبوتات الصناعية والميكاترونيكس الدقيق)، توفر تمويلاً كاملاً 100% للدراسة بالإنجليزية داخل أعرق معامل طوكيو وتوهوكو وأوساكا.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.07,
+        "min_gpa_percent": 77,
+        "ielts_min": null,
+        "toefl_ibt_min": null,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 1,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "english_waiver_or_prep",
+          "portfolio_or_projects"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 88,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "شهادة IELTS/TOEFL غير إلزامية للتقديم المبدئي",
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "jp-science-tokyo-igp",
@@ -3290,7 +6527,58 @@
         ]
       },
       "arabic_summary": "معهد علوم طوكيو (المعروف سابقاً بـ Tokyo Tech) هو MIT اليابان؛ يتيح برنامج IGP (A) الحصول على منحة MEXT الكاملة مباشرة عبر ترشيح الجامعة والمشرف بدون اختبارات السفارة.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 1,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "portfolio_or_projects"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++",
+          "Kalman Filter",
+          "CAN Bus",
+          "SolidWorks"
+        ],
+        "ease_score": 52,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "متطلبات التوصيات ميسّرة (توصية واحدة أو أقل)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 85,
+          "qs_world_rank_display": "#85",
+          "qs_eng_tech_rank_num": 245,
+          "qs_eng_tech_rank_display": "#245",
+          "ranking_tier": "top_100",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "ناتجة عن اندماج Tokyo Tech و TMDU في أكتوبر 2024 (#85 عالمياً)"
+        }
+      }
     },
     {
       "id": "jp-utokyo-robotics",
@@ -3334,7 +6622,60 @@
         ]
       },
       "arabic_summary": "الجامعة الأولى في اليابان وموطن معمل JSK العالمي للروبوتات والـ Mechano-Informatics، وتوفر مسارات دراسية بالكامل بالإنجليزية مع فرص ترشيح لـ MEXT وزمالة UTokyo.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "optional",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "research_proposal",
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Precision Mechatronics",
+          "ROS 2",
+          "SLAM",
+          "C++"
+        ],
+        "ease_score": 35,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "اختبار GRE اختياري وليس إلزامياً"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 36,
+          "qs_world_rank_display": "#36",
+          "qs_eng_tech_rank_num": 18,
+          "qs_eng_tech_rank_display": "#18",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "jp-tohoku-robotics",
@@ -3378,7 +6719,59 @@
         ]
       },
       "arabic_summary": "جامعة توهوكو في سينداي مصنفة الأولى في اليابان في جودة البحث والتدريس الهندسي وتمتلك قسماً مستقلاً قوياً جداً للروبوتات ببرنامج إنجليزي بالكامل (IMAC-G).",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "sop",
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Control Theory",
+          "ROS 2",
+          "SLAM",
+          "C++",
+          "Python",
+          "Kinematics"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 109,
+          "qs_world_rank_display": "#109",
+          "qs_eng_tech_rank_num": 89,
+          "qs_eng_tech_rank_display": "#89",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "ca-vanier-fellowship",
@@ -3423,7 +6816,58 @@
         ]
       },
       "arabic_summary": "أرقى منحة حكومية كندية في الهندسة والعلوم الطبيعية (NSERC) بتمويل ضخم قدره 50,000 دولار كندي سنوياً، وتغطي المسارات البحثية في أعرق جامعات كندا.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.7,
+        "min_gpa_percent": 90,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 93,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 4,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "personal_statement",
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "Control Theory",
+          "PLC"
+        ],
+        "ease_score": 35,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.7 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "ca-waterloo-mechatronics",
@@ -3468,7 +6912,57 @@
         ]
       },
       "arabic_summary": "جامعة واترلو تُعرف بـ «وادي السيليكون الكندي» وتمتلك أحد أقوى أقسام «هندسة الميكاترونيكس» في أمريكا الشمالية بتمويل بحثي ممتاز لطلاب الـ MASc.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.3,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "loi",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 700,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "Autonomous Systems",
+          "Mechatronics",
+          "STM32"
+        ],
+        "ease_score": 54,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.3 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 119,
+          "qs_world_rank_display": "#119",
+          "qs_eng_tech_rank_num": 38,
+          "qs_eng_tech_rank_display": "#38",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "ca-uoft-utias",
@@ -3513,7 +7007,57 @@
         ]
       },
       "arabic_summary": "الجامعة الأولى في كندا (UofT) وتضم معهد الروبوتات و UTIAS بمختبرات عالمية في الطائرات المسيرة والسيارات الذاتية والروبوتات الطبية مع تمويل بحثي مضمون.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.6,
+        "min_gpa_percent": 85,
+        "ielts_min": 7.0,
+        "toefl_ibt_min": 93,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Python",
+          "Autonomous Systems",
+          "SLAM",
+          "C++",
+          "Kinematics",
+          "Path Planning"
+        ],
+        "ease_score": 40,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.6 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يشترط مستوى لغة مرتفع (IELTS ≥ 7)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 29,
+          "qs_world_rank_display": "#29",
+          "qs_eng_tech_rank_num": 17,
+          "qs_eng_tech_rank_display": "#17",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "au-australia-awards",
@@ -3559,7 +7103,58 @@
         ]
       },
       "arabic_summary": "المظلة الحكومية الأسترالية الأهم لتمويل الماجستير والبحث العلمي بنسبة 100%؛ مسار RTP تحديداً متاح لجميع الجنسيات الدولية في أقوى جامعات الروبوتات بأستراليا.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 84,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [
+          "research_proposal"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "MATLAB/Simulink",
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "SolidWorks"
+        ],
+        "ease_score": 63,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "منحة حكومية/سفارة بتمويل كامل",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.4 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "au-unsw-mechatronics",
@@ -3604,7 +7199,58 @@
         ]
       },
       "arabic_summary": "جامعة UNSW Sydney هي كلية الهندسة الأولى في أستراليا وتقدم منحة UIPA/RTP الكاملة براتب سنوي ممتاز يتجاوز 38 ألف دولار أسترالي في الميكاترونيكس والروبوتات والبايو هندسة.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Python",
+          "MATLAB/Simulink",
+          "Surgical & Medical Robotics",
+          "Mechatronics",
+          "STM32",
+          "Embedded C/C++"
+        ],
+        "ease_score": 42,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 20,
+          "qs_world_rank_display": "#20",
+          "qs_eng_tech_rank_num": 33,
+          "qs_eng_tech_rank_display": "#33",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "au-anu-robotics",
@@ -3648,7 +7294,57 @@
         ]
       },
       "arabic_summary": "الجامعة الوطنية الأسترالية (ANU) في كانبرا من أعلى جامعات أستراليا تصنيفاً وتشتهر عالمياً في الرؤية الروبوتية والتحكم والسيبرنيتيك بتمويل بحثي كامل.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.5,
+        "min_gpa_percent": 85,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 3,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1200,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Computer Vision",
+          "Python",
+          "Control Theory",
+          "Autonomous Systems",
+          "ROS 2",
+          "SLAM"
+        ],
+        "ease_score": 38,
+        "ease_tier": "competitive",
+        "ease_reasons_ar": [
+          "منافسة عالية ومعدل مرتفع (GPA ≥ 3.5 / 4.0)",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "لا يشترط اختبار GRE"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 32,
+          "qs_world_rank_display": "#32",
+          "qs_eng_tech_rank_num": 74,
+          "qs_eng_tech_rank_display": "#74",
+          "ranking_tier": "top_50",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "au-qut-robotics",
@@ -3691,7 +7387,58 @@
         ]
       },
       "arabic_summary": "مركز الروبوتات بجامعة QUT في بريزبن هو أحد أشهر مراكز الروبوتات التطبيقية والرؤية الروبوتية في العالم، ويوفر منحاً كاملة ممتازة عبر جولة QUT السنوية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.4,
+        "min_gpa_percent": 82,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 79,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": true,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "cold_email"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "supervisor_acceptance",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "SLAM",
+          "Python",
+          "Autonomous Systems",
+          "C++",
+          "Kinematics",
+          "Path Planning"
+        ],
+        "ease_score": 50,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب التواصل مع مشرف بحثي أو موافقة مبدئية مسبقاً",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 226,
+          "qs_world_rank_display": "#226",
+          "qs_eng_tech_rank_num": 166,
+          "qs_eng_tech_rank_display": "#166",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "ae-mbzuai-robotics",
@@ -3735,7 +7482,54 @@
         ]
       },
       "arabic_summary": "أول جامعة بحثية متخصصة بالكامل في الذكاء الاصطناعي والروبوتات في العالم وتقع في أبوظبي؛ تقدم برنامج M.Sc. in Robotics بتمويل كامل تلقائي وسخي جداً لجميع المقبولين.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.2,
+        "min_gpa_percent": 80,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 90,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "work_or_research_exp"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Computer Vision",
+          "Machine Learning",
+          "Python",
+          "Control Theory",
+          "ROS 2",
+          "SLAM"
+        ],
+        "ease_score": 68,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يتطلب معدلاً تنافسياً (GPA ≥ 3.2 / 4.0)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "specialized_research",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "جامعة دراسات عليا متخصصة في الذكاء الاصطناعي والروبوتات (تصنيف عالمي متقدم جداً في CSRankings للذكاء الاصطناعي والرؤية)"
+        }
+      }
     },
     {
       "id": "ae-khalifa-robotics",
@@ -3779,7 +7573,54 @@
         ]
       },
       "arabic_summary": "الجامعة المصنفة رقم 1 في الإمارات وتمتلك مركز KUCARS العالمي للروبوتات والأنظمة المستقلة (الدرونز، الروبوتات البحرية، والروبوتات الطبية) مع منح كاملة سخية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.5,
+        "toefl_ibt_min": 91,
+        "english_waiver_possible": false,
+        "gre_requirement": "required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": false,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "sop",
+        "secondary_doc_types": [],
+        "doc_word_limit": 800,
+        "required_tags": [
+          "sop_or_lom",
+          "ielts_or_toefl",
+          "gre",
+          "recommendation_letters",
+          "cv",
+          "transcript"
+        ],
+        "preferred_skill_keywords": [
+          "ROS 2",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks/CAD",
+          "Surgical & Medical Robotics",
+          "Marine Robotics (ROV/AUV)",
+          "Autonomous Systems"
+        ],
+        "ease_score": 55,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "معدل GPA المطلوب معتدل (3.0 / 4.0)",
+          "تمويل كامل يغطي الرسوم والمعيشة",
+          "يشترط نتيجة اختبار GRE رسمية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 177,
+          "qs_world_rank_display": "#177",
+          "qs_eng_tech_rank_num": 131,
+          "qs_eng_tech_rank_display": "#131",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     },
     {
       "id": "my-mis-gov",
@@ -3825,7 +7666,58 @@
         ]
       },
       "arabic_summary": "المنحة الحكومية الرسمية لماليزيا بتكاليف معيشة ميسّرة وبيئة دولية مرحبة ودراسة كاملة بالإنجليزية في جامعات قوية في الميكاترونيكس والأتمتة مثل UTM و UM.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 80,
+        "english_waiver_possible": true,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 2,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "sop"
+        ],
+        "doc_word_limit": 1000,
+        "required_tags": [
+          "ielts_or_toefl",
+          "recommendation_letters",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "passport",
+          "english_waiver_or_prep"
+        ],
+        "preferred_skill_keywords": [
+          "Control Theory",
+          "C++",
+          "Python",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "SolidWorks",
+          "PLC"
+        ],
+        "ease_score": 78,
+        "ease_tier": "accessible",
+        "ease_reasons_ar": [
+          "يقبل إعفاء لغة (MOI) أو سنة تحضيرية / اختبار جامعي",
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": null,
+          "qs_world_rank_display": null,
+          "qs_eng_tech_rank_num": null,
+          "qs_eng_tech_rank_display": null,
+          "ranking_tier": "multi_university",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": "منحة حكومية / دولية تغطي عدة جامعات مرموقة"
+        }
+      }
     },
     {
       "id": "my-utm-mechatronics",
@@ -3868,7 +7760,56 @@
         ]
       },
       "arabic_summary": "الجامعة التقنية الأولى في ماليزيا وتقدم برنامجاً متخصصاً ومباشراً في «الميكاترونيكس والتحكم الآلي» بالإنجليزية مع خيارات دعم بحثي ومؤهل لمنحة MIS الحكومية.",
-      "last_checked": "2026-12-31"
+      "last_checked": "2026-12-31",
+      "structured": {
+        "min_gpa_4": 3.0,
+        "min_gpa_percent": 75,
+        "ielts_min": 6.0,
+        "toefl_ibt_min": 60,
+        "english_waiver_possible": false,
+        "gre_requirement": "not_required",
+        "recommendation_letters_count": 0,
+        "requires_research_proposal": true,
+        "requires_supervisor_contact": false,
+        "primary_doc_type": "research_proposal",
+        "secondary_doc_types": [
+          "sop"
+        ],
+        "doc_word_limit": 900,
+        "required_tags": [
+          "ielts_or_toefl",
+          "cv",
+          "transcript",
+          "research_proposal",
+          "passport"
+        ],
+        "preferred_skill_keywords": [
+          "ROS",
+          "Embedded Systems",
+          "MATLAB/Simulink",
+          "PLC/SCADA",
+          "Control Theory",
+          "Mechatronics",
+          "STM32"
+        ],
+        "ease_score": 67,
+        "ease_tier": "moderate",
+        "ease_reasons_ar": [
+          "لا يشترط اختبار GRE",
+          "شرط اللغة ميسّر (IELTS 6)",
+          "يتطلب إعداد مقترح بحثي مفصل (Research Proposal)",
+          "تمويل جزئي يتطلب دمجاً مع منحة خارجية أو مساهمة ذاتية"
+        ],
+        "global_ranking": {
+          "qs_world_rank_num": 153,
+          "qs_world_rank_display": "#153",
+          "qs_eng_tech_rank_num": 86,
+          "qs_eng_tech_rank_display": "#86",
+          "ranking_tier": "top_250",
+          "ranking_source": "QS World University Rankings 2026",
+          "ranking_note_ar": null
+        }
+      }
     }
   ]
 }
