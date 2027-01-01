@@ -1,11 +1,13 @@
 {
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "mode": "daily",
   "queries_executed": 9,
   "expired_closed_count": 0,
-  "updated_count": 0,
+  "updated_count": 4,
   "new_added_count": 0,
-  "newly_opened_ids": [],
+  "newly_opened_ids": [
+    "it-polimi-dsu"
+  ],
   "new_ids": [],
-  "errors_count": 3
+  "errors_count": 0
 }

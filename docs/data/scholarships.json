@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "version": "1.3.0"
   },
   "continents": [
@@ -344,7 +344,7 @@
         "تأمين طبي وأسنان شامل وتكاليف الانتقال وتذاكر الطيران"
       ],
       "status": "open",
-      "deadline": "2027-01-20",
+      "deadline": "2027-01-03",
       "expected_opening": "سبتمبر - يناير سنوياً (للالتحاق في الخريف)",
       "apply_url": "https://admissions.kaust.edu.sa/",
       "source_url": "https://www.kaust.edu.sa/en/study/applying-to-kaust",
@@ -368,7 +368,7 @@
         ]
       },
       "arabic_summary": "أقوى منحة هندسية في الشرق الأوسط وأكثرها سخاءً؛ تضم مختبرات عالمية في الروبوتات (RISC Lab) والتحكم الذكي والبايو هندسة والأجهزة القابلة للارتداء، وكل طالب مقبول يحصل تلقائياً على التمويل الكامل.",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "structured": {
         "min_gpa_4": 3.5,
         "min_gpa_percent": 85,
@@ -3081,8 +3081,8 @@
         "سكن جامعي مجاني أو بدل سكن في ميلانو",
         "منحة نقدية سنوية تصل إلى 7,000 يورو بالإضافة لوجبة يومية مجانية"
       ],
-      "status": "upcoming",
-      "deadline": null,
+      "status": "open",
+      "deadline": "2027-01-28",
       "expected_opening": "يناير - مارس 2027 (قبول الجولة الثانية) و يوليو 2027 (تقديم منحة DSU)",
       "apply_url": "https://www.polimi.it/en/prospective-students",
       "source_url": "https://www.polimi.it/en/students/financial-aid-and-scholarships/dsu-benefits",
@@ -3105,7 +3105,7 @@
         ]
       },
       "arabic_summary": "الجامعة الهندسية الأولى في إيطاليا وتقدم برامج إنجليزية قوية جداً في Automation & Control والميكاترونيكس؛ وتُعد منحة DSU الإقليمية من أضمن المنح الأوروبية الممولة بالكامل.",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "structured": {
         "min_gpa_4": 3.0,
         "min_gpa_percent": 75,
@@ -3362,7 +3362,7 @@
         "عضوية في شبكة قادة تشيفنينج العالمية"
       ],
       "status": "closed",
-      "deadline": "2026-11-05",
+      "deadline": "2026-10-06",
       "expected_opening": "أغسطس - نوفمبر 2027 (دورة 2028/2029 السنوية)",
       "apply_url": "https://www.chevening.org/scholarships/",
       "source_url": "https://www.chevening.org/scholarship/egypt/",
@@ -3385,7 +3385,7 @@
         ]
       },
       "arabic_summary": "أرقى منحة حكومية بريطانية للماجستير الممول بالكامل لمدة عام واحد؛ تتيح لخريج الميكاترونيكس ذي الخبرة العملية الدراسة في Imperial أو Edinburgh أو Sheffield مجاناً بالكامل.",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "structured": {
         "min_gpa_4": 3.0,
         "min_gpa_percent": 75,
@@ -3735,8 +3735,8 @@
         "تذكرة طيران دولية ذهاب وعودة + تغطية صحية وأنشطة ثقافية",
         "دعم في إيجاد السكن الطلابي وإعانة السكن الحكومية (CAF)"
       ],
-      "status": "open",
-      "deadline": "2027-01-08",
+      "status": "closed",
+      "deadline": "2026-12-04",
       "expected_opening": "أكتوبر - أوائل يناير سنوياً (عبر ترشيح الجامعة الفرنسية المستضيفة)",
       "apply_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
       "source_url": "https://www.campusfrance.org/en",
@@ -3759,7 +3759,7 @@
         ]
       },
       "arabic_summary": "أرقى منحة حكومية فرنسية للماجستير الهندسي الممول بالكامل، تفتح الباب لأعرق مدارس الهندسة الفرنسية (Grandes Écoles) مثل CentraleSupélec و PSL و ISAE-SUPAERO.",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "structured": {
         "min_gpa_4": 3.5,
         "min_gpa_percent": 85,
