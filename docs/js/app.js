@@ -14,7 +14,9 @@ import {
   setTrackerNotes,
   getTrackedCount,
   getDocumentProgress,
+  getHomeUniversity,
 } from './storage.js';
+import { ScholarshipsLanding } from './landing.js';
 import { ScholarshipsAnalysis } from './analysis.js';
 import { ScholarshipsPrepGuide } from './prep_guide.js';
 import { ScholarshipsCVMatcher } from './cv_matcher.js';
@@ -68,11 +70,12 @@ const state = {
   scholarshipsById: new Map(),
   validScholarshipIds: new Set(),
 
-  currentRoute: { name: 'home', param: null },
+  currentRoute: { name: 'landing', param: null },
   hasNavigatedInternally: false,
 
-  // Country page interactive state
-  countryFilter: 'all', // 'all' | 'open' | 'full'
+  // Directory & Country page interactive state
+  directoryFilter: 'all', // 'all' | 'open' | 'full' | 'higher'
+  countryFilter: 'all', // 'all' | 'open' | 'full' | 'higher'
   activeTabByCountry: new Map(),
 };
 
@@ -93,6 +96,8 @@ const dom = {
   mobilePrepGuideLink: document.getElementById('mobile-prep-guide-link'),
   mobileCvMatcherLink: document.getElementById('mobile-cv-matcher-link'),
   mobileSopStudioLink: document.getElementById('mobile-sop-studio-link'),
+  mobileLandingLink: document.getElementById('mobile-landing-link'),
+  mobileScholarshipsLink: document.getElementById('mobile-scholarships-link'),
   trackerNavBtn: document.getElementById('tracker-nav-btn'),
   trackerCountBadge: document.getElementById('tracker-count-badge'),
   mobileTrackerCount: document.getElementById('mobile-tracker-count'),
@@ -326,6 +331,74 @@ function renderRankingBadge(scholarship, { verbose = false } = {}) {
   return '';
 }
 
+function getScholarshipHomeComparison(scholarship) {
+  const Compare = typeof window !== 'undefined' ? window.ScholarshipsUniversityCompare : null;
+  if (!Compare) return null;
+  const homeUni = getHomeUniversity();
+  if (!homeUni) return null;
+  return Compare.compareTargetToHome(scholarship, homeUni);
+}
+
+function renderHomeComparisonBadge(scholarship) {
+  const cmp = getScholarshipHomeComparison(scholarship);
+  if (!cmp || !cmp.shortBadgeAr) return '';
+  if (cmp.status === 'higher') {
+    return `<span class="badge badge-cmp-higher" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+  }
+  if (cmp.status === 'similar') {
+    return `<span class="badge badge-cmp-similar" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+  }
+  if (cmp.status === 'lower') {
+    return `<span class="badge badge-cmp-lower" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+  }
+  return '';
+}
+
+function renderDetailsHomeComparisonBanner(scholarship) {
+  const homeUni = getHomeUniversity();
+  if (!homeUni) {
+    return `
+      <div class="details-compare-callout is-unset">
+        <span>🏛️ حدد كلية الهندسة / جامعتك من الصفحة الرئيسية لمقارنة تصنيف هذه المنحة في QS 2026 تلقائياً.</span>
+        <a href="#/" class="btn btn-ghost btn-sm">اختيار جامعتك ←</a>
+      </div>
+    `;
+  }
+
+  const cmp = getScholarshipHomeComparison(scholarship);
+  if (!cmp) return '';
+  const homeRankStr = homeUni.qs_eng_tech_rank_display
+    ? `QS Eng ${homeUni.qs_eng_tech_rank_display}${homeUni.qs_world_rank_display ? ` · World ${homeUni.qs_world_rank_display}` : ''}`
+    : homeUni.qs_world_rank_display
+      ? `QS ${homeUni.qs_world_rank_display}`
+      : 'غير مدرجة في QS العام';
+
+  const toneCls =
+    cmp.status === 'higher'
+      ? 'is-higher'
+      : cmp.status === 'similar'
+        ? 'is-similar'
+        : cmp.status === 'lower'
+          ? 'is-lower'
+          : cmp.status === 'specialized'
+            ? 'is-specialized'
+            : 'is-multi';
+
+  return `
+    <div class="details-compare-callout ${toneCls}" id="details-home-compare-banner">
+      <div class="dcc-main">
+        <div class="dcc-head">
+          <span class="flag-emoji" aria-hidden="true">🇪🇬</span>
+          <span>مقارنة بجامعتك (<strong>${escapeHtml(homeUni.name_ar)}</strong> — <span class="ltr-text">${escapeHtml(homeRankStr)}</span>):</span>
+          <strong class="dcc-verdict">${escapeHtml(cmp.labelAr)}</strong>
+        </div>
+        <div class="dcc-detail">${escapeHtml(cmp.detailAr)}</div>
+      </div>
+      <a href="#/" class="btn btn-ghost btn-sm">تغيير جامعتك ←</a>
+    </div>
+  `;
+}
+
 function renderStatusStrip(scholarship) {
   if (scholarship.status === 'open') {
     const days = getDaysRemaining(scholarship.deadline);
@@ -410,6 +483,7 @@ function renderScholarshipCard(scholarship, options = {}) {
           ${isEmbassy ? `<span class="badge badge-embassy">🏛️ سفارة / حكومة</span>` : ''}
           ${renderFundingBadge(scholarship.funding_type)}
           ${renderRankingBadge(scholarship)}
+          ${renderHomeComparisonBadge(scholarship)}
           ${
             scholarship.source_type === 'linkedin'
               ? `<span class="badge badge-source">🔗 جديد من لينكد إن</span>`
@@ -472,8 +546,17 @@ function renderNavigation() {
   const activeCountry = activeCountryId ? state.countriesById.get(activeCountryId) : null;
   const activeContinentId = activeCountry ? activeCountry.continent_id : null;
 
-  // Desktop Continents Hover Dropdowns
-  dom.continentsNav.innerHTML = sortedContinents
+  // Desktop Continents Hover Dropdowns + Compact Scholarships Directory Link
+  const isDirectoryRoute = state.currentRoute.name === 'scholarships';
+  const dirLinkHtml = `
+    <a href="#/scholarships" class="nav-directory-link ${isDirectoryRoute ? 'is-active' : ''}" id="nav-scholarships-link">
+      <span>دليل المنح</span>
+    </a>
+  `;
+
+  dom.continentsNav.innerHTML =
+    dirLinkHtml +
+    sortedContinents
     .map((continent) => {
       const countries = sortCountriesByPriority(
         state.countries.filter((c) => c.continent_id === continent.id)
@@ -607,6 +690,8 @@ function renderNavigation() {
   dom.mobilePrepGuideLink?.classList.toggle('is-active', isPrepGuide);
   dom.mobileCvMatcherLink?.classList.toggle('is-active', isCvMatcher);
   dom.mobileSopStudioLink?.classList.toggle('is-active', isSopStudio);
+  dom.mobileLandingLink?.classList.toggle('is-active', state.currentRoute.name === 'landing');
+  dom.mobileScholarshipsLink?.classList.toggle('is-active', state.currentRoute.name === 'scholarships');
   dom.trackerNavBtn.classList.toggle('is-active', state.currentRoute.name === 'my-tracker');
   updateTrackerBadgeUI();
 }
@@ -742,35 +827,113 @@ function renderSearchResultsHtml(query, isMobile = false) {
 }
 
 /* ==========================================================================
-   VIEW 1: HOME PAGE (#/)
+   VIEW 1: SCHOLARSHIPS DIRECTORY PAGE (#/scholarships)
    ========================================================================== */
 
-function renderHomePage() {
+function isHigherThanHome(scholarship) {
+  const cmp = getScholarshipHomeComparison(scholarship);
+  return Boolean(cmp && cmp.status === 'higher');
+}
+
+function renderScholarshipsDirectoryPage() {
+  const homeUni = getHomeUniversity();
   const totalCount = state.scholarships.length;
   const openAll = state.scholarships.filter((s) => s.status === 'open');
-  const openFree = sortOpenUrgentScholarships(
+  const openFreeAll = sortOpenUrgentScholarships(
     state.scholarships.filter((s) => s.status === 'open' && s.funding_type === 'full')
   );
-  const upcomingList = sortOpenUrgentScholarships(
+  const upcomingAll = sortOpenUrgentScholarships(
     state.scholarships.filter((s) => s.status === 'upcoming')
   );
+  const higherUniAll = state.scholarships.filter((s) => s.type === 'university' && isHigherThanHome(s));
+
+  if (state.directoryFilter === 'higher' && !homeUni) {
+    state.directoryFilter = 'all';
+  }
+
+  const applyDirFilter = (list) => {
+    if (state.directoryFilter === 'open') return list.filter((s) => s.status === 'open');
+    if (state.directoryFilter === 'full') return list.filter((s) => s.funding_type === 'full');
+    if (state.directoryFilter === 'higher') return list.filter((s) => s.type === 'university' && isHigherThanHome(s));
+    return list;
+  };
+
+  const openFree = applyDirFilter(openFreeAll);
+  const upcomingList = applyDirFilter(upcomingAll);
   const priorityCountries = sortCountriesByPriority(
     state.countries.filter((c) => c.is_priority)
   );
 
-  const urgentCardsHtml =
-    openFree.length > 0
-      ? openFree
-          .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true, highlightUrgent: true }))
-          .join('')
-      : `<div class="empty-state-box"><span class="empty-state-icon">🎯</span><h3>لا توجد منح مجانية مفتوحة حالياً</h3><p>تابع قسم المنح القادمة قريباً لتجهيز أوراقك مسبقاً.</p></div>`;
+  // When 'higher' filter is active, render a unified higher-ranked universities section sorted by open/full then QS rank
+  let mainSectionsHtml = '';
+  if (state.directoryFilter === 'higher' && homeUni) {
+    const sortedHigher = [...higherUniAll].sort((a, b) => {
+      const statusDiff = (STATUS_ORDER[a.status] ?? 9) - (STATUS_ORDER[b.status] ?? 9);
+      if (statusDiff !== 0) return statusDiff;
+      const ra = a.structured?.global_ranking?.qs_eng_tech_rank_num ?? a.structured?.global_ranking?.qs_world_rank_num ?? 99999;
+      const rb = b.structured?.global_ranking?.qs_eng_tech_rank_num ?? b.structured?.global_ranking?.qs_world_rank_num ?? 99999;
+      return ra - rb;
+    });
+    const cardsHtml =
+      sortedHigher.length > 0
+        ? sortedHigher
+            .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true }))
+            .join('')
+        : `<div class="empty-state-box"><span class="empty-state-icon">🏅</span><h3>لا توجد جامعات أعلى من تصنيف جامعتك المختارة</h3></div>`;
 
-  const upcomingCardsHtml =
-    upcomingList.length > 0
-      ? upcomingList
-          .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true }))
-          .join('')
-      : `<div class="empty-state-box"><span class="empty-state-icon">🗓️</span><h3>لا توجد منح مجدولة قريباً حالياً</h3></div>`;
+    mainSectionsHtml = `
+      <section class="section-block" id="higher-than-home-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">⬆️ جميع الجامعات الأعلى تصنيفاً من ${escapeHtml(homeUni.short_name_ar || homeUni.name_ar)}</h2>
+            <p class="section-subtitle">مرتبة حسب حالة التقديم (المفتوح الآن أولاً) ثم الترتيب العالمي في QS 2026.</p>
+          </div>
+          <span class="badge badge-cmp-higher">${sortedHigher.length} جامعة أعلى تصنيفاً</span>
+        </div>
+        <div class="cards-grid">${cardsHtml}</div>
+      </section>
+    `;
+  } else {
+    const urgentCardsHtml =
+      openFree.length > 0
+        ? openFree
+            .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true, highlightUrgent: true }))
+            .join('')
+        : `<div class="empty-state-box"><span class="empty-state-icon">🎯</span><h3>لا توجد منح مجانية مفتوحة مطابقة للفلتر الحالي</h3><p>جرّب إعادة ضبط الفلتر أو متابعة قسم المنح القادمة قريباً.</p></div>`;
+
+    const upcomingCardsHtml =
+      upcomingList.length > 0
+        ? upcomingList
+            .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true }))
+            .join('')
+        : `<div class="empty-state-box"><span class="empty-state-icon">🗓️</span><h3>لا توجد منح قادمة مطابقة للفلتر الحالي</h3></div>`;
+
+    mainSectionsHtml = `
+      <!-- Urgent Section: Free Open Scholarships -->
+      <section class="section-block" id="urgent-open-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title"><span class="siren-pulse" aria-hidden="true">🚨</span> منح مجانية مفتوحة للتقديم الآن</h2>
+            <p class="section-subtitle">مرتبة تلقائياً حسب فئة الأولوية (الفئة 1 ← الفئة 5) ثم أقرب موعد إغلاق.</p>
+          </div>
+          <span class="badge badge-open">${escapeHtml(formatArabicCount(openFree.length))} عاجلة</span>
+        </div>
+        <div class="cards-grid">${urgentCardsHtml}</div>
+      </section>
+
+      <!-- Upcoming Section -->
+      <section class="section-block" id="upcoming-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title"><span aria-hidden="true">⏳</span> منح هتفتح قريباً</h2>
+            <p class="section-subtitle">فرص عالية القيمة يمكنك تجهيز أوراقها واختبارات اللغة من الآن.</p>
+          </div>
+          <span class="badge badge-upcoming">${escapeHtml(formatArabicCount(upcomingList.length))} قادمة</span>
+        </div>
+        <div class="cards-grid">${upcomingCardsHtml}</div>
+      </section>
+    `;
+  }
 
   const priorityGridHtml = priorityCountries
     .map((country) => {
@@ -800,18 +963,26 @@ function renderHomePage() {
     })
     .join('');
 
+  const homeUniChipHtml = homeUni
+    ? `<a href="#/" class="meta-chip home-uni-active-chip" title="تغيير جامعتك المصرية من الصفحة الرئيسية">
+        <span class="flag-emoji">🇪🇬</span>
+        <span>المقارنة مع: <strong>${escapeHtml(homeUni.short_name_ar || homeUni.name_ar)}</strong></span>
+        ${homeUni.qs_eng_tech_rank_display ? `<span class="ltr-text">(${escapeHtml(homeUni.qs_eng_tech_rank_display)})</span>` : homeUni.qs_world_rank_display ? `<span class="ltr-text">(${escapeHtml(homeUni.qs_world_rank_display)})</span>` : ''}
+      </a>`
+    : `<a href="#/" class="meta-chip">🏛️ حدد جامعتك للمقارنة في QS 2026 ←</a>`;
+
   dom.appMain.innerHTML = `
     <div class="container page-enter">
       <!-- Executive Hero -->
       <section class="home-hero">
         <div>
-          <h1>لوحة متابعة منح هندسة الميكاترونيكس العالمية</h1>
-          <p>تغطية شاملة لأفضل منح الماجستير والبحث العلمي في الميكاترونيكس، الروبوتات، الأوتوميشن، والبايو ميكاترونيكس — مرتبة حسب أولوية الدول والمواعيد العاجلة.</p>
+          <h1>دليل منح هندسة الميكاترونيكس العالمية (${totalCount} منحة)</h1>
+          <p>تغطية شاملة لأفضل منح الماجستير والبحث العلمي في الميكاترونيكس، الروبوتات، الأوتوميشن، والبايو ميكاترونيكس — مرتبة حسب أولوية الدول والمواعيد العاجلة وتصنيف QS 2026.</p>
         </div>
         <div class="home-hero-meta">
           <span class="meta-chip" title="${escapeHtml(formatArabicDate(state.metadata?.last_updated))}">🔄 آخر تحديث تلقائي: <span class="ltr-text">${escapeHtml(state.metadata?.last_updated || '—')}</span></span>
+          ${homeUniChipHtml}
           <a href="#/analysis" class="btn btn-secondary btn-sm">📊 التحليلات وتصنيف الجامعات</a>
-          <a href="#/prep-guide" class="btn btn-secondary btn-sm">🎓 دليل التحضير والمتطلبات</a>
           <a href="#/cv-matcher" class="btn btn-secondary btn-sm">📄 فاحص الـ CV والمطابقة</a>
           <a href="#/my-tracker" class="btn btn-secondary btn-sm">🔖 قائمة متابعتي (${getTrackedCount(state.validScholarshipIds)})</a>
         </div>
@@ -842,7 +1013,7 @@ function renderHomePage() {
             <span class="kpi-label">منح مجانية مفتوحة الآن</span>
             ${renderUrgentBang('منح ممولة بالكامل مفتوحة للتقديم الآن!')}
           </div>
-          <div class="kpi-value">${openFree.length}</div>
+          <div class="kpi-value">${openFreeAll.length}</div>
           <div class="kpi-hint">تمويل كامل — الحق جهّز وقدّم!</div>
         </a>
 
@@ -851,34 +1022,35 @@ function renderHomePage() {
             <span class="kpi-label">تفتح قريباً</span>
             <span aria-hidden="true">🗓️</span>
           </div>
-          <div class="kpi-value">${upcomingList.length}</div>
+          <div class="kpi-value">${upcomingAll.length}</div>
           <div class="kpi-hint">جهّز أوراقك قبل فتح الباب</div>
         </a>
       </section>
 
-      <!-- Urgent Section: Free Open Scholarships -->
-      <section class="section-block" id="urgent-open-section">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title"><span class="siren-pulse" aria-hidden="true">🚨</span> منح مجانية مفتوحة للتقديم الآن</h2>
-            <p class="section-subtitle">مرتبة تلقائياً حسب فئة الأولوية (الفئة 1 ← الفئة 5) ثم أقرب موعد إغلاق.</p>
-          </div>
-          <span class="badge badge-open">${escapeHtml(formatArabicCount(openFree.length))} عاجلة</span>
+      <!-- Quick Directory Filter Bar (including ⬆️ أعلى من جامعتي فقط) -->
+      <div class="directory-filter-strip" role="group" aria-label="تصفية دليل المنح">
+        <span class="dfs-label">🔍 تصفية سريعة:</span>
+        <div class="filter-bar">
+          <button type="button" class="filter-pill ${state.directoryFilter === 'all' ? 'is-active' : ''}" data-dir-filter="all">
+            الكل (${totalCount})
+          </button>
+          <button type="button" class="filter-pill ${state.directoryFilter === 'open' ? 'is-active' : ''}" data-dir-filter="open">
+            🚨 مفتوح الآن فقط
+          </button>
+          <button type="button" class="filter-pill ${state.directoryFilter === 'full' ? 'is-active' : ''}" data-dir-filter="full">
+            ✨ تمويل كامل فقط
+          </button>
+          ${
+            homeUni
+              ? `<button type="button" class="filter-pill filter-pill-higher ${state.directoryFilter === 'higher' ? 'is-active' : ''}" data-dir-filter="higher" id="dir-higher-only-btn">
+                  ⬆️ أعلى من جامعتي فقط (${higherUniAll.length})
+                </button>`
+              : ''
+          }
         </div>
-        <div class="cards-grid">${urgentCardsHtml}</div>
-      </section>
+      </div>
 
-      <!-- Upcoming Section -->
-      <section class="section-block" id="upcoming-section">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title"><span aria-hidden="true">⏳</span> منح هتفتح قريباً</h2>
-            <p class="section-subtitle">فرص عالية القيمة يمكنك تجهيز أوراقها واختبارات اللغة من الآن.</p>
-          </div>
-          <span class="badge badge-upcoming">${escapeHtml(formatArabicCount(upcomingList.length))} قادمة</span>
-        </div>
-        <div class="cards-grid">${upcomingCardsHtml}</div>
-      </section>
+      ${mainSectionsHtml}
 
       <!-- Quick Country Priority Grid -->
       <section class="section-block" id="priority-countries-section">
@@ -892,6 +1064,14 @@ function renderHomePage() {
       </section>
     </div>
   `;
+
+  // Directory filter buttons
+  dom.appMain.querySelectorAll('[data-dir-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.directoryFilter = btn.dataset.dirFilter;
+      renderScholarshipsDirectoryPage();
+    });
+  });
 
   // Smooth anchor scrolling for KPI cards without breaking hash routing
   dom.appMain.querySelectorAll('.kpi-card').forEach((card) => {
@@ -913,6 +1093,7 @@ function renderHomePage() {
 function applyCountryFilter(list, filterMode) {
   if (filterMode === 'open') return list.filter((s) => s.status === 'open');
   if (filterMode === 'full') return list.filter((s) => s.funding_type === 'full');
+  if (filterMode === 'higher') return list.filter((s) => s.type === 'university' && isHigherThanHome(s));
   return list;
 }
 
@@ -1078,6 +1259,13 @@ function renderCountryPage(countryId) {
           <button type="button" class="filter-pill ${state.countryFilter === 'full' ? 'is-active' : ''}" data-country-filter="full">
             ✨ تمويل كامل فقط
           </button>
+          ${
+            getHomeUniversity()
+              ? `<button type="button" class="filter-pill filter-pill-higher ${state.countryFilter === 'higher' ? 'is-active' : ''}" data-country-filter="higher">
+                  ⬆️ أعلى من جامعتي فقط
+                </button>`
+              : ''
+          }
         </div>
       </section>
 
@@ -1304,6 +1492,8 @@ function renderScholarshipDetailsPage(scholarshipId) {
             <div class="details-program">${escapeHtml(s.program_name)}</div>
 
             <div class="card-tracks">${trackTagsHtml}</div>
+
+            ${renderDetailsHomeComparisonBanner(s)}
 
             ${renderDetailsHeroStatusBox(s)}
 
@@ -1560,7 +1750,7 @@ function renderMyTrackerPage() {
         <span class="empty-state-icon">🔖</span>
         <h3>قائمة متابعتك فارغة حالياً</h3>
         <p>افتح أي منحة أو جامعة وحدد حالتها («⭐ مهتم» أو «📝 بجهّز الأوراق» أو «✅ تم التقديم») لمتابعة مواعيدها وتجهيز أوراقك هنا.</p>
-        <a href="#/" class="btn btn-primary" style="margin-top:6px;">استكشف المنح المفتوحة الآن</a>
+        <a href="#/scholarships" class="btn btn-primary" style="margin-top:6px;">استكشف المنح المفتوحة الآن</a>
       </div>
     `;
   } else {
@@ -1584,7 +1774,11 @@ function renderMyTrackerPage() {
                   <div class="card-country-line">
                     ${country ? `<span class="flag-emoji">${escapeHtml(country.flag)}</span> <span>${escapeHtml(country.name_ar)}</span>` : ''}
                   </div>
-                  ${renderFundingBadge(s.funding_type)}
+                  <div class="card-badges-right">
+                    ${renderFundingBadge(s.funding_type)}
+                    ${renderRankingBadge(s)}
+                    ${renderHomeComparisonBadge(s)}
+                  </div>
                 </div>
 
                 <div class="card-titles">
@@ -1732,7 +1926,7 @@ function renderNotFoundPage(message = 'الصفحة المطلوبة غير مو
 function parseHashRoute() {
   const raw = window.location.hash.replace(/^#/, '');
   if (!raw || raw === '/' || raw === '') {
-    return { name: 'home', param: null, query: new URLSearchParams() };
+    return { name: 'landing', param: null, query: new URLSearchParams() };
   }
   const qIdx = raw.indexOf('?');
   const pathRaw = qIdx >= 0 ? raw.slice(0, qIdx) : raw;
@@ -1748,6 +1942,9 @@ function parseHashRoute() {
     }
   });
 
+  if (parts[0] === 'scholarships') {
+    return { name: 'scholarships', param: null, query };
+  }
   if (parts[0] === 'country' && parts[1]) {
     return { name: 'country', param: parts[1], query };
   }
@@ -1786,17 +1983,32 @@ function handleRouteChange(isInitial = false) {
   const route = parseHashRoute();
   state.currentRoute = route;
 
-  // Reset country filter when switching to a different country
+  // Reset country / directory filter when entering routes
   if (route.name === 'country') {
     state.countryFilter = 'all';
+  }
+  if (route.name === 'scholarships') {
+    state.directoryFilter = route.query?.get('higher') === '1' && getHomeUniversity() ? 'higher' : 'all';
   }
 
   renderNavigation();
 
   switch (route.name) {
-    case 'home':
-      document.title = 'بوابة المنح — متابعة منح هندسة الميكاترونيكس';
-      renderHomePage();
+    case 'landing':
+      document.title = 'بوابة المنح — منصة تتبع منح الدراسات العليا لخريجي هندسة الميكاترونيكس والروبوتيكس';
+      ScholarshipsLanding.render(dom.appMain, {
+        scholarships: state.scholarships,
+        countries: state.countries,
+        continents: state.continents,
+        countriesById: state.countriesById,
+        continentsById: state.continentsById,
+        tracks: TRACKS,
+        showToast,
+      });
+      break;
+    case 'scholarships':
+      document.title = 'دليل المنح العالمية — بوابة المنح';
+      renderScholarshipsDirectoryPage();
       break;
     case 'country': {
       const c = state.countriesById.get(route.param);

@@ -3,6 +3,8 @@
  * Dedicated Phase 7 ES6+ module for Scholarships_App (zero build step, Chart.js v4 + CSS fallback).
  */
 
+import { getHomeUniversity } from './storage.js';
+
 /* ==========================================================================
    Label Maps & Constants
    ========================================================================== */
@@ -783,7 +785,18 @@ function sortUniversitiesByRanking(unis, mode) {
 }
 
 function renderRankingsLeaderboardSection(list, ctx) {
+  const Compare = typeof window !== 'undefined' ? window.ScholarshipsUniversityCompare : null;
+  const homeUni = getHomeUniversity();
+  const compareOf = (s) => (Compare && homeUni ? Compare.compareTargetToHome(s, homeUni) : null);
+
+  if (uiState.rankFilter === 'higher' && !homeUni) {
+    uiState.rankFilter = 'all';
+  }
+
   const allUnis = list.filter((s) => s.type === 'university');
+  const higherCount = homeUni
+    ? allUnis.filter((s) => compareOf(s)?.status === 'higher').length
+    : 0;
   const top10Count = allUnis.filter((s) => {
     const n = s.structured?.global_ranking?.qs_world_rank_num;
     return typeof n === 'number' && n <= 10;
@@ -814,7 +827,24 @@ function renderRankingsLeaderboardSection(list, ctx) {
     filteredUnis = allUnis.filter(
       (s) => s.structured?.global_ranking?.ranking_tier === 'specialized_research'
     );
+  } else if (uiState.rankFilter === 'higher' && homeUni) {
+    filteredUnis = allUnis.filter((s) => compareOf(s)?.status === 'higher');
   }
+
+  const renderCmpMiniBadge = (s) => {
+    const cmp = compareOf(s);
+    if (!cmp || !cmp.shortBadgeAr) return '';
+    if (cmp.status === 'higher') {
+      return `<span class="badge badge-cmp-higher" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+    }
+    if (cmp.status === 'similar') {
+      return `<span class="badge badge-cmp-similar" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+    }
+    if (cmp.status === 'lower') {
+      return `<span class="badge badge-cmp-lower" title="${escapeHtml(cmp.tooltipAr)}">${escapeHtml(cmp.shortBadgeAr)}</span>`;
+    }
+    return '';
+  };
 
   const sortedUnis = sortUniversitiesByRanking(filteredUnis, uiState.rankSort);
   const canExpand = sortedUnis.length > LEADERBOARD_PREVIEW_LIMIT;
@@ -859,6 +889,7 @@ function renderRankingsLeaderboardSection(list, ctx) {
                   <span class="flag-emoji">${escapeHtml(c?.flag || '')}</span>
                   <span>${escapeHtml(c?.name_ar || '')}</span>
                   ${cont ? `<span>· ${escapeHtml(cont.name_ar)}</span>` : ''}
+                  ${renderCmpMiniBadge(s)}
                 </span>
                 ${
                   gr.ranking_note_ar
@@ -903,7 +934,7 @@ function renderRankingsLeaderboardSection(list, ctx) {
         return `
           <a href="#/scholarship/${encodeURIComponent(s.id)}" class="analysis-mobile-card">
             <div class="amc-top">
-              <div class="amc-badges">${worldBadge}${engBadge}</div>
+              <div class="amc-badges">${worldBadge}${engBadge}${renderCmpMiniBadge(s)}</div>
               <span class="ease-chip ${tierCls} ltr-text">${st.ease_score}/100</span>
             </div>
             <div class="amc-title">${escapeHtml(s.name_ar)}</div>
@@ -986,6 +1017,11 @@ function renderRankingsLeaderboardSection(list, ctx) {
 
         <div class="filter-bar" role="group" aria-label="تصفية جدول الجامعات">
           <button type="button" class="filter-pill ${uiState.rankFilter === 'all' ? 'is-active' : ''}" data-rank-filter="all">الكل (${allUnis.length})</button>
+          ${
+            homeUni
+              ? `<button type="button" class="filter-pill filter-pill-higher ${uiState.rankFilter === 'higher' ? 'is-active' : ''}" data-rank-filter="higher" id="analysis-higher-only-btn">⬆️ أعلى من جامعتي فقط (${higherCount})</button>`
+              : ''
+          }
           <button type="button" class="filter-pill ${uiState.rankFilter === 'top_50' ? 'is-active' : ''}" data-rank-filter="top_50">Top 50 فقط</button>
           <button type="button" class="filter-pill ${uiState.rankFilter === 'open' ? 'is-active' : ''}" data-rank-filter="open">🚨 مفتوح الآن</button>
           <button type="button" class="filter-pill ${uiState.rankFilter === 'full' ? 'is-active' : ''}" data-rank-filter="full">💰 تمويل كامل مجاني</button>

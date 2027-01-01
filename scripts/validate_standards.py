@@ -31,6 +31,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 WRITING_PATH = ROOT_DIR / "docs" / "data" / "writing_standards.json"
 CV_ATS_PATH = ROOT_DIR / "docs" / "data" / "cv_ats_standards.json"
 PREP_GUIDE_PATH = ROOT_DIR / "docs" / "data" / "prep_guide.json"
+HOME_UNIVERSITIES_PATH = ROOT_DIR / "docs" / "data" / "home_universities.json"
 
 EXPECTED_EXAM_CATEGORIES = {"english", "aptitude", "foreign_lang"}
 
@@ -753,11 +754,90 @@ def validate_prep_guide(errors: list[str]) -> dict[str, Any]:
     return stats
 
 
+def validate_home_universities(errors: list[str]) -> dict[str, Any]:
+    stats: dict[str, Any] = {
+        "total": 0,
+        "with_eng_rank": 0,
+        "with_world_rank": 0,
+        "default_id": "",
+    }
+    data = load_utf8_json(HOME_UNIVERSITIES_PATH, errors)
+    if data is None:
+        return stats
+
+    meta = data.get("metadata")
+    default_id = ""
+    if not isinstance(meta, dict):
+        errors.append("home_universities.metadata must be an object.")
+    else:
+        if not isinstance(meta.get("version"), str) or not SEMVER_RE.match(meta["version"]):
+            errors.append("home_universities.metadata.version must follow SemVer.")
+        if not is_valid_iso_date(meta.get("last_updated")):
+            errors.append("home_universities.metadata.last_updated must be YYYY-MM-DD.")
+        default_id = meta.get("default_university_id", "")
+        if not is_non_empty_str(default_id):
+            errors.append("home_universities.metadata.default_university_id must be non-empty.")
+
+    unis = data.get("universities")
+    if not isinstance(unis, list) or len(unis) < 20:
+        errors.append("home_universities.universities must be an array with at least 20 Egyptian engineering faculties.")
+        return stats
+
+    seen_ids: set[str] = set()
+    for idx, uni in enumerate(unis):
+        ulabel = f"home_universities.universities[{idx}]"
+        if not isinstance(uni, dict):
+            errors.append(f"{ulabel} must be an object.")
+            continue
+        uid = uni.get("id")
+        if not is_non_empty_str(uid):
+            errors.append(f"{ulabel}.id must be a non-empty string.")
+        elif uid in seen_ids:
+            errors.append(f"home_universities: duplicate id '{uid}'.")
+        else:
+            seen_ids.add(uid)
+
+        for field in ("name_ar", "name_en", "country_ar", "country_code", "ranking_source"):
+            if not is_non_empty_str(uni.get(field)):
+                errors.append(f"{ulabel}.{field} must be a non-empty string.")
+        if uni.get("country_code") != "EG":
+            errors.append(f"{ulabel}.country_code must be 'EG' (Egypt-only scope, got {uni.get('country_code')!r}).")
+        if not is_non_empty_str_list(uni.get("aliases")):
+            errors.append(f"{ulabel}.aliases must be a non-empty array of strings.")
+
+        for num_field, disp_field in (
+            ("qs_world_rank_num", "qs_world_rank_display"),
+            ("qs_eng_tech_rank_num", "qs_eng_tech_rank_display"),
+        ):
+            num_val = uni.get(num_field)
+            disp_val = uni.get(disp_field)
+            if num_val is not None:
+                if not isinstance(num_val, int) or isinstance(num_val, bool) or not (1 <= num_val <= 2000):
+                    errors.append(f"{ulabel}.{num_field} must be int in 1..2000 or null (got {num_val!r}).")
+                if not is_non_empty_str(disp_val):
+                    errors.append(f"{ulabel}.{disp_field} must be non-empty string when {num_field} is set.")
+            elif disp_val is not None:
+                errors.append(f"{ulabel}.{disp_field} must be null when {num_field} is null.")
+
+        if uni.get("qs_eng_tech_rank_num") is not None:
+            stats["with_eng_rank"] += 1
+        if uni.get("qs_world_rank_num") is not None:
+            stats["with_world_rank"] += 1
+
+    if default_id and default_id not in seen_ids:
+        errors.append(f"home_universities.metadata.default_university_id '{default_id}' not found in universities list.")
+
+    stats["total"] = len(unis)
+    stats["default_id"] = default_id
+    return stats
+
+
 def main() -> int:
     errors: list[str] = []
     writing_stats = validate_writing_standards(errors)
     cv_stats = validate_cv_ats_standards(errors)
     prep_stats = validate_prep_guide(errors)
+    home_unis_stats = validate_home_universities(errors)
 
     if errors:
         print(f"[FAILED] Knowledge base validation failed with {len(errors)} error(s):")
@@ -766,7 +846,7 @@ def main() -> int:
         return 1
 
     print("=" * 68)
-    print("Scholarships_App — Knowledge Bases Integrity Report (Phases 5 & 8)")
+    print("Scholarships_App — Knowledge Bases Integrity Report (Phases 5, 8 & 12)")
     print("=" * 68)
     print(f"1) writing_standards.json : {WRITING_PATH}")
     print(f"   Document Types         : {writing_stats['doc_types']} ({', '.join(EXPECTED_DOC_TYPES)})")
@@ -790,8 +870,12 @@ def main() -> int:
     print(f"   LOR Templates          : {prep_stats['lor_templates']} templates (EN + AR) + Cold Email + Follow-up")
     print(f"   Attestation Cards      : {prep_stats['attestation_cards']} official doc/equivalency guides")
     print(f"   6-Month Roadmap Steps  : {prep_stats['roadmap_steps']} persistent milestones")
+    print("-" * 68)
+    print(f"4) home_universities.json : {HOME_UNIVERSITIES_PATH}")
+    print(f"   Egypt Eng. Faculties   : {home_unis_stats['total']} (default: {home_unis_stats['default_id']})")
+    print(f"   With QS Eng&Tech 2026  : {home_unis_stats['with_eng_rank']} | With QS World 2026: {home_unis_stats['with_world_rank']}")
     print("=" * 68)
-    print("[OK] All Phase 5 & 8 schema, weight, UTF-8, URL, and dual JS/Python regex checks PASSED.")
+    print("[OK] All Phase 5, 8 & 12 schema, weight, UTF-8, URL, and dual JS/Python regex checks PASSED.")
     return 0
 
 

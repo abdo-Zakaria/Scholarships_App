@@ -8,6 +8,7 @@ const ROADMAP_KEY = 'scholarships_app_prep_roadmap_v1';
 const CV_PROFILE_KEY = 'scholarships_app_cv_profile_v1';
 const SOP_DRAFTS_KEY = 'scholarships_app_sop_drafts_v1';
 const BYOK_KEY = 'scholarships_app_byok_v1';
+const HOME_UNIVERSITY_KEY = 'scholarships_app_home_university_v1';
 
 // In-memory session fallback when user chooses NOT to persist Gemini API key in localStorage
 let sessionByokConfig = null;
@@ -434,4 +435,126 @@ export function clearBYOKConfig() {
   } catch {
     // Ignore storage errors gracefully
   }
+}
+
+/* ---------- Home University (Egypt Engineering Faculty) Persistence (Phase 12) ---------- */
+
+export const DEFAULT_HOME_UNIVERSITY = {
+  id: 'eg-ain-shams-eng',
+  is_default: true,
+  isCustom: false,
+  name_ar: 'كلية الهندسة — جامعة عين شمس',
+  name_en: 'Faculty of Engineering, Ain Shams University',
+  short_name_ar: 'هندسة عين شمس',
+  country_ar: 'مصر',
+  country_code: 'EG',
+  sector_ar: 'حكومية',
+  qs_eng_tech_rank_num: 245,
+  qs_eng_tech_rank_display: '#=245',
+  qs_world_rank_num: 542,
+  qs_world_rank_display: '#=542',
+  sub_subjects_ar: 'الهندسة الكهربائية والإلكترونية: 201–250 | الهندسة الميكانيكية والتصنيع: 251–300',
+  ranking_source: 'QS World University Rankings 2026',
+  note_ar: 'ثاني أعلى كلية هندسة في مصر بتصنيف QS للهندسة والتكنولوجيا 2026 (#=245 عالمياً).',
+};
+
+function normalizeHomeUniversity(raw) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const engNum =
+    typeof raw.qs_eng_tech_rank_num === 'number' &&
+    !Number.isNaN(raw.qs_eng_tech_rank_num) &&
+    raw.qs_eng_tech_rank_num > 0
+      ? Math.round(raw.qs_eng_tech_rank_num)
+      : null;
+  const worldNum =
+    typeof raw.qs_world_rank_num === 'number' &&
+    !Number.isNaN(raw.qs_world_rank_num) &&
+    raw.qs_world_rank_num > 0
+      ? Math.round(raw.qs_world_rank_num)
+      : null;
+
+  const nameAr = typeof raw.name_ar === 'string' && raw.name_ar.trim() ? raw.name_ar.trim() : '';
+  const nameEn = typeof raw.name_en === 'string' && raw.name_en.trim() ? raw.name_en.trim() : nameAr;
+  if (!nameAr && !nameEn) return null;
+
+  return {
+    id: typeof raw.id === 'string' && raw.id.trim() ? raw.id.trim() : 'custom-egypt-eng',
+    is_default: Boolean(raw.is_default),
+    isCustom: Boolean(raw.isCustom),
+    name_ar: nameAr || nameEn,
+    name_en: nameEn || nameAr,
+    short_name_ar:
+      typeof raw.short_name_ar === 'string' && raw.short_name_ar.trim()
+        ? raw.short_name_ar.trim()
+        : nameAr || nameEn,
+    country_ar: typeof raw.country_ar === 'string' && raw.country_ar.trim() ? raw.country_ar.trim() : 'مصر',
+    country_code: typeof raw.country_code === 'string' && raw.country_code.trim() ? raw.country_code.trim() : 'EG',
+    sector_ar: typeof raw.sector_ar === 'string' ? raw.sector_ar : '',
+    qs_eng_tech_rank_num: engNum,
+    qs_eng_tech_rank_display:
+      engNum !== null
+        ? (typeof raw.qs_eng_tech_rank_display === 'string' && raw.qs_eng_tech_rank_display.trim()
+            ? raw.qs_eng_tech_rank_display.trim()
+            : `#${engNum}`)
+        : null,
+    qs_world_rank_num: worldNum,
+    qs_world_rank_display:
+      worldNum !== null
+        ? (typeof raw.qs_world_rank_display === 'string' && raw.qs_world_rank_display.trim()
+            ? raw.qs_world_rank_display.trim()
+            : `#${worldNum}`)
+        : null,
+    sub_subjects_ar: typeof raw.sub_subjects_ar === 'string' ? raw.sub_subjects_ar : null,
+    ranking_source:
+      typeof raw.ranking_source === 'string' && raw.ranking_source.trim()
+        ? raw.ranking_source.trim()
+        : 'QS World University Rankings 2026',
+    note_ar: typeof raw.note_ar === 'string' ? raw.note_ar : null,
+  };
+}
+
+export function getHomeUniversity() {
+  try {
+    const raw = localStorage.getItem(HOME_UNIVERSITY_KEY);
+    if (!raw) {
+      // Default out-of-the-box: Faculty of Engineering, Ain Shams University
+      return { ...DEFAULT_HOME_UNIVERSITY };
+    }
+    const parsed = JSON.parse(raw);
+    if (parsed && parsed.__cleared === true) {
+      return null;
+    }
+    return normalizeHomeUniversity(parsed) || { ...DEFAULT_HOME_UNIVERSITY };
+  } catch {
+    return { ...DEFAULT_HOME_UNIVERSITY };
+  }
+}
+
+export function saveHomeUniversity(uniObj) {
+  const clean = normalizeHomeUniversity(uniObj);
+  if (!clean) return getHomeUniversity();
+  try {
+    localStorage.setItem(HOME_UNIVERSITY_KEY, JSON.stringify(clean));
+  } catch {
+    // Ignore storage errors gracefully
+  }
+  return clean;
+}
+
+export function clearHomeUniversity() {
+  try {
+    localStorage.setItem(HOME_UNIVERSITY_KEY, JSON.stringify({ __cleared: true }));
+  } catch {
+    // Ignore storage errors gracefully
+  }
+  return null;
+}
+
+export function resetDefaultHomeUniversity() {
+  try {
+    localStorage.removeItem(HOME_UNIVERSITY_KEY);
+  } catch {
+    // Ignore storage errors gracefully
+  }
+  return { ...DEFAULT_HOME_UNIVERSITY };
 }
