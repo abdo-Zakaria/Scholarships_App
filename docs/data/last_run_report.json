@@ -3,9 +3,11 @@
   "mode": "daily",
   "queries_executed": 0,
   "expired_closed_count": 0,
-  "updated_count": 0,
+  "updated_count": 4,
   "new_added_count": 0,
-  "newly_opened_ids": [],
+  "newly_opened_ids": [
+    "it-polimi-dsu"
+  ],
   "new_ids": [],
   "errors_count": 0
 }
