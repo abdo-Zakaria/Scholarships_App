@@ -1208,7 +1208,8 @@ async function handlePdfFileSelected(file) {
 
     runAnalysisEngines({ autoFillFromCv: true, persist: true });
     renderFullShell();
-    activeContext?.showToast?.('تم فحص الـ CV ومطابقته مع الـ 80 منحة ✅');
+    const totalCount = activeContext?.scholarships?.length || 0;
+    activeContext?.showToast?.(`تم فحص الـ CV ومطابقته مع الـ ${totalCount} منحة ✅`);
   } catch (err) {
     console.error('PDF extraction error:', err);
     let msg = 'تعذر قراءة ملف PDF — تأكد أنه غير تالف أو انتقل لتبويب «لصق نص» للصق السيرة مباشرة.';
@@ -1361,7 +1362,8 @@ function bindShellEvents() {
     uiState.activeResultView = 'matcher';
     runAnalysisEngines({ autoFillFromCv: false, persist: true });
     renderResultsRegion();
-    activeContext.showToast?.('تم تحديث مطابقة الـ 80 منحة حسب ملفك ⚡');
+    const totalCount = activeContext?.scholarships?.length || 0;
+    activeContext.showToast?.(`تم تحديث مطابقة الـ ${totalCount} منحة حسب ملفك ⚡`);
     requestAnimationFrame(() => {
       document.getElementById('cv-results-region')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });

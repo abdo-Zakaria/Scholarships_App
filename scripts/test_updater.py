@@ -514,6 +514,39 @@ class TestDailyUpdater(unittest.TestCase):
         self.assertEqual(eth_rank["qs_world_rank_display"], "#7")
         self.assertEqual(eth_rank["qs_eng_tech_rank_display"], "#3")
 
+    # ------------------------------------------------------------------
+    # Test 10 (Phase 13): Always Refreshes metadata.last_updated & Writes Report
+    # ------------------------------------------------------------------
+    def test_always_refreshes_last_updated_and_writes_report_on_zero_changes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_root = Path(tmpdir)
+            live_path = tmp_root / "scholarships.json"
+            temp_path = tmp_root / "scholarships.tmp.json"
+            report_path = tmp_root / "last_run_report.json"
+
+            dataset = make_minimal_dataset()
+            dataset["metadata"]["last_updated"] = "2026-12-31"
+            dataset["scholarships"][0]["deadline"] = "2027-02-15"
+            dataset["scholarships"][0]["expected_opening"] = "سبتمبر - فبراير سنوياً"
+            live_path.write_text(json.dumps(dataset, ensure_ascii=False, indent=2), encoding="utf-8")
+
+            exit_code = updater.run_pipeline(
+                mode="daily",
+                dry_run=False,
+                skip_network=True,
+                data_path=live_path,
+                tmp_path=temp_path,
+                report_path=report_path,
+                today=datetime.date(2027, 1, 2),
+            )
+            self.assertEqual(exit_code, 0)
+            updated = json.loads(live_path.read_text(encoding="utf-8"))
+            self.assertEqual(updated["metadata"]["last_updated"], "2027-01-02")
+            self.assertTrue(report_path.exists())
+            rep = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertEqual(rep["run_date"], "2027-01-02")
+            self.assertEqual(rep["new_added_count"], 0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

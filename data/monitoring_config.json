@@ -1,7 +1,7 @@
 {
-  "config_version": "1.0.0",
+  "config_version": "1.1.0",
   "target_academic_cycle": "2027-2028",
-  "reference_date": "2026-12-31",
+  "reference_date": "2027-01-02",
   "applicant_profile": {
     "degree": "B.Sc. in Mechatronics Engineering",
     "nationality_focus": "Egyptian / International",
@@ -42,9 +42,24 @@
         "query": "(\"METU\" OR \"ITU Istanbul Technical University\") master mechatronics control automation international admission 2027"
       },
       {
+        "priority_tier": 2,
+        "country_id": "turkey",
+        "query": "(\"TUBITAK 2215\" OR \"Ozyegin University\" OR \"Bogazici University\" OR \"Yildiz Technical\" OR \"IZTECH\" OR \"TOBB ETU\") funded MSc robotics mechatronics 2027"
+      },
+      {
         "priority_tier": 3,
         "country_id": "germany",
         "query": "(\"DAAD\" OR \"Erasmus Mundus EU4M\" OR \"TUM\" OR \"RWTH Aachen\" OR \"KIT\") master robotics mechatronics scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "germany",
+        "query": "(\"TU Berlin\" OR \"TU Dresden\" OR \"TU Darmstadt\" OR \"University of Bonn Mobile Robotics\" OR \"TUHH Mechatronics\" OR \"FAU Erlangen\") master admission deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "spain",
+        "query": "(\"Erasmus Mundus IFROS\" OR \"Erasmus Mundus EMECS\" OR \"Erasmus Mundus SSIS\" OR \"Erasmus Mundus MAIA\" OR \"E-PiCo\") robotics embedded scholarship deadline 2027"
       },
       {
         "priority_tier": 3,
@@ -68,23 +83,48 @@
       },
       {
         "priority_tier": 3,
+        "country_id": "italy",
+        "query": "(\"University of Bologna Automation\" OR \"Sapienza AI Robotics\" OR \"University of Padua Control\" OR \"ER.GO\" OR \"LazioDiSCo\") scholarship deadline 2027"
+      },
+      {
+        "priority_tier": 3,
         "country_id": "uk",
         "query": "(\"Chevening\" OR \"GREAT Scholarship Egypt\" OR \"Imperial College\" OR \"University of Edinburgh\") robotics bioengineering master 2027"
       },
       {
         "priority_tier": 3,
+        "country_id": "uk",
+        "query": "(\"Clarendon Fund Oxford\" OR \"Gates Cambridge\" OR \"UCL Robotics\" OR \"Bristol Think Big\" OR \"University of Sheffield ACSE\") engineering scholarship 2027"
+      },
+      {
+        "priority_tier": 3,
         "country_id": "france",
-        "query": "(\"Eiffel Excellence Scholarship\" OR \"JEMARO\" OR \"Erasmus Mundus MIR\") robotics master deadline 2027"
+        "query": "(\"Eiffel Excellence Scholarship\" OR \"JEMARO\" OR \"Erasmus Mundus MIR\" OR \"IP Paris\" OR \"Centrale Nantes CORO\" OR \"Grenoble Alpes\") robotics master deadline 2027"
       },
       {
         "priority_tier": 3,
         "country_id": "sweden",
-        "query": "(\"Swedish Institute Scholarship\" OR \"KTH\" OR \"Chalmers\") robotics mechatronics master deadline 2027"
+        "query": "(\"Swedish Institute Scholarship\" OR \"KTH\" OR \"Chalmers IPOET\" OR \"Lund University Global Scholarship\") robotics mechatronics master deadline 2027"
+      },
+      {
+        "priority_tier": 3,
+        "country_id": "austria",
+        "query": "(\"TU Wien\" OR \"DTU Autonomous Systems\" OR \"NTNU Cybernetics\" OR \"Ghent University Master Mind\" OR \"UPC Barcelona\" OR \"UC3M Robotics\") master scholarship 2027"
       },
       {
         "priority_tier": 4,
         "country_id": "usa",
         "query": "(\"Fulbright Egypt\" OR \"MIT Biomechatronics\" OR \"CMU Robotics\" OR \"Georgia Tech\" OR \"Johns Hopkins LCSR\") funded MS PhD deadline 2027"
+      },
+      {
+        "priority_tier": 4,
+        "country_id": "usa",
+        "query": "(\"UC Berkeley\" OR \"Caltech\" OR \"Cornell\" OR \"UIUC\" OR \"Purdue\" OR \"UT Austin\" OR \"UPenn GRASP\") robotics mechatronics funded MS PhD 2027"
+      },
+      {
+        "priority_tier": 4,
+        "country_id": "usa",
+        "query": "(\"UCLA RoMeLa\" OR \"UCSD Robotics\" OR \"University of Washington Biomechatronics\" OR \"Northwestern MSR\" OR \"Oregon State CoRIS\" OR \"WPI Robotics\" OR \"Rice MAHI\") 2027"
       },
       {
         "priority_tier": 4,
@@ -109,7 +149,12 @@
       {
         "priority_tier": 5,
         "country_id": "canada",
-        "query": "(\"University of Waterloo\" OR \"University of Toronto UTIAS\" OR \"McGill\" OR \"Vanier\") mechatronics robotics funded MASc 2027"
+        "query": "(\"University of Waterloo\" OR \"University of Toronto UTIAS\" OR \"McGill CIM\" OR \"UBC\" OR \"Vanier\" OR \"Ontario Graduate Scholarship OGS\") mechatronics robotics funded MASc 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "canada",
+        "query": "(\"University of Alberta\" OR \"Simon Fraser Mechatronics\" OR \"McMaster\" OR \"Western University\" OR \"Queen's Ingenuity Labs\" OR \"Polytechnique Montreal\") funded MASc robotics 2027"
       },
       {
         "priority_tier": 5,
@@ -169,19 +214,37 @@
     ],
     "turkey": [
       "turkiyeburslari.gov.tr",
+      "e-bideb.tubitak.gov.tr",
       "gsse.ku.edu.tr",
       "fens.sabanciuniv.edu",
       "fbe.metu.edu.tr",
       "lee.itu.edu.tr",
-      "w3.bilkent.edu.tr"
+      "w3.bilkent.edu.tr",
+      "adaylar.bogazici.edu.tr",
+      "ozyegin.edu.tr",
+      "fbe.yildiz.edu.tr",
+      "gtu.edu.tr",
+      "ogs.iyte.edu.tr",
+      "fenbilimleri.hacettepe.edu.tr",
+      "etu.edu.tr",
+      "grad.agu.edu.tr",
+      "bau.edu.tr"
     ],
     "germany": [
       "daad.de",
       "eu4m.eu",
+      "emecs.eit.uni-kl.de",
       "rwth-aachen.de",
       "tum.de",
       "kit.edu",
-      "uni-stuttgart.de"
+      "uni-stuttgart.de",
+      "tu.berlin",
+      "tu-dresden.de",
+      "tu-darmstadt.de",
+      "fau.eu",
+      "uni-freiburg.de",
+      "uni-bonn.de",
+      "tuhh.de"
     ],
     "netherlands": [
       "studyinnl.org",
@@ -224,10 +287,28 @@
     ],
     "belgium": [
       "kuleuven.be",
+      "ugent.be",
       "studyinflanders.be"
     ],
     "finland": [
-      "aalto.fi"
+      "aalto.fi",
+      "ssi-master.eu"
+    ],
+    "austria": [
+      "tuwien.at",
+      "oead.at"
+    ],
+    "denmark": [
+      "dtu.dk"
+    ],
+    "norway": [
+      "ntnu.edu"
+    ],
+    "spain": [
+      "ifrosmaster.org",
+      "maiamaster.org",
+      "upc.edu",
+      "uc3m.es"
     ],
     "usa": [
       "fulbright-egypt.org",

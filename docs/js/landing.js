@@ -67,8 +67,8 @@ const PLATFORM_FEATURES = [
     id: 'cv_matcher',
     icon: '📄',
     title: 'فاحص السيرة الذاتية ومطابقة المنح (CV Matcher)',
-    definition:
-      'رفع الـ CV بصيغة PDF لتقييمه من 100 نقطة وفق معايير ATS الأكاديمية، ثم مطابقته تلقائياً مع الـ 80 منحة لتحديد المنح المؤهل لها حالياً، والمنح التي ينقصك فيها شرط واحد، مع محاكي يوضح أثر إضافة اختبار لغة أو GRE على فرصك.',
+    definitionFn: (ctx) =>
+      `رفع الـ CV بصيغة PDF لتقييمه من 100 نقطة وفق معايير ATS الأكاديمية، ثم مطابقته تلقائياً مع الـ ${ctx.scholarships.length} منحة لتحديد المنح المؤهل لها حالياً، والمنح التي ينقصك فيها شرط واحد، مع محاكي يوضح أثر إضافة اختبار لغة أو GRE على فرصك.`,
     ctaLabel: 'افحص سيرتك الذاتية الآن ←',
     route: '#/cv-matcher',
     statFn: () => 'تقييم ATS محلي 100% داخل متصفحك بدون رفع لسيرفر',
@@ -202,7 +202,10 @@ function renderHeroSection(ctx) {
   `;
 }
 
-function renderHowItWorksSection() {
+function renderHowItWorksSection(ctx) {
+  const totalScholarships = ctx.scholarships.length;
+  const totalCountries = ctx.countries.length;
+  const totalContinents = ctx.continents.length;
   return `
     <section class="landing-section" aria-labelledby="how-it-works-title">
       <div class="landing-section-head">
@@ -214,7 +217,7 @@ function renderHowItWorksSection() {
         <article class="landing-how-card reveal-stagger-1">
           <div class="lhc-icon" aria-hidden="true">🌍</div>
           <div class="lhc-num ltr-text">01</div>
-          <p class="lhc-text">تضم قاعدة بيانات لـ 80 منحة حقيقية عبر 22 دولة في 4 قارات، مقسمة بين منح السفارات والحكومات والجامعات الكبرى.</p>
+          <p class="lhc-text">تضم قاعدة بيانات لـ ${totalScholarships} منحة حقيقية عبر ${totalCountries} دولة في ${totalContinents} قارات، مقسمة بين منح السفارات والحكومات والجامعات الكبرى.</p>
         </article>
 
         <article class="landing-how-card reveal-stagger-2">
@@ -227,6 +230,10 @@ function renderHowItWorksSection() {
   `;
 }
 
+function getFeatureDefinition(feat, ctx) {
+  return typeof feat.definitionFn === 'function' ? feat.definitionFn(ctx) : feat.definition;
+}
+
 function renderFeatureStageHtml(feat, idx, ctx) {
   return `
     <div class="lfs-stage-inner" data-stage-feature="${escapeHtml(feat.id)}">
@@ -235,7 +242,7 @@ function renderFeatureStageHtml(feat, idx, ctx) {
         <span class="badge badge-source ltr-text">0${idx + 1} / 0${PLATFORM_FEATURES.length}</span>
       </div>
       <h3 class="lfs-stage-title">${escapeHtml(feat.title)}</h3>
-      <p class="lfs-stage-desc">${escapeHtml(feat.definition)}</p>
+      <p class="lfs-stage-desc">${escapeHtml(getFeatureDefinition(feat, ctx))}</p>
       <div class="lfs-stage-stat">
         <span aria-hidden="true">✨</span>
         <span>${escapeHtml(feat.statFn(ctx))}</span>
@@ -279,7 +286,7 @@ function renderInteractiveFeaturesSection(ctx) {
           aria-labelledby="feature-tab-${idx}"
         >
           <div class="lfe-mobile-panel-inner">
-            <p class="lfe-mobile-desc">${escapeHtml(feat.definition)}</p>
+            <p class="lfe-mobile-desc">${escapeHtml(getFeatureDefinition(feat, ctx))}</p>
             <div class="lfe-mobile-meta">✨ ${escapeHtml(feat.statFn(ctx))}</div>
             <a href="${escapeHtml(feat.route)}" class="btn btn-primary btn-sm">
               ${escapeHtml(feat.ctaLabel)}
@@ -648,7 +655,7 @@ function renderFullLanding(universities) {
   activeMountEl.innerHTML = `
     <div class="container page-enter landing-page">
       ${renderHeroSection(ctx)}
-      ${renderHowItWorksSection()}
+      ${renderHowItWorksSection(ctx)}
       ${renderInteractiveFeaturesSection(ctx)}
       ${renderComparatorSection(universities, ctx)}
     </div>

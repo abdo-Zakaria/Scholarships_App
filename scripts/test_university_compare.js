@@ -114,9 +114,9 @@ test('3. Unranked Egyptian Engineering faculty (e.g., Minia / Zewail City) treat
   assert.strictEqual(cmpKaust.status, 'specialized');
 });
 
-test('4. summarizePlatformAgainstHome partitions all 57 university scholarships cleanly with 0 NaN', () => {
+test('4. summarizePlatformAgainstHome partitions all university scholarships cleanly with 0 NaN', () => {
   const expectedTotalUnis = scholarshipsData.scholarships.filter((s) => s.type === 'university').length;
-  assert.strictEqual(expectedTotalUnis, 57);
+  assert.ok(expectedTotalUnis >= 100, `Expected >= 100 university scholarships (got ${expectedTotalUnis})`);
 
   for (const id of ['eg-ain-shams-eng', 'eg-cairo-eng', 'eg-guc-eng', 'eg-minia-eng']) {
     const uni = unisById.get(id);

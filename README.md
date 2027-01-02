@@ -14,8 +14,9 @@ A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from
 
 ## ✨ Complete V2 Platform Features | مميزات المنصة الكاملة
 
-### 1. Global Scholarship Explorer & Priority Tracker (`#/`, `#/country/<id>`, `#/scholarship/<id>`, `#/my-tracker`)
-- **80 Real Seed Scholarships across 22 Countries & 4 Continents**: Covers national/embassy fellowships (Study in Saudi, Türkiye Bursları, DAAD, Erasmus Mundus EU4M/JEMARO/MIR, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, SINGA, GKS, MEXT, Vanier, Australia Awards/RTP) and flagship Mechatronics/Robotics/Bio-Mechatronics universities.
+### 1. Animated Landing Page, Global Scholarship Explorer & Priority Tracker (`#/`, `#/scholarships`, `#/country/<id>`, `#/scholarship/<id>`, `#/my-tracker`)
+- **157 Verified Scholarships across 26 Countries & 4 Continents**: Covers national/embassy fellowships (Study in Saudi, Türkiye Bursları, TÜBİTAK 2215, DAAD, 8 Erasmus Mundus Joint Masters — EU4M, JEMARO, MIR, IFROS, EMECS, SSIS, MAIA, E-PiCo+, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, SINGA, GKS, MEXT, Vanier, OGS, Australia Awards/RTP) and 127 flagship Mechatronics/Robotics/Bio-Mechatronics universities across USA (28), Europe (64), Canada (17), Turkey (16), Gulf & Asia-Pacific.
+- **Home University QS 2026 Comparator**: Compares all ranked international universities directly against Egyptian Faculties of Engineering (`home_universities.json`, defaulting to Faculty of Engineering, Ain Shams University) using QS 2026 Engineering & Technology + World Rankings.
 - **Priority-First Continent Navigation**: Sticky hover dropdowns (`آسيا`, `أوروبا`, `أمريكا الشمالية`, `أستراليا وأوقيانوسيا`) strictly ordered by priority tiers (`Tier 1 ⭐` Saudi Arabia & Qatar → `Tier 2 ⭐` Turkey → `Tier 3 ⭐` Europe → `Tier 4 ⭐` USA & China → `Tier 5 ⭐` Asia-Pacific/Canada/Australia + extra destinations).
 - **Verified QS 2026 University Rankings**: Every university scholarship carries verified **QS World University Rankings 2026** & **QS Engineering & Technology 2026** metadata (`global_ranking`), distinguishing specialized graduate-only research institutes honestly without fabricated ranks.
 - **Urgent Free Alerts (`!`) & Personal Tracker (`localStorage`)**: Glowing `!` badge whenever a country has an open fully-funded scholarship; per-scholarship status tracking (`⭐ مهتم`, `📝 بجهّز الأوراق`, `✅ تم التقديم`), interactive document checklists, and auto-saved notes.
@@ -31,13 +32,13 @@ A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from
   3. **ATS & Academic CV Engineering Playbook** (6 scoring pillars, Google XYZ formula, regional CV norms).
   4. Recommendation Letters, Professor Outreach Templates (one-click copy), Attestation/`uni-assist`/`WES` guides, and a persistent **6-Month Prep Roadmap** saved in `localStorage`.
 
-### 4. Client-Side ATS CV Auditor & 80-Scholarship Gap Matcher (`#/cv-matcher`)
+### 4. Client-Side ATS CV Auditor & Dynamic Scholarship Gap Matcher (`#/cv-matcher`)
 - **100% Browser-Local Privacy**: Extracts CV PDFs locally via `PDF.js` (never uploaded to any server).
 - **Auditable 100-Point ATS + Academic Engineering Audit** across 6 pillars (`cv_ats_standards.json`), 5-track Mechatronics keyword radar, weak-phrase & regional norm warnings, and auto-profile extraction.
-- **80-Scholarship Eligibility Matcher & What-If Simulator**: Partitions all 80 scholarships into Eligible / Almost Eligible (with concrete fixable gaps) / Stretch, and simulates instant eligibility deltas (e.g., adding `IELTS 6.5` or `GRE`).
+- **Full-Catalog Eligibility Matcher & What-If Simulator**: Dynamically partitions all 157+ scholarships into Eligible / Almost Eligible (with concrete fixable gaps) / Stretch, and simulates instant eligibility deltas (e.g., adding `IELTS 6.5` or `GRE`).
 
 ### 5. Academic Letters & SOP Studio + Live Rubric & Pure-JS `.docx`/PDF Exporter (`#/sop-studio`, `#/sop-studio/<id>`)
-- **80-Scholarship Auto-Configuration**: Direct shortcuts from every Scholarship Details page (`#/scholarship/<id>`) and CV Matcher card auto-select the exact required document type (`SOP`, `LOM`, `LOI`, `PS`, `Research Proposal`, `Cold Email`), word limit (e.g., KAUST `750w`, German LOM `650w`), and preferred engineering keywords.
+- **Full-Catalog Auto-Configuration**: Direct shortcuts from every Scholarship Details page (`#/scholarship/<id>`) and CV Matcher card auto-select the exact required document type (`SOP`, `LOM`, `LOI`, `PS`, `Research Proposal`, `Cold Email`), word limit (e.g., KAUST `750w`, German LOM `650w`), and preferred engineering keywords.
 - **Dual Generation Mode**:
   - **100% Free Master Engineering Prompt Builder**: Generates anti-hallucination, section-budgeted English prompts ready for Gemini/ChatGPT.
   - **Optional Client-Side BYOK Gemini API**: Calls Google's official REST API directly from the browser (`gemini-3.5-flash-lite` / `gemini-helium` / `gemini-3.8-flash`) with zero hardcoded keys and instant key wipe.
@@ -60,11 +61,13 @@ Scholarships_App/
 │   ├── index.html
 │   ├── css/styles.css
 │   ├── js/
-│   │   ├── app.js                       # SPA hash router, navbar, home/country/details/tracker views
-│   │   ├── storage.js                   # localStorage layer (theme, tracker, roadmap, CV, SOP drafts, BYOK)
+│   │   ├── app.js                       # SPA hash router, navbar, directory/country/details/tracker views
+│   │   ├── storage.js                   # localStorage layer (theme, tracker, roadmap, CV, SOP drafts, BYOK, home uni)
+│   │   ├── university_compare.js        # Pure UMD Home University vs QS 2026 international comparator
+│   │   ├── landing.js                   # #/ animated interactive landing page & Egypt Engineering QS comparator
 │   │   ├── analysis.js                  # #/analysis interactive analytics & QS 2026 rankings dashboard
 │   │   ├── prep_guide.js                # #/prep-guide exams, writing academy, ATS & 6-month roadmap
-│   │   ├── cv_analyzer.js               # Pure UMD 100-pt ATS CV auditor & 80-scholarship gap matcher
+│   │   ├── cv_analyzer.js               # Pure UMD 100-pt ATS CV auditor & dynamic scholarship gap matcher
 │   │   ├── cv_matcher.js                # #/cv-matcher PDF.js local uploader & What-If simulator UI
 │   │   ├── sop_engine.js                # Pure UMD SOP config resolver, word-budget & prompt builder
 │   │   ├── sop_studio.js                # #/sop-studio workspace, BYOK Gemini client & live LTR editor
@@ -72,7 +75,8 @@ Scholarships_App/
 │   │   ├── sop_exporter.js              # Pure-JS zero-dependency OOXML (.docx), Print-PDF & .txt exporter
 │   │   └── sop_tools_ui.js              # Live Rubric Inspector & Export Toolbar mounted in SOP Studio
 │   └── data/
-│       ├── scholarships.json            # Master live dataset (80 scholarships, structured + QS 2026)
+│       ├── scholarships.json            # Master live dataset (157 verified scholarships across 26 countries, QS 2026)
+│       ├── home_universities.json       # Verified Egyptian Faculties of Engineering QS 2026 comparator catalog
 │       ├── writing_standards.json       # Authoritative 6-document writing rules, examples & regexes
 │       ├── cv_ats_standards.json        # 6-pillar 100-pt ATS rubric & 5-track Mechatronics keyword bank
 │       ├── prep_guide.json              # Verified 2026–2027 exams, templates, attestation & 6-month roadmap
@@ -82,13 +86,15 @@ Scholarships_App/
 ├── scripts/
 │   ├── daily_updater.py                 # Automated AI update engine (Serper + Gemini + validation gate)
 │   ├── enrich_scholarships.py           # Idempotent structured metadata & QS 2026 ranking enricher
+│   ├── phase13_metadata.py              # Verified Phase 13 expansion overrides & QS 2026 rankings
 │   ├── scoring_utils.py                 # Shared deterministic ease_score & global_ranking helpers
 │   ├── validate_data.py                 # Zero-dependency validator for scholarships.json
-│   ├── validate_standards.py            # Zero-dependency validator for writing/CV/prep JSON knowledge bases
+│   ├── validate_standards.py            # Zero-dependency validator for writing/CV/prep/home_universities JSON
 │   ├── test_updater.py                  # Python offline unit test suite (unittest + mocks)
 │   ├── test_cv_analyzer.js              # Node.js zero-dependency tests for CV Auditor & Matcher
 │   ├── test_sop_engine.js               # Node.js zero-dependency tests for SOP Studio Engine
-│   └── test_sop_rubric.js               # Node.js zero-dependency tests for SOP Rubric & .docx Exporter
+│   ├── test_sop_rubric.js               # Node.js zero-dependency tests for SOP Rubric & .docx Exporter
+│   └── test_university_compare.js       # Node.js zero-dependency tests for Home University QS Comparator
 ├── requirements.txt
 ├── .env.example
 └── .gitignore
@@ -117,6 +123,7 @@ python scripts/daily_updater.py --skip-network --dry-run
 node scripts/test_cv_analyzer.js
 node scripts/test_sop_engine.js
 node scripts/test_sop_rubric.js
+node scripts/test_university_compare.js
 ```
 
 ### 4. Optional Live AI Updater Dry-Run

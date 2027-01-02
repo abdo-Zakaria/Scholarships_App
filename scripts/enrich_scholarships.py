@@ -22,6 +22,11 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 from scoring_utils import build_structured_for_scholarship, load_valid_doc_types  # noqa: E402
+from phase13_metadata import (  # noqa: E402
+    PHASE13_EMBASSY_RANKING_NOTES,
+    PHASE13_SCHOLARSHIP_OVERRIDES,
+    PHASE13_UNIVERSITY_RANKINGS,
+)
 
 DATA_PATH = ROOT_DIR / "docs" / "data" / "scholarships.json"
 
@@ -1646,6 +1651,11 @@ EMBASSY_RANKING_NOTES: dict[str, str] = {
     "cn-anso-scholarship": "منحة بحثية دولية تغطي جامعتي USTC و UCAS التابعتين للأكاديمية الصينية للعلوم",
 }
 
+# Merge verified Phase 13 expansion metadata cleanly into the canonical tables
+SCHOLARSHIP_OVERRIDES.update(PHASE13_SCHOLARSHIP_OVERRIDES)
+UNIVERSITY_RANKINGS.update(PHASE13_UNIVERSITY_RANKINGS)
+EMBASSY_RANKING_NOTES.update(PHASE13_EMBASSY_RANKING_NOTES)
+
 
 def enrich_dataset(data_path: Path = DATA_PATH) -> int:
     data = json.loads(data_path.read_text(encoding="utf-8"))
@@ -1668,9 +1678,9 @@ def enrich_dataset(data_path: Path = DATA_PATH) -> int:
             valid_doc_types=valid_doc_types,
         )
 
-    # Bump schema minor version cleanly to 1.3.0 (backward compatible addition of `global_ranking`)
+    # Bump schema minor version cleanly to 1.4.0 (Phase 13 expansion to 150+ verified scholarships)
     if isinstance(data.get("metadata"), dict):
-        data["metadata"]["version"] = "1.3.0"
+        data["metadata"]["version"] = "1.4.0"
 
     serialized = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     data_path.write_text(serialized, encoding="utf-8", newline="\n")

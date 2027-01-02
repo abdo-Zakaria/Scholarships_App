@@ -69,6 +69,10 @@ EUROPEAN_LOM_COUNTRIES = {
     "sweden",
     "belgium",
     "finland",
+    "austria",
+    "denmark",
+    "norway",
+    "spain",
 }
 LOI_COUNTRIES = {"turkey", "canada"}
 

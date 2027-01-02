@@ -122,6 +122,10 @@ COUNTRY_PREFIX_MAP = {
     "sweden": "se",
     "belgium": "be",
     "finland": "fi",
+    "austria": "at",
+    "denmark": "dk",
+    "norway": "no",
+    "spain": "es",
     "usa": "us",
     "china": "cn",
     "singapore": "sg",
@@ -1125,12 +1129,9 @@ def run_pipeline(
     # E. Non-Destructive Merge & Deduplication
     merge_stats = merge_ai_extractions(candidate_dataset, extractions, today=run_date)
 
-    # Update metadata.last_updated when data changed or on live network runs
-    has_data_mutations = bool(
-        expired_closed_ids or merge_stats["updated_ids"] or merge_stats["new_ids"]
-    )
-    if has_data_mutations or not skip_network:
-        candidate_dataset.setdefault("metadata", {})["last_updated"] = run_date_iso
+    # Always refresh metadata.last_updated on every pipeline run so the live badge
+    # reflects the latest automated verification date (even when 0 new items are discovered)
+    candidate_dataset.setdefault("metadata", {})["last_updated"] = run_date_iso
 
     # F. Strict Validation Gate & Atomic Commit
     ok, validation_errors = validate_and_commit_atomic(

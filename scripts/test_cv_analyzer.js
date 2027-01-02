@@ -125,8 +125,8 @@ runTest('4. GPA scale normalization works accurately across 4.0, %, and Egyptian
   assert.equal(Analyzer.normalizeGpaTo4('egypt_grade', 'good'), 2.5);
 });
 
-// Test 5: All 80 Scholarships Partition Cleanly with Zero NaN/Undefined
-runTest('5. All 80 scholarships partition strictly into 3 buckets with zero NaN/undefined', () => {
+// Test 5: All Scholarships Partition Cleanly with Zero NaN/Undefined
+runTest('5. All scholarships partition strictly into 3 buckets with zero NaN/undefined', () => {
   const audit = Analyzer.auditCV(Analyzer.DEMO_MECHATRONICS_CV, standards, { targetRegion: 'usa_canada_uk' });
   const profile = {
     cvText: Analyzer.DEMO_MECHATRONICS_CV,
@@ -148,8 +148,8 @@ runTest('5. All 80 scholarships partition strictly into 3 buckets with zero NaN/
   const totalPartitioned =
     result.eligible.length + result.almost_eligible.length + result.not_yet_eligible.length;
 
-  assert.equal(scholarships.length, 80, 'Expected 80 scholarships in dataset');
-  assert.equal(totalPartitioned, 80, `Partition must sum to 80 (got ${totalPartitioned})`);
+  assert.ok(scholarships.length >= 150, `Expected >= 150 scholarships in dataset (got ${scholarships.length})`);
+  assert.equal(totalPartitioned, scholarships.length, `Partition must sum to ${scholarships.length} (got ${totalPartitioned})`);
   assert.equal(result.top5Recommended.length, 5, 'Must return 5 spotlight recommendations');
 
   for (const bucketArr of [result.eligible, result.almost_eligible, result.not_yet_eligible]) {
