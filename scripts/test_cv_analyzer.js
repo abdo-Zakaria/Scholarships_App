@@ -148,7 +148,7 @@ runTest('5. All scholarships partition strictly into 3 buckets with zero NaN/und
   const totalPartitioned =
     result.eligible.length + result.almost_eligible.length + result.not_yet_eligible.length;
 
-  assert.ok(scholarships.length >= 150, `Expected >= 150 scholarships in dataset (got ${scholarships.length})`);
+  assert.ok(scholarships.length >= 230, `Expected >= 230 scholarships in dataset (got ${scholarships.length})`);
   assert.equal(totalPartitioned, scholarships.length, `Partition must sum to ${scholarships.length} (got ${totalPartitioned})`);
   assert.equal(result.top5Recommended.length, 5, 'Must return 5 spotlight recommendations');
 

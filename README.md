@@ -15,7 +15,7 @@ A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from
 ## ✨ Complete V2 Platform Features | مميزات المنصة الكاملة
 
 ### 1. Animated Landing Page, Global Scholarship Explorer & Priority Tracker (`#/`, `#/scholarships`, `#/country/<id>`, `#/scholarship/<id>`, `#/my-tracker`)
-- **157 Verified Scholarships across 26 Countries & 4 Continents**: Covers national/embassy fellowships (Study in Saudi, Türkiye Bursları, TÜBİTAK 2215, DAAD, 8 Erasmus Mundus Joint Masters — EU4M, JEMARO, MIR, IFROS, EMECS, SSIS, MAIA, E-PiCo+, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, SINGA, GKS, MEXT, Vanier, OGS, Australia Awards/RTP) and 127 flagship Mechatronics/Robotics/Bio-Mechatronics universities across USA (28), Europe (64), Canada (17), Turkey (16), Gulf & Asia-Pacific.
+- **237 Verified Scholarships across 29 Countries & 4 Continents**: Covers national/embassy fellowships (Study in Saudi, Türkiye Bursları, TÜBİTAK 2215, DAAD, 8 Erasmus Mundus Joint Masters, MSCA Doctoral Networks, EIT Manufacturing & Digital, Stipendium Hungaricum, MAECI, Chevening, Fulbright Egypt, CSC, ANSO, HKPFS, Taiwan MOE/ICDF, SINGA, A*STAR ARAP, GKS, MEXT, Vanier, OGS, Australia Awards/RTP, CSIRO Data61, Manaaki New Zealand) and 199 flagship Mechatronics/Robotics/Bio-Mechatronics universities & elite European/Asian research institutes (IMPRS-IS, Fraunhofer IPA, DLR RMC, DFKI, IIT Genoa, Inria, LAAS-CNRS, OIST, UST Korea, UCAS, SMART MIT-Singapore).
 - **Home University QS 2026 Comparator**: Compares all ranked international universities directly against Egyptian Faculties of Engineering (`home_universities.json`, defaulting to Faculty of Engineering, Ain Shams University) using QS 2026 Engineering & Technology + World Rankings.
 - **Priority-First Continent Navigation**: Sticky hover dropdowns (`آسيا`, `أوروبا`, `أمريكا الشمالية`, `أستراليا وأوقيانوسيا`) strictly ordered by priority tiers (`Tier 1 ⭐` Saudi Arabia & Qatar → `Tier 2 ⭐` Turkey → `Tier 3 ⭐` Europe → `Tier 4 ⭐` USA & China → `Tier 5 ⭐` Asia-Pacific/Canada/Australia + extra destinations).
 - **Verified QS 2026 University Rankings**: Every university scholarship carries verified **QS World University Rankings 2026** & **QS Engineering & Technology 2026** metadata (`global_ranking`), distinguishing specialized graduate-only research institutes honestly without fabricated ranks.
@@ -35,7 +35,7 @@ A complete **V2 Graduate Admissions Hub** (zero-build Arabic RTL SPA hosted from
 ### 4. Client-Side ATS CV Auditor & Dynamic Scholarship Gap Matcher (`#/cv-matcher`)
 - **100% Browser-Local Privacy**: Extracts CV PDFs locally via `PDF.js` (never uploaded to any server).
 - **Auditable 100-Point ATS + Academic Engineering Audit** across 6 pillars (`cv_ats_standards.json`), 5-track Mechatronics keyword radar, weak-phrase & regional norm warnings, and auto-profile extraction.
-- **Full-Catalog Eligibility Matcher & What-If Simulator**: Dynamically partitions all 157+ scholarships into Eligible / Almost Eligible (with concrete fixable gaps) / Stretch, and simulates instant eligibility deltas (e.g., adding `IELTS 6.5` or `GRE`).
+- **Full-Catalog Eligibility Matcher & What-If Simulator**: Dynamically partitions all 237+ scholarships into Eligible / Almost Eligible (with concrete fixable gaps) / Stretch, and simulates instant eligibility deltas (e.g., adding `IELTS 6.5` or `GRE`).
 
 ### 5. Academic Letters & SOP Studio + Live Rubric & Pure-JS `.docx`/PDF Exporter (`#/sop-studio`, `#/sop-studio/<id>`)
 - **Full-Catalog Auto-Configuration**: Direct shortcuts from every Scholarship Details page (`#/scholarship/<id>`) and CV Matcher card auto-select the exact required document type (`SOP`, `LOM`, `LOI`, `PS`, `Research Proposal`, `Cold Email`), word limit (e.g., KAUST `750w`, German LOM `650w`), and preferred engineering keywords.
@@ -75,7 +75,7 @@ Scholarships_App/
 │   │   ├── sop_exporter.js              # Pure-JS zero-dependency OOXML (.docx), Print-PDF & .txt exporter
 │   │   └── sop_tools_ui.js              # Live Rubric Inspector & Export Toolbar mounted in SOP Studio
 │   └── data/
-│       ├── scholarships.json            # Master live dataset (157 verified scholarships across 26 countries, QS 2026)
+│       ├── scholarships.json            # Master live dataset (237 verified scholarships across 29 countries, QS 2026)
 │       ├── home_universities.json       # Verified Egyptian Faculties of Engineering QS 2026 comparator catalog
 │       ├── writing_standards.json       # Authoritative 6-document writing rules, examples & regexes
 │       ├── cv_ats_standards.json        # 6-pillar 100-pt ATS rubric & 5-track Mechatronics keyword bank
@@ -87,6 +87,7 @@ Scholarships_App/
 │   ├── daily_updater.py                 # Automated AI update engine (Serper + Gemini + validation gate)
 │   ├── enrich_scholarships.py           # Idempotent structured metadata & QS 2026 ranking enricher
 │   ├── phase13_metadata.py              # Verified Phase 13 expansion overrides & QS 2026 rankings
+│   ├── phase14_metadata.py              # Verified Phase 14 Oceania/East Asia/EU Research overrides & QS 2026 rankings
 │   ├── scoring_utils.py                 # Shared deterministic ease_score & global_ranking helpers
 │   ├── validate_data.py                 # Zero-dependency validator for scholarships.json
 │   ├── validate_standards.py            # Zero-dependency validator for writing/CV/prep/home_universities JSON

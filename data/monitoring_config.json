@@ -1,5 +1,5 @@
 {
-  "config_version": "1.1.0",
+  "config_version": "1.2.0",
   "target_academic_cycle": "2027-2028",
   "reference_date": "2027-01-02",
   "applicant_profile": {
@@ -112,6 +112,11 @@
         "query": "(\"TU Wien\" OR \"DTU Autonomous Systems\" OR \"NTNU Cybernetics\" OR \"Ghent University Master Mind\" OR \"UPC Barcelona\" OR \"UC3M Robotics\") master scholarship 2027"
       },
       {
+        "priority_tier": 3,
+        "country_id": "germany",
+        "query": "(\"MSCA Doctoral Networks\" OR \"IMPRS-IS\" OR \"IIT Genoa\" OR \"Inria\" OR \"LAAS-CNRS\" OR \"DLR RMC\" OR \"Fraunhofer IPA\" OR \"EIT Manufacturing\") robotics PhD 2027"
+      },
+      {
         "priority_tier": 4,
         "country_id": "usa",
         "query": "(\"Fulbright Egypt\" OR \"MIT Biomechatronics\" OR \"CMU Robotics\" OR \"Georgia Tech\" OR \"Johns Hopkins LCSR\") funded MS PhD deadline 2027"
@@ -160,6 +165,16 @@
         "priority_tier": 5,
         "country_id": "australia",
         "query": "(\"Australia Awards\" OR \"RTP scholarship\" OR \"UNSW\" OR \"QUT Robotics\" OR \"ANU\") mechatronics robotics deadline 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "new_zealand",
+        "query": "(\"Manaaki New Zealand\" OR \"University of Auckland CARES\" OR \"University of Melbourne\" OR \"University of Sydney ACFR\" OR \"Monash\" OR \"CSIRO Data61\") robotics mechatronics scholarship 2027"
+      },
+      {
+        "priority_tier": 5,
+        "country_id": "hong_kong",
+        "query": "(\"HKPFS Hong Kong\" OR \"HKUST Robotics\" OR \"HKU\" OR \"Taiwan MOE\" OR \"OIST Okinawa\" OR \"UNIST\" OR \"DGIST\" OR \"UST Korea\") robotics mechatronics scholarship 2027"
       },
       {
         "priority_tier": 5,
@@ -354,9 +369,42 @@
     ],
     "australia": [
       "dfat.gov.au",
+      "csiro.au",
       "unsw.edu.au",
       "anu.edu.au",
-      "qut.edu.au"
+      "qut.edu.au",
+      "unimelb.edu.au",
+      "sydney.edu.au",
+      "monash.edu",
+      "uq.edu.au",
+      "uts.edu.au",
+      "adelaide.edu.au",
+      "uwa.edu.au",
+      "rmit.edu.au",
+      "deakin.edu.au",
+      "uow.edu.au"
+    ],
+    "new_zealand": [
+      "nzscholarships.govt.nz",
+      "auckland.ac.nz",
+      "canterbury.ac.nz",
+      "wgtn.ac.nz",
+      "aut.ac.nz"
+    ],
+    "hong_kong": [
+      "cerg1.ugc.edu.hk",
+      "hkust.edu.hk",
+      "hku.hk",
+      "cuhk.edu.hk",
+      "polyu.edu.hk",
+      "cityu.edu.hk"
+    ],
+    "taiwan": [
+      "taiwanscholarship.moe.gov.tw",
+      "ntu.edu.tw",
+      "nthu.edu.tw",
+      "nycu.edu.tw",
+      "ncku.edu.tw"
     ],
     "uae": [
       "mbzuai.ac.ae",

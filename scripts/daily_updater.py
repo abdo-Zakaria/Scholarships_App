@@ -133,6 +133,9 @@ COUNTRY_PREFIX_MAP = {
     "japan": "jp",
     "canada": "ca",
     "australia": "au",
+    "new_zealand": "nz",
+    "hong_kong": "hk",
+    "taiwan": "tw",
     "uae": "ae",
     "malaysia": "my",
 }

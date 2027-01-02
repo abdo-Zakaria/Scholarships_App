@@ -116,7 +116,7 @@ test('3. Unranked Egyptian Engineering faculty (e.g., Minia / Zewail City) treat
 
 test('4. summarizePlatformAgainstHome partitions all university scholarships cleanly with 0 NaN', () => {
   const expectedTotalUnis = scholarshipsData.scholarships.filter((s) => s.type === 'university').length;
-  assert.ok(expectedTotalUnis >= 100, `Expected >= 100 university scholarships (got ${expectedTotalUnis})`);
+  assert.ok(expectedTotalUnis >= 190, `Expected >= 190 university scholarships (got ${expectedTotalUnis})`);
 
   for (const id of ['eg-ain-shams-eng', 'eg-cairo-eng', 'eg-guc-eng', 'eg-minia-eng']) {
     const uni = unisById.get(id);

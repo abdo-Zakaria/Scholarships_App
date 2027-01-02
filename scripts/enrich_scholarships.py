@@ -27,6 +27,11 @@ from phase13_metadata import (  # noqa: E402
     PHASE13_SCHOLARSHIP_OVERRIDES,
     PHASE13_UNIVERSITY_RANKINGS,
 )
+from phase14_metadata import (  # noqa: E402
+    PHASE14_EMBASSY_RANKING_NOTES,
+    PHASE14_SCHOLARSHIP_OVERRIDES,
+    PHASE14_UNIVERSITY_RANKINGS,
+)
 
 DATA_PATH = ROOT_DIR / "docs" / "data" / "scholarships.json"
 
@@ -1651,10 +1656,14 @@ EMBASSY_RANKING_NOTES: dict[str, str] = {
     "cn-anso-scholarship": "منحة بحثية دولية تغطي جامعتي USTC و UCAS التابعتين للأكاديمية الصينية للعلوم",
 }
 
-# Merge verified Phase 13 expansion metadata cleanly into the canonical tables
+# Merge verified Phase 13 & Phase 14 expansion metadata cleanly into the canonical tables
 SCHOLARSHIP_OVERRIDES.update(PHASE13_SCHOLARSHIP_OVERRIDES)
 UNIVERSITY_RANKINGS.update(PHASE13_UNIVERSITY_RANKINGS)
 EMBASSY_RANKING_NOTES.update(PHASE13_EMBASSY_RANKING_NOTES)
+
+SCHOLARSHIP_OVERRIDES.update(PHASE14_SCHOLARSHIP_OVERRIDES)
+UNIVERSITY_RANKINGS.update(PHASE14_UNIVERSITY_RANKINGS)
+EMBASSY_RANKING_NOTES.update(PHASE14_EMBASSY_RANKING_NOTES)
 
 
 def enrich_dataset(data_path: Path = DATA_PATH) -> int:
@@ -1678,9 +1687,9 @@ def enrich_dataset(data_path: Path = DATA_PATH) -> int:
             valid_doc_types=valid_doc_types,
         )
 
-    # Bump schema minor version cleanly to 1.4.0 (Phase 13 expansion to 150+ verified scholarships)
+    # Bump schema minor version cleanly to 1.5.0 (Phase 14 expansion to 235+ verified scholarships)
     if isinstance(data.get("metadata"), dict):
-        data["metadata"]["version"] = "1.4.0"
+        data["metadata"]["version"] = "1.5.0"
 
     serialized = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     data_path.write_text(serialized, encoding="utf-8", newline="\n")

@@ -56,6 +56,7 @@ const TRACKS = [
 const TRACKS_BY_ID = new Map(TRACKS.map((t) => [t.id, t]));
 const STATUS_ORDER = { open: 0, upcoming: 1, closed: 2 };
 const URGENT_TOOLTIP = 'توجد منحة مجانية مفتوحة للتقديم الآن!';
+const DIRECTORY_PAGE_SIZE = 24;
 
 /* ==========================================================================
    Application State
@@ -75,9 +76,21 @@ const state = {
 
   // Directory & Country page interactive state
   directoryFilter: 'all', // 'all' | 'open' | 'full' | 'higher'
+  directoryContinent: 'all', // 'all' | continent_id
+  directoryVisibleCounts: {
+    urgent: DIRECTORY_PAGE_SIZE,
+    upcoming: DIRECTORY_PAGE_SIZE,
+    higher: DIRECTORY_PAGE_SIZE,
+  },
   countryFilter: 'all', // 'all' | 'open' | 'full' | 'higher'
   activeTabByCountry: new Map(),
 };
+
+function resetDirectoryPagination() {
+  state.directoryVisibleCounts.urgent = DIRECTORY_PAGE_SIZE;
+  state.directoryVisibleCounts.upcoming = DIRECTORY_PAGE_SIZE;
+  state.directoryVisibleCounts.higher = DIRECTORY_PAGE_SIZE;
+}
 
 /* ==========================================================================
    DOM References
@@ -835,6 +848,24 @@ function isHigherThanHome(scholarship) {
   return Boolean(cmp && cmp.status === 'higher');
 }
 
+function renderDirectoryLoadMoreBar(sectionKey, shownCount, totalCount) {
+  const remaining = totalCount - shownCount;
+  if (remaining <= 0) return '';
+  return `
+    <div class="load-more-bar" data-load-more-bar="${escapeHtml(sectionKey)}">
+      <span class="load-more-status">عرض <strong>${shownCount}</strong> من أصل <strong>${totalCount}</strong> منحة</span>
+      <div class="load-more-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-load-more="${escapeHtml(sectionKey)}">
+          عرض المزيد (يتبقى ${remaining} منحة)
+        </button>
+        <button type="button" class="btn btn-secondary btn-sm" data-load-all="${escapeHtml(sectionKey)}">
+          عرض الكل (${totalCount})
+        </button>
+      </div>
+    </div>
+  `;
+}
+
 function renderScholarshipsDirectoryPage() {
   const homeUni = getHomeUniversity();
   const totalCount = state.scholarships.length;
@@ -852,10 +883,17 @@ function renderScholarshipsDirectoryPage() {
   }
 
   const applyDirFilter = (list) => {
-    if (state.directoryFilter === 'open') return list.filter((s) => s.status === 'open');
-    if (state.directoryFilter === 'full') return list.filter((s) => s.funding_type === 'full');
-    if (state.directoryFilter === 'higher') return list.filter((s) => s.type === 'university' && isHigherThanHome(s));
-    return list;
+    let out = list;
+    if (state.directoryContinent !== 'all') {
+      out = out.filter((s) => {
+        const c = state.countriesById.get(s.country_id);
+        return c && c.continent_id === state.directoryContinent;
+      });
+    }
+    if (state.directoryFilter === 'open') out = out.filter((s) => s.status === 'open');
+    else if (state.directoryFilter === 'full') out = out.filter((s) => s.funding_type === 'full');
+    else if (state.directoryFilter === 'higher') out = out.filter((s) => s.type === 'university' && isHigherThanHome(s));
+    return out;
   };
 
   const openFree = applyDirFilter(openFreeAll);
@@ -863,23 +901,26 @@ function renderScholarshipsDirectoryPage() {
   const priorityCountries = sortCountriesByPriority(
     state.countries.filter((c) => c.is_priority)
   );
+  const sortedContinents = [...state.continents].sort((a, b) => a.order - b.order);
 
-  // When 'higher' filter is active, render a unified higher-ranked universities section sorted by open/full then QS rank
+  // Build paginated grid datasets (preserving full dataset totals in KPIs and badges)
+  let sortedHigher = [];
   let mainSectionsHtml = '';
   if (state.directoryFilter === 'higher' && homeUni) {
-    const sortedHigher = [...higherUniAll].sort((a, b) => {
+    sortedHigher = applyDirFilter(higherUniAll).sort((a, b) => {
       const statusDiff = (STATUS_ORDER[a.status] ?? 9) - (STATUS_ORDER[b.status] ?? 9);
       if (statusDiff !== 0) return statusDiff;
       const ra = a.structured?.global_ranking?.qs_eng_tech_rank_num ?? a.structured?.global_ranking?.qs_world_rank_num ?? 99999;
       const rb = b.structured?.global_ranking?.qs_eng_tech_rank_num ?? b.structured?.global_ranking?.qs_world_rank_num ?? 99999;
       return ra - rb;
     });
+    const visibleHigher = sortedHigher.slice(0, state.directoryVisibleCounts.higher);
     const cardsHtml =
-      sortedHigher.length > 0
-        ? sortedHigher
+      visibleHigher.length > 0
+        ? visibleHigher
             .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true }))
             .join('')
-        : `<div class="empty-state-box"><span class="empty-state-icon">🏅</span><h3>لا توجد جامعات أعلى من تصنيف جامعتك المختارة</h3></div>`;
+        : `<div class="empty-state-box"><span class="empty-state-icon">🏅</span><h3>لا توجد جامعات أعلى من تصنيف جامعتك المختارة في هذا النطاق</h3></div>`;
 
     mainSectionsHtml = `
       <section class="section-block" id="higher-than-home-section">
@@ -890,20 +931,23 @@ function renderScholarshipsDirectoryPage() {
           </div>
           <span class="badge badge-cmp-higher">${sortedHigher.length} جامعة أعلى تصنيفاً</span>
         </div>
-        <div class="cards-grid">${cardsHtml}</div>
+        <div class="cards-grid" id="dir-grid-higher">${cardsHtml}</div>
+        <div id="dir-more-higher">${renderDirectoryLoadMoreBar('higher', visibleHigher.length, sortedHigher.length)}</div>
       </section>
     `;
   } else {
+    const visibleUrgent = openFree.slice(0, state.directoryVisibleCounts.urgent);
     const urgentCardsHtml =
-      openFree.length > 0
-        ? openFree
+      visibleUrgent.length > 0
+        ? visibleUrgent
             .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true, highlightUrgent: true }))
             .join('')
         : `<div class="empty-state-box"><span class="empty-state-icon">🎯</span><h3>لا توجد منح مجانية مفتوحة مطابقة للفلتر الحالي</h3><p>جرّب إعادة ضبط الفلتر أو متابعة قسم المنح القادمة قريباً.</p></div>`;
 
+    const visibleUpcoming = upcomingList.slice(0, state.directoryVisibleCounts.upcoming);
     const upcomingCardsHtml =
-      upcomingList.length > 0
-        ? upcomingList
+      visibleUpcoming.length > 0
+        ? visibleUpcoming
             .map((s) => renderScholarshipCard(s, { showCountry: true, showPriority: true }))
             .join('')
         : `<div class="empty-state-box"><span class="empty-state-icon">🗓️</span><h3>لا توجد منح قادمة مطابقة للفلتر الحالي</h3></div>`;
@@ -918,7 +962,8 @@ function renderScholarshipsDirectoryPage() {
           </div>
           <span class="badge badge-open">${escapeHtml(formatArabicCount(openFree.length))} عاجلة</span>
         </div>
-        <div class="cards-grid">${urgentCardsHtml}</div>
+        <div class="cards-grid" id="dir-grid-urgent">${urgentCardsHtml}</div>
+        <div id="dir-more-urgent">${renderDirectoryLoadMoreBar('urgent', visibleUrgent.length, openFree.length)}</div>
       </section>
 
       <!-- Upcoming Section -->
@@ -930,7 +975,8 @@ function renderScholarshipsDirectoryPage() {
           </div>
           <span class="badge badge-upcoming">${escapeHtml(formatArabicCount(upcomingList.length))} قادمة</span>
         </div>
-        <div class="cards-grid">${upcomingCardsHtml}</div>
+        <div class="cards-grid" id="dir-grid-upcoming">${upcomingCardsHtml}</div>
+        <div id="dir-more-upcoming">${renderDirectoryLoadMoreBar('upcoming', visibleUpcoming.length, upcomingList.length)}</div>
       </section>
     `;
   }
@@ -1027,7 +1073,7 @@ function renderScholarshipsDirectoryPage() {
         </a>
       </section>
 
-      <!-- Quick Directory Filter Bar (including ⬆️ أعلى من جامعتي فقط) -->
+      <!-- Quick Directory Filter Bar (including ⬆️ أعلى من جامعتي فقط + القارة) -->
       <div class="directory-filter-strip" role="group" aria-label="تصفية دليل المنح">
         <span class="dfs-label">🔍 تصفية سريعة:</span>
         <div class="filter-bar">
@@ -1047,6 +1093,16 @@ function renderScholarshipsDirectoryPage() {
                 </button>`
               : ''
           }
+          <label for="dir-continent-select" class="sr-only">تصفية حسب القارة</label>
+          <select id="dir-continent-select" class="af-select dir-continent-select" aria-label="تصفية حسب القارة">
+            <option value="all" ${state.directoryContinent === 'all' ? 'selected' : ''}>🌍 كل القارات (${sortedContinents.length})</option>
+            ${sortedContinents
+              .map(
+                (cont) =>
+                  `<option value="${escapeHtml(cont.id)}" ${state.directoryContinent === cont.id ? 'selected' : ''}>${escapeHtml(cont.name_ar)}</option>`
+              )
+              .join('')}
+          </select>
         </div>
       </div>
 
@@ -1065,13 +1121,75 @@ function renderScholarshipsDirectoryPage() {
     </div>
   `;
 
-  // Directory filter buttons
+  // Directory filter buttons (reset pagination to 24 cleanly on any filter change)
   dom.appMain.querySelectorAll('[data-dir-filter]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.directoryFilter = btn.dataset.dirFilter;
+      resetDirectoryPagination();
       renderScholarshipsDirectoryPage();
     });
   });
+
+  // Continent filter dropdown
+  document.getElementById('dir-continent-select')?.addEventListener('change', (e) => {
+    state.directoryContinent = e.target.value || 'all';
+    resetDirectoryPagination();
+    renderScholarshipsDirectoryPage();
+  });
+
+  // In-place Load-More & Show-All handlers (append next batch smoothly without scroll jump)
+  const sectionDatasets = {
+    urgent: { list: openFree, highlightUrgent: true },
+    upcoming: { list: upcomingList, highlightUrgent: false },
+    higher: { list: sortedHigher, highlightUrgent: false },
+  };
+
+  function updateSectionGridInPlace(sectionKey, nextLimit) {
+    const cfg = sectionDatasets[sectionKey];
+    if (!cfg) return;
+    const gridEl = document.getElementById(`dir-grid-${sectionKey}`);
+    const moreEl = document.getElementById(`dir-more-${sectionKey}`);
+    if (!gridEl || !moreEl) return;
+
+    const prevCount = gridEl.children.length;
+    const clampedLimit = Math.min(nextLimit, cfg.list.length);
+    state.directoryVisibleCounts[sectionKey] = clampedLimit;
+
+    if (clampedLimit > prevCount) {
+      const fragmentHtml = cfg.list
+        .slice(prevCount, clampedLimit)
+        .map((s) =>
+          renderScholarshipCard(s, {
+            showCountry: true,
+            showPriority: true,
+            highlightUrgent: cfg.highlightUrgent,
+          })
+        )
+        .join('');
+      gridEl.insertAdjacentHTML('beforeend', fragmentHtml);
+    }
+    moreEl.innerHTML = renderDirectoryLoadMoreBar(sectionKey, clampedLimit, cfg.list.length);
+    bindLoadMoreContainer(moreEl);
+  }
+
+  function bindLoadMoreContainer(rootEl) {
+    rootEl.querySelectorAll('[data-load-more]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.loadMore;
+        const nextLimit = (state.directoryVisibleCounts[key] || DIRECTORY_PAGE_SIZE) + DIRECTORY_PAGE_SIZE;
+        updateSectionGridInPlace(key, nextLimit);
+      });
+    });
+    rootEl.querySelectorAll('[data-load-all]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.loadAll;
+        const total = sectionDatasets[key]?.list?.length || DIRECTORY_PAGE_SIZE;
+        updateSectionGridInPlace(key, total);
+      });
+    });
+  }
+
+  bindLoadMoreContainer(dom.appMain);
 
   // Smooth anchor scrolling for KPI cards without breaking hash routing
   dom.appMain.querySelectorAll('.kpi-card').forEach((card) => {
@@ -2008,6 +2126,7 @@ function handleRouteChange(isInitial = false) {
       break;
     case 'scholarships':
       document.title = 'دليل المنح العالمية — بوابة المنح';
+      resetDirectoryPagination();
       renderScholarshipsDirectoryPage();
       break;
     case 'country': {
